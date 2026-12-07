@@ -52,7 +52,10 @@ const wahapediaHrefs = (reminder: Aos4ReminderViewModel): string[] =>
 
 /**
  * The characterization capture. `reminderSourceLinks.capture.json` records every link three
- * representative armies resolve, and from here on a refactor of the resolution path has to reproduce
+ * representative armies resolve, plus three Spearhead armies (corpus 2026-12-07, #1757: the
+ * Wahapedia Endless Spells page was the only faction-root datasheet a default-context army reached;
+ * its cards now come from the official Endless Spells Update, and the Spearhead groups are the
+ * faction-root datasheets that remain), and from here on a refactor of the resolution path has to reproduce
  * it byte for byte rather than merely stay self-consistent — the URL derivation is subtle enough to
  * break silently.
  *
@@ -65,15 +68,26 @@ const wahapediaHrefs = (reminder: Aos4ReminderViewModel): string[] =>
  * Regenerate the fixture only when a deliberate product change to source links has been reviewed.
  */
 const CAPTURED_WARSCROLLS_PER_FACTION = 40
+const SPEARHEAD_RULES_CONTEXT_ID = 'rules-context:90000000-0000-4000-8000-000000000002'
 
-const capturedArmyReminders = (factionName: string): Aos4ReminderViewModel[] => {
+/** A default-context army takes the faction's first warscrolls; a Spearhead army every Spearhead it offers. */
+const capturedArmyReminders = (factionName: string, rulesContextId?: string): Aos4ReminderViewModel[] => {
   const faction = entityByName('faction', factionName)
-  const warscrolls = AOS4_CATALOG.entities
-    .filter(entity => entity.kind === 'warscroll')
+  const picks = AOS4_CATALOG.entities
     .filter(entity =>
-      AOS4_CATALOG.relationships.some(
-        relationship => relationship.from === faction.id && relationship.to === entity.id
-      )
+      rulesContextId === SPEARHEAD_RULES_CONTEXT_ID
+        ? entity.kind === 'content-group' &&
+          entity.rulesContextIds.includes(SPEARHEAD_RULES_CONTEXT_ID as never) &&
+          AOS4_CATALOG.relationships.some(
+            relationship =>
+              relationship.kind === 'offers' &&
+              relationship.from === faction.id &&
+              relationship.to === entity.id
+          )
+        : entity.kind === 'warscroll' &&
+          AOS4_CATALOG.relationships.some(
+            relationship => relationship.from === faction.id && relationship.to === entity.id
+          )
     )
     .slice(0, CAPTURED_WARSCROLLS_PER_FACTION)
   return createAos4ReminderViewModel(
@@ -81,23 +95,25 @@ const capturedArmyReminders = (factionName: string): Aos4ReminderViewModel[] => 
     createAos4ArmyDocument({
       id: 'army:source-link-characterization',
       name: factionName,
-      rulesContextId: AOS4_DEFAULT_RULES_CONTEXT_ID,
-      explicitSelectionIds: [faction.id, ...warscrolls.map(warscroll => warscroll.id as CanonicalId)],
+      rulesContextId: (rulesContextId ??
+        AOS4_DEFAULT_RULES_CONTEXT_ID) as typeof AOS4_DEFAULT_RULES_CONTEXT_ID,
+      explicitSelectionIds: [faction.id, ...picks.map(pick => pick.id as CanonicalId)],
     })
   )
 }
 
 describe('reminder source link characterization', () => {
   /*
-   * Three full armies through selection and projection is seconds of real work, and the whole point
+   * Six full armies through selection and projection is seconds of real work, and the whole point
    * is the breadth — a smaller army stops covering the derivation's branches. The generous timeout
    * is for suite-wide CPU contention, not for a slow assertion.
    */
   it('resolves every captured army to exactly the links the fixture records', () => {
     expect(
-      capture.map(({ faction }) => ({
+      capture.map(({ faction, rulesContextId }) => ({
         faction,
-        reminders: capturedArmyReminders(faction).map(reminder => ({
+        ...(rulesContextId ? { rulesContextId } : {}),
+        reminders: capturedArmyReminders(faction, rulesContextId).map(reminder => ({
           id: reminder.id,
           links: resolveLinks(reminder).map(
             link =>
@@ -120,6 +136,8 @@ describe('reminder source link characterization', () => {
     ).toBeGreaterThan(50)
     expect(links.some(link => href(link).endsWith('/warscrolls.html'))).toBe(false)
     expect(links.some(link => link.startsWith('official\t'))).toBe(true)
+    // corpus 2026-12-07 (#1757): the universal manifestation cards link the official Endless Spells Update.
+    expect(links.filter(link => link.includes('\tEndless Spells Update\t')).length).toBeGreaterThan(50)
     // Reminders whose merged abilities cite several destinations still list each one once.
     const multi = capture.flatMap(army => army.reminders).filter(reminder => reminder.links.length > 1)
     expect(multi.length).toBeGreaterThan(5)

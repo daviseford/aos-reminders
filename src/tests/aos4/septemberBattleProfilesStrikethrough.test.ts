@@ -62,10 +62,13 @@ describe('struck text in the September 2026 Battle Profiles (#1757)', () => {
   it('no longer ships the struck Favoured Spawning note', () => {
     const profiles = profilesNamed('Scourge of Aqshy Saurus Scar-Veteran on Aggradon')
     expect(profiles).toHaveLength(1)
-    expect(profiles[0].notes.join(' ')).not.toMatch(/Favoured Spawning/)
-    expect(profiles[0].notes).toContain(
-      'This unit is legal for Matched Play for battles fought using the General’s Handbook 2026-27 battlepack.'
-    )
+    // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon (November 2026) page 1 supersedes the core
+    // row and prints a new, unstruck Favoured Spawning note (rendered page checked), and no General's
+    // Handbook note.
+    expect(profiles[0].notes).toEqual([
+      'This Hero can join an eligible regiment as a Favoured Spawning.',
+      'This unit cannot be reinforced.',
+    ])
   })
 
   it('extracts no fact from the DELETED Stumblefoot Gargant row', () => {

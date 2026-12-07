@@ -6,7 +6,7 @@ import type { GamesWorkshopSpearheadAbility, GamesWorkshopSpearheadArmy } from '
 
 export interface OfficialSpearheadSourceInput {
   artifact: ArtifactManifestEntry
-  /** Dataset id for a faction no secondary source carries (reviewed, stable across re-uploads). */
+  /** Reviewed dataset id: a new faction no secondary carries, or the existing faction of the same name. */
   factionId: string
   factionName: string
   /** Reviewed display names, keyed by the extracted (printed) army name. */
@@ -62,8 +62,13 @@ export const mergeOfficialSpearheads = (
     factionAbilities: [...dataset.factionAbilities],
   }
   sources.forEach(source => {
-    if (merged.factions.some(faction => faction.id === source.factionId)) {
-      throw new Error(`Official Spearhead faction id ${source.factionId} is already in the dataset`)
+    // A faction a secondary already carries (Seraphon, #1757) gains the pack's armies under its
+    // existing record; the id must name that same faction, never a different one.
+    const existing = merged.factions.find(faction => faction.id === source.factionId)
+    if (existing && existing.name !== source.factionName) {
+      throw new Error(
+        `Official Spearhead faction id ${source.factionId} is already in the dataset as ${existing.name}`
+      )
     }
     const pageRecord = (page: number): SourceRecordId =>
       sourceRecordId('games-workshop', `${source.artifact.checksum}:page:${page}`)
@@ -78,15 +83,17 @@ export const mergeOfficialSpearheads = (
       rulesContextKinds: ['spearhead'],
       officialSourceRecordIds: [pageRecord(page)],
     })
-    const factionSection = `${source.armies[0]?.section.split(':')[0]}:faction`
-    const faction = { id: source.factionId, name: source.factionName, link: source.artifact.finalUrl }
-    const factionMeta = meta(factionSection, faction, source.armies[0]?.pages[0] ?? 1)
-    merged.factions.push({
-      ...faction,
-      meta: matchedPlayFactionNames.has(source.factionName)
-        ? { ...factionMeta, rulesContextKinds: ['spearhead', 'standard'] }
-        : factionMeta,
-    })
+    if (!existing) {
+      const factionSection = `${source.armies[0]?.section.split(':')[0]}:faction`
+      const faction = { id: source.factionId, name: source.factionName, link: source.artifact.finalUrl }
+      const factionMeta = meta(factionSection, faction, source.armies[0]?.pages[0] ?? 1)
+      merged.factions.push({
+        ...faction,
+        meta: matchedPlayFactionNames.has(source.factionName)
+          ? { ...factionMeta, rulesContextKinds: ['spearhead', 'standard'] }
+          : factionMeta,
+      })
+    }
 
     source.armies.forEach(army => {
       const armyName = source.armyNames[army.name]

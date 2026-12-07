@@ -64,9 +64,9 @@
         ]
       },
       {
-        "id": "reminder:ability:302d1112-d78c-571b-b9b0-75e0a70063a7@turn-phase:hero|active|your|normal|unlimited",
+        "id": "reminder:ability:302d1112-d78c-571b-b9b0-75e0a70063a7@turn-phase:hero|active|your|normal|1:turn:army",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -88,9 +88,9 @@
         ]
       },
       {
-        "id": "reminder:ability:9308e686-baa1-56aa-b1ec-0795737d525d@turn-phase:hero|active|your|normal|1:turn:unit",
+        "id": "reminder:ability:9308e686-baa1-56aa-b1ec-0795737d525d@turn-phase:hero|active|your|normal|1:turn:army",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Chronomantic-Cogs\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Chronomantic-Cogs"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -144,19 +144,13 @@
       {
         "id": "reminder:ability:11b95757-2790-5b75-9e31-e44c5492a8f7@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:a53ced43-b0f6-52c9-83df-c3f0e1537008@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge"
-        ]
-      },
-      {
-        "id": "reminder:ability:a20694fa-c2c0-5cd5-9b8c-2af40624e42c@turn-phase:movement|active|your|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -172,12 +166,6 @@
         ]
       },
       {
-        "id": "reminder:ability:6c2ca0e5-6af5-5e93-be4c-a4b29d75acd2@turn-phase:movement|active|your|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr"
-        ]
-      },
-      {
         "id": "reminder:ability:802b0470-cc72-5976-a5ba-f6ce29840bd5@turn-phase:movement|active|your|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/kruleboyz/Scourge-of-Aqshy-Killaboss-on-Great-Gnashtoof\tartifact:sha256:5a6d40cffcd31f05b49216aa237ba524fcb427bd1553219ac56a521e6bd0e99d#https://wahapedia.ru/aos4/factions/kruleboyz/Scourge-of-Aqshy-Killaboss-on-Great-Gnashtoof"
@@ -186,7 +174,7 @@
       {
         "id": "reminder:ability:466065b9-9885-5ab9-b9f2-fae4de5ec8c6@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Suffocating-Gravetide\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Suffocating-Gravetide"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -204,7 +192,7 @@
       {
         "id": "reminder:ability:e35c45a7-ae61-53d7-97f0-bfb01c6ca11e@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Lauchon-the-Soulseeker\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Lauchon-the-Soulseeker"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -216,14 +204,19 @@
       {
         "id": "reminder:ability:be5095cc-512f-5735-9806-721bf4c20973@turn-phase:movement|active|any|normal|unlimited",
         "links": [
-          "official\tRules Updates\thttps://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf\tartifact:sha256:d78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda#https://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:c5426590-5797-58bf-bbed-f867b0f9ff70@turn-phase:movement|active|enemy|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:935ba56c-564e-58ad-b52c-d16497494685@turn-phase:shooting|active|your|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -246,12 +239,6 @@
         ]
       },
       {
-        "id": "reminder:ability:935ba56c-564e-58ad-b52c-d16497494685@turn-phase:shooting|active|any|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Horrorghast\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Horrorghast"
-        ]
-      },
-      {
         "id": "reminder:ability:52837635-29a5-50b9-9564-669c52f90bd6@turn-phase:shooting|active|enemy|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
@@ -261,6 +248,12 @@
         "id": "reminder:ability:4fa34498-6bd1-5dd6-ae5c-6b983d02e82f@turn-phase:charge|active|your|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:06e6e2ce-56b2-5b13-b4eb-734eb1f94cba@turn-phase:charge|active|your|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -279,12 +272,6 @@
         "id": "reminder:ability:5c87a16f-939f-56b8-9a95-5427c08f16d6@turn-phase:charge|active|any|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/kruleboyz/Kragnos-the-End-of-Empires-1\tartifact:sha256:5a6d40cffcd31f05b49216aa237ba524fcb427bd1553219ac56a521e6bd0e99d#https://wahapedia.ru/aos4/factions/kruleboyz/Kragnos-the-End-of-Empires-1"
-        ]
-      },
-      {
-        "id": "reminder:ability:06e6e2ce-56b2-5b13-b4eb-734eb1f94cba@turn-phase:charge|active|any|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Ravenak-s-Gnashing-Jaws\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Ravenak-s-Gnashing-Jaws"
         ]
       },
       {
@@ -366,6 +353,12 @@
         ]
       },
       {
+        "id": "reminder:ability:a20694fa-c2c0-5cd5-9b8c-2af40624e42c@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
         "id": "reminder:ability:1c7ea8de-07e5-57e7-a11f-7c80db971628@turn-phase:end-of-turn|active|any|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 rules: general s handbook 2026 27\thttps://wahapedia.ru/aos4/the-rules/general-s-handbook-2026-27/\tartifact:sha256:73e580cd0280279d63c7bdf46b31cd02642086cf2168619e2e63677470886ea0#https://wahapedia.ru/aos4/the-rules/general-s-handbook-2026-27/"
@@ -380,7 +373,7 @@
       {
         "id": "reminder:ability:e89c73ba-429b-5086-a8a7-1c282117e80b@turn-phase:end-of-turn|active|any|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -392,7 +385,7 @@
       {
         "id": "reminder:ability:f8016e77-af90-51d4-b4d5-a455161dc60c@turn-phase:end-of-turn|active|any|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -510,15 +503,21 @@
         ]
       },
       {
-        "id": "reminder:ability:4445ee2e-6e15-5a07-9482-a3866c6a0d1d@always|passive|neutral|normal|unlimited",
+        "id": "reminder:ability:28699f54-5f01-5989-b58e-1e1e2bb2d4f1@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#The-Burning-Head\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#The-Burning-Head"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:863cd74f-9e22-5180-8996-b00bfa1bae5c@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:a82fb41f-add1-5929-95ce-70f580ac8d8d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -530,7 +529,7 @@
       {
         "id": "reminder:ability:616b468e-ec9c-5b63-bc22-7f654fedb9ef@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -543,6 +542,12 @@
         "id": "reminder:ability:e4375ab2-90a1-54f5-8c9a-eb16532c9b6e@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:e871aa15-5447-5640-8f40-534d2efaf3a1@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -576,23 +581,21 @@
         ]
       },
       {
-        "id": "reminder:ability:13b6510f-1e07-543a-ac46-cbb7140fdbe9@always|passive|neutral|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal"
-        ]
-      },
-      {
         "id": "reminder:ability:65f3a46a-9725-5976-ab4d-3eaf9d455eb7@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/kruleboyz/Foot-of-Gork\tartifact:sha256:5a6d40cffcd31f05b49216aa237ba524fcb427bd1553219ac56a521e6bd0e99d#https://wahapedia.ru/aos4/factions/kruleboyz/Foot-of-Gork"
         ]
       },
       {
-        "id": "reminder:ability:b0668ed1-c741-5052-965e-003daee4d298@always|passive|neutral|normal|unlimited",
+        "id": "reminder:ability:c59b10cb-0bf8-59ea-98ff-dfd7e0bd390b@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
+        "id": "reminder:ability:eaa9bbca-d039-556b-8635-dadaadce1c1b@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -604,7 +607,7 @@
       {
         "id": "reminder:ability:c190c5a5-1e08-5a3c-a990-455cd67e3993@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -628,7 +631,7 @@
       {
         "id": "reminder:ability:caab41b9-1631-54cb-a0fd-bb948fed032b@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -652,7 +655,7 @@
       {
         "id": "reminder:ability:3e0cf837-7a5a-5958-bcb2-9f90dc627db7@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -664,13 +667,19 @@
       {
         "id": "reminder:ability:b61fce6f-5d4f-5def-9cd9-db89c953b862@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:f37f66a6-a3ae-5e92-820d-5755791ac360@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/kruleboyz/Morkspit-Marsh\tartifact:sha256:5a6d40cffcd31f05b49216aa237ba524fcb427bd1553219ac56a521e6bd0e99d#https://wahapedia.ru/aos4/factions/kruleboyz/Morkspit-Marsh"
+        ]
+      },
+      {
+        "id": "reminder:ability:608533d1-d50d-5646-b0a3-dd2b91515088@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -733,9 +742,9 @@
         ]
       },
       {
-        "id": "reminder:ability:302d1112-d78c-571b-b9b0-75e0a70063a7@turn-phase:hero|active|your|normal|unlimited",
+        "id": "reminder:ability:302d1112-d78c-571b-b9b0-75e0a70063a7@turn-phase:hero|active|your|normal|1:turn:army",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -763,9 +772,9 @@
         ]
       },
       {
-        "id": "reminder:ability:9308e686-baa1-56aa-b1ec-0795737d525d@turn-phase:hero|active|your|normal|1:turn:unit",
+        "id": "reminder:ability:9308e686-baa1-56aa-b1ec-0795737d525d@turn-phase:hero|active|your|normal|1:turn:army",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Chronomantic-Cogs\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Chronomantic-Cogs"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -787,12 +796,6 @@
         ]
       },
       {
-        "id": "reminder:ability:488a9d3b-c1fc-5875-a979-04423ad1ca16@turn-phase:hero|active|any|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulsnare-Shackles\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulsnare-Shackles"
-        ]
-      },
-      {
         "id": "reminder:ability:8a82ab28-b78f-5d34-b209-f58d5f1349d8@turn-phase:hero|active|any|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
@@ -807,25 +810,19 @@
       {
         "id": "reminder:ability:11b95757-2790-5b75-9e31-e44c5492a8f7@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:a53ced43-b0f6-52c9-83df-c3f0e1537008@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:6729850d-e282-5aca-9d5b-3fcd9e5fab55@turn-phase:movement|active|your|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/sons-of-behemat/Warstomper-Mega-Gargant\tartifact:sha256:dea54a2b54e3d25ce1cea8c588de7e93008dcd40f3258eb11892a35835335fbb#https://wahapedia.ru/aos4/factions/sons-of-behemat/Warstomper-Mega-Gargant"
-        ]
-      },
-      {
-        "id": "reminder:ability:a20694fa-c2c0-5cd5-9b8c-2af40624e42c@turn-phase:movement|active|your|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish"
         ]
       },
       {
@@ -841,15 +838,9 @@
         ]
       },
       {
-        "id": "reminder:ability:6c2ca0e5-6af5-5e93-be4c-a4b29d75acd2@turn-phase:movement|active|your|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr"
-        ]
-      },
-      {
         "id": "reminder:ability:466065b9-9885-5ab9-b9f2-fae4de5ec8c6@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Suffocating-Gravetide\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Suffocating-Gravetide"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -865,6 +856,12 @@
         ]
       },
       {
+        "id": "reminder:ability:b6ceafd7-aefc-558b-b8b4-33ec46f05054@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
         "id": "reminder:ability:a360c53c-df0a-50fb-85f9-10fabc7219c5@turn-phase:movement|active|your|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: sons of behemat\thttps://wahapedia.ru/aos4/factions/sons-of-behemat/\tartifact:sha256:f2b788915a46a9cf7ab54fd0e945e61ad751e9506d2a3c3b6c62ca8f3203c46d#https://wahapedia.ru/aos4/factions/sons-of-behemat/"
@@ -873,7 +870,7 @@
       {
         "id": "reminder:ability:e35c45a7-ae61-53d7-97f0-bfb01c6ca11e@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Lauchon-the-Soulseeker\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Lauchon-the-Soulseeker"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -885,14 +882,19 @@
       {
         "id": "reminder:ability:be5095cc-512f-5735-9806-721bf4c20973@turn-phase:movement|active|any|normal|unlimited",
         "links": [
-          "official\tRules Updates\thttps://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf\tartifact:sha256:d78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda#https://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:c5426590-5797-58bf-bbed-f867b0f9ff70@turn-phase:movement|active|enemy|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:935ba56c-564e-58ad-b52c-d16497494685@turn-phase:shooting|active|your|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -911,12 +913,6 @@
         "id": "reminder:ability:4881aaf7-def5-5e66-9134-4a04ed3d4872@turn-phase:shooting|active|any|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/sons-of-behemat/Rock-hurlers\tartifact:sha256:dea54a2b54e3d25ce1cea8c588de7e93008dcd40f3258eb11892a35835335fbb#https://wahapedia.ru/aos4/factions/sons-of-behemat/Rock-hurlers"
-        ]
-      },
-      {
-        "id": "reminder:ability:935ba56c-564e-58ad-b52c-d16497494685@turn-phase:shooting|active|any|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Horrorghast\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Horrorghast"
         ]
       },
       {
@@ -944,6 +940,12 @@
         ]
       },
       {
+        "id": "reminder:ability:06e6e2ce-56b2-5b13-b4eb-734eb1f94cba@turn-phase:charge|active|your|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
         "id": "reminder:ability:0620cad6-a0d5-59d0-9f0f-ebf888de3ee9@turn-phase:charge|active|your|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/sons-of-behemat/Kragnos-the-End-of-Empires\tartifact:sha256:dea54a2b54e3d25ce1cea8c588de7e93008dcd40f3258eb11892a35835335fbb#https://wahapedia.ru/aos4/factions/sons-of-behemat/Kragnos-the-End-of-Empires"
@@ -959,12 +961,6 @@
         "id": "reminder:ability:d685b45c-de84-56e1-91ea-7014bfab7884@turn-phase:charge|active|any|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/sons-of-behemat/Kragnos-the-End-of-Empires\tartifact:sha256:dea54a2b54e3d25ce1cea8c588de7e93008dcd40f3258eb11892a35835335fbb#https://wahapedia.ru/aos4/factions/sons-of-behemat/Kragnos-the-End-of-Empires"
-        ]
-      },
-      {
-        "id": "reminder:ability:06e6e2ce-56b2-5b13-b4eb-734eb1f94cba@turn-phase:charge|active|any|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Ravenak-s-Gnashing-Jaws\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Ravenak-s-Gnashing-Jaws"
         ]
       },
       {
@@ -995,6 +991,12 @@
         "id": "reminder:ability:6845a1f7-f5f5-5eeb-80bd-64aaab4b8209@turn-phase:combat|active|any|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:ab529217-a8b5-5ac3-bef9-a21a76709db0@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1034,9 +1036,9 @@
         ]
       },
       {
-        "id": "reminder:ability:bbb5d16d-7b1f-5a92-bca3-25ce0762967f@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "id": "reminder:ability:a20694fa-c2c0-5cd5-9b8c-2af40624e42c@turn-phase:end-of-turn|active|any|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Krondspine-Incarnate-of-Ghur\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Krondspine-Incarnate-of-Ghur"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1048,7 +1050,7 @@
       {
         "id": "reminder:ability:e89c73ba-429b-5086-a8a7-1c282117e80b@turn-phase:end-of-turn|active|any|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1060,7 +1062,7 @@
       {
         "id": "reminder:ability:f8016e77-af90-51d4-b4d5-a455161dc60c@turn-phase:end-of-turn|active|any|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1109,12 +1111,6 @@
         "id": "reminder:ability:49cc25e2-52ae-55ad-905e-cb375a39e7fd@reaction|reaction|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
-        ]
-      },
-      {
-        "id": "reminder:ability:ecb5405b-f475-54a4-a3a0-47a16e683c1c@always|passive|neutral|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Krondspine-Incarnate-of-Ghur\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Krondspine-Incarnate-of-Ghur"
         ]
       },
       {
@@ -1173,15 +1169,15 @@
         ]
       },
       {
-        "id": "reminder:ability:928cc241-fedb-543d-94dd-a9632d60c744@always|passive|neutral|normal|unlimited",
+        "id": "reminder:ability:28699f54-5f01-5989-b58e-1e1e2bb2d4f1@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Prismatic-Palisade\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Prismatic-Palisade"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
-        "id": "reminder:ability:4445ee2e-6e15-5a07-9482-a3866c6a0d1d@always|passive|neutral|normal|unlimited",
+        "id": "reminder:ability:a14749df-213d-577c-a2df-c525a33f19d0@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#The-Burning-Head\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#The-Burning-Head"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1191,15 +1187,27 @@
         ]
       },
       {
+        "id": "reminder:ability:a82fb41f-add1-5929-95ce-70f580ac8d8d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
         "id": "reminder:ability:d40142ba-52f9-5cba-b8fa-57a975590999@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Quicksilver-Swords\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Quicksilver-Swords"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
+        "id": "reminder:ability:84b8b0d9-ec4e-5488-be4b-34bde66f708f@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:616b468e-ec9c-5b63-bc22-7f654fedb9ef@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1222,6 +1230,12 @@
         ]
       },
       {
+        "id": "reminder:ability:e871aa15-5447-5640-8f40-534d2efaf3a1@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
         "id": "reminder:ability:1411a208-8a59-5bda-9fbe-1a53c854a7d2@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
@@ -1234,23 +1248,21 @@
         ]
       },
       {
-        "id": "reminder:ability:13b6510f-1e07-543a-ac46-cbb7140fdbe9@always|passive|neutral|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal"
-        ]
-      },
-      {
         "id": "reminder:ability:a5052dbd-bc38-5688-addd-a8abe374e8fc@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulsnare-Shackles\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulsnare-Shackles"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
-        "id": "reminder:ability:b0668ed1-c741-5052-965e-003daee4d298@always|passive|neutral|normal|unlimited",
+        "id": "reminder:ability:c59b10cb-0bf8-59ea-98ff-dfd7e0bd390b@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
+        "id": "reminder:ability:eaa9bbca-d039-556b-8635-dadaadce1c1b@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1262,7 +1274,7 @@
       {
         "id": "reminder:ability:c190c5a5-1e08-5a3c-a990-455cd67e3993@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1274,7 +1286,7 @@
       {
         "id": "reminder:ability:caab41b9-1631-54cb-a0fd-bb948fed032b@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1292,13 +1304,13 @@
       {
         "id": "reminder:ability:3e0cf837-7a5a-5958-bcb2-9f90dc627db7@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Geminids-of-Uhl-Gysh"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:b61fce6f-5d4f-5def-9cd9-db89c953b862@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1314,6 +1326,12 @@
         ]
       },
       {
+        "id": "reminder:ability:608533d1-d50d-5646-b0a3-dd2b91515088@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
         "id": "reminder:ability:b0e43ddf-eaa3-571c-9783-8fc41c00b338@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
@@ -1322,7 +1340,7 @@
       {
         "id": "reminder:ability:53f762b2-88ec-57c9-98b0-742b07f1e99e@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Krondspine-Incarnate-of-Ghur\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Krondspine-Incarnate-of-Ghur"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       }
     ]
@@ -1379,9 +1397,9 @@
         ]
       },
       {
-        "id": "reminder:ability:302d1112-d78c-571b-b9b0-75e0a70063a7@turn-phase:hero|active|your|normal|unlimited",
+        "id": "reminder:ability:302d1112-d78c-571b-b9b0-75e0a70063a7@turn-phase:hero|active|your|normal|1:turn:army",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1477,19 +1495,13 @@
       {
         "id": "reminder:ability:11b95757-2790-5b75-9e31-e44c5492a8f7@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:a53ced43-b0f6-52c9-83df-c3f0e1537008@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge"
-        ]
-      },
-      {
-        "id": "reminder:ability:a20694fa-c2c0-5cd5-9b8c-2af40624e42c@turn-phase:movement|active|your|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1499,15 +1511,9 @@
         ]
       },
       {
-        "id": "reminder:ability:6c2ca0e5-6af5-5e93-be4c-a4b29d75acd2@turn-phase:movement|active|your|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr"
-        ]
-      },
-      {
         "id": "reminder:ability:466065b9-9885-5ab9-b9f2-fae4de5ec8c6@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Suffocating-Gravetide\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Suffocating-Gravetide"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1531,7 +1537,7 @@
       {
         "id": "reminder:ability:e35c45a7-ae61-53d7-97f0-bfb01c6ca11e@turn-phase:movement|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Lauchon-the-Soulseeker\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Lauchon-the-Soulseeker"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1543,8 +1549,7 @@
       {
         "id": "reminder:ability:be5095cc-512f-5735-9806-721bf4c20973@turn-phase:movement|active|any|normal|unlimited",
         "links": [
-          "official\tRules Updates\thttps://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf\tartifact:sha256:d78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda#https://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1554,15 +1559,15 @@
         ]
       },
       {
-        "id": "reminder:ability:31ba5a11-583b-5497-bca9-0cf4f206b48d@turn-phase:shooting|active|your|normal|unlimited",
+        "id": "reminder:ability:935ba56c-564e-58ad-b52c-d16497494685@turn-phase:shooting|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
-        "id": "reminder:ability:935ba56c-564e-58ad-b52c-d16497494685@turn-phase:shooting|active|any|normal|unlimited",
+        "id": "reminder:ability:31ba5a11-583b-5497-bca9-0cf4f206b48d@turn-phase:shooting|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Horrorghast\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Horrorghast"
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
         ]
       },
       {
@@ -1584,9 +1589,9 @@
         ]
       },
       {
-        "id": "reminder:ability:06e6e2ce-56b2-5b13-b4eb-734eb1f94cba@turn-phase:charge|active|any|normal|unlimited",
+        "id": "reminder:ability:06e6e2ce-56b2-5b13-b4eb-734eb1f94cba@turn-phase:charge|active|your|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Ravenak-s-Gnashing-Jaws\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Ravenak-s-Gnashing-Jaws"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1644,6 +1649,12 @@
         ]
       },
       {
+        "id": "reminder:ability:a20694fa-c2c0-5cd5-9b8c-2af40624e42c@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
         "id": "reminder:ability:1c7ea8de-07e5-57e7-a11f-7c80db971628@turn-phase:end-of-turn|active|any|normal|1:turn:army",
         "links": [
           "secondary\tWahapedia AoS 4 rules: general s handbook 2026 27\thttps://wahapedia.ru/aos4/the-rules/general-s-handbook-2026-27/\tartifact:sha256:73e580cd0280279d63c7bdf46b31cd02642086cf2168619e2e63677470886ea0#https://wahapedia.ru/aos4/the-rules/general-s-handbook-2026-27/"
@@ -1652,7 +1663,7 @@
       {
         "id": "reminder:ability:e89c73ba-429b-5086-a8a7-1c282117e80b@turn-phase:end-of-turn|active|any|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1664,7 +1675,7 @@
       {
         "id": "reminder:ability:f8016e77-af90-51d4-b4d5-a455161dc60c@turn-phase:end-of-turn|active|any|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Emerald-Lifeswarm"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1752,9 +1763,9 @@
         ]
       },
       {
-        "id": "reminder:ability:4445ee2e-6e15-5a07-9482-a3866c6a0d1d@always|passive|neutral|normal|unlimited",
+        "id": "reminder:ability:28699f54-5f01-5989-b58e-1e1e2bb2d4f1@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#The-Burning-Head\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#The-Burning-Head"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1796,7 +1807,7 @@
       {
         "id": "reminder:ability:616b468e-ec9c-5b63-bc22-7f654fedb9ef@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1815,6 +1826,12 @@
         "id": "reminder:ability:826ff987-d3b1-5e33-8377-5a8826eecaf7@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/lumineth-realm-lords/Alarith-Stoneguard\tartifact:sha256:8da61ad544791701e3594a491884f24e4baed71fae85b5735ca05771ca0813a4#https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Alarith-Stoneguard"
+        ]
+      },
+      {
+        "id": "reminder:ability:e871aa15-5447-5640-8f40-534d2efaf3a1@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1848,18 +1865,22 @@
         ]
       },
       {
-        "id": "reminder:ability:13b6510f-1e07-543a-ac46-cbb7140fdbe9@always|passive|neutral|normal|unlimited",
-        "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Shards-of-Valagharr",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Soulscream-Bridge",
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Umbral-Spellportal"
-        ]
-      },
-      {
         "id": "reminder:ability:bddd8bbb-f30b-5dbb-98de-0771271b1394@always|passive|neutral|normal|unlimited",
         "links": [
           "official\tRules Updates\thttps://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf\tartifact:sha256:d78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda#https://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf",
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/lumineth-realm-lords/Sanctum-of-Amyntok\tartifact:sha256:8da61ad544791701e3594a491884f24e4baed71fae85b5735ca05771ca0813a4#https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Sanctum-of-Amyntok"
+        ]
+      },
+      {
+        "id": "reminder:ability:c59b10cb-0bf8-59ea-98ff-dfd7e0bd390b@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
+        "id": "reminder:ability:eaa9bbca-d039-556b-8635-dadaadce1c1b@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1871,13 +1892,13 @@
       {
         "id": "reminder:ability:c190c5a5-1e08-5a3c-a990-455cd67e3993@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Malevolent-Maelstrom"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
         "id": "reminder:ability:caab41b9-1631-54cb-a0fd-bb948fed032b@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Purple-Sun-of-Shyish"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1913,7 +1934,13 @@
       {
         "id": "reminder:ability:b61fce6f-5d4f-5def-9cd9-db89c953b862@always|passive|neutral|normal|unlimited",
         "links": [
-          "secondary\tWahapedia AoS 4 warscroll: endless spells\thttps://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum\tartifact:sha256:81f5860a9bd577bce0bb2924009816b6986923cec37423ccc918971fc8ad3ae1#https://wahapedia.ru/aos4/factions/endless-spells/#Aethervoid-Pendulum"
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
+        ]
+      },
+      {
+        "id": "reminder:ability:608533d1-d50d-5646-b0a3-dd2b91515088@always|passive|neutral|normal|unlimited",
+        "links": [
+          "official\tEndless Spells Update\thttps://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf\tartifact:sha256:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6#https://assets.warhammer-community.com/eng_06-12_aos_christmas_endless_spells-vplynslvun-9pk8z0p94t.pdf"
         ]
       },
       {
@@ -1938,6 +1965,1066 @@
         "id": "reminder:ability:6a584887-208a-5603-8628-20df4be1fc50@always|passive|neutral|normal|unlimited",
         "links": [
           "secondary\tWahapedia AoS 4 warscroll: warscrolls.html\thttps://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Bannerblade\tartifact:sha256:8da61ad544791701e3594a491884f24e4baed71fae85b5735ca05771ca0813a4#https://wahapedia.ru/aos4/factions/lumineth-realm-lords/Vanari-Bannerblade"
+        ]
+      }
+    ]
+  },
+  {
+    "faction": "Cities of Sigmar",
+    "rulesContextId": "rules-context:90000000-0000-4000-8000-000000000002",
+    "reminders": [
+      {
+        "id": "reminder:ability:d86dcbde-9e3e-5b6c-90ae-797a490ff3e2@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:26a233ca-96db-51af-bbf1-773ee88a67fa@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:925adcfc-4d01-571c-a761-0c2c2fb91887@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:df3192a4-34a9-5f0b-86d1-5d7e0b4a572f@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon"
+        ]
+      },
+      {
+        "id": "reminder:ability:970fedbc-effa-50f7-be80-872b8a079a1f@deployment|active|neutral|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:dadbe49a-a9f6-5cc1-84da-527e7d89a774@battle-round-start|active|neutral|normal|1:battle-round:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:22bb8604-afdb-55d4-8146-219aa53886a6@turn-phase:start-of-turn|active|any|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:ffe5fe0f-b3d2-594e-9313-2ac7b88d7b87@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon"
+        ]
+      },
+      {
+        "id": "reminder:ability:e9aafd4e-1e3c-51a9-9110-84960b81b3e9@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard"
+        ]
+      },
+      {
+        "id": "reminder:ability:a310ae1d-8331-5f7d-b27b-ad9027034511@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company"
+        ]
+      },
+      {
+        "id": "reminder:ability:70d4c214-0b95-54a5-9c3b-0cf94f19ca61@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots"
+        ]
+      },
+      {
+        "id": "reminder:ability:90f44d92-3681-52c2-a61c-c83df76be942@turn-phase:hero|active|your|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:1da41ac2-896c-5dbb-a574-3bb83ad4f144@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots"
+        ]
+      },
+      {
+        "id": "reminder:ability:5e9273d1-3db1-553b-a79b-af4de19a543b@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard"
+        ]
+      },
+      {
+        "id": "reminder:ability:0f8e7e7d-4130-56f2-a987-5605cc2de24b@turn-phase:movement|active|your|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:8f6e9de0-a814-5a53-a434-d0e433b0ec26@turn-phase:movement|active|your|normal|1:turn:unit",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: fire and jade\thttps://wahapedia.ru/aos4/the-rules/fire-and-jade/\tartifact:sha256:8387b115f8b76c82a713d5494aa0fdb2c7589c01459832059df90970ccdae680#https://wahapedia.ru/aos4/the-rules/fire-and-jade/"
+        ]
+      },
+      {
+        "id": "reminder:ability:fc5bf8ab-67cf-5ae2-a3b3-2300e99e327e@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company"
+        ]
+      },
+      {
+        "id": "reminder:ability:a1230e7f-0e61-54ce-bdb5-d03eaaed9645@turn-phase:movement|active|your|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:5e59818f-2afb-5ad9-9924-a83b9c051a00@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b8d934e3-dbba-5918-b559-a554eb590e16@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:105b4ef1-0edd-5944-b967-042d860b9ac8@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:fedbe5b0-d340-5dcc-96ae-cb7963092f2a@turn-phase:movement|active|your|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:fe08039b-ee7b-590e-8b6a-ef76bd13df41@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "official\tSpearhead: Cities of Sigmar - Zenestra's Zealots\thttps://assets.warhammer-community.com/eng_13-05_aos_spearhead_cities_of_sigmar_zenestra-s_zealots-jiv98kvc9n-nhjktzu4pc.pdf\tartifact:sha256:57dd24b01270ab5fa01b1860db2f30c229016c5e1c4b3e27076ef3e3920942c6#https://assets.warhammer-community.com/eng_13-05_aos_spearhead_cities_of_sigmar_zenestra-s_zealots-jiv98kvc9n-nhjktzu4pc.pdf",
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:93819e94-4fec-5c9c-987c-9c72a4ae57b1@turn-phase:movement|active|your|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:d060963b-f399-5ec7-978b-1d336e27f1a8@turn-phase:shooting|active|your|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon"
+        ]
+      },
+      {
+        "id": "reminder:ability:92de0f14-c454-5b77-a6ce-d0c6c8968bde@turn-phase:shooting|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon"
+        ]
+      },
+      {
+        "id": "reminder:ability:31ba5a11-583b-5497-bca9-0cf4f206b48d@turn-phase:shooting|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:17d78a05-ab13-545f-9fcc-c28eb85a5898@turn-phase:shooting|active|your|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:902ed580-9abb-5cb4-8dfc-8cba8c1871f1@turn-phase:shooting|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:f1c02a1f-a94e-50c1-8c07-a17b7026f585@turn-phase:shooting|active|enemy|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:4fa34498-6bd1-5dd6-ae5c-6b983d02e82f@turn-phase:charge|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:f6e40f3b-aaa0-5ead-a207-759691966d5b@turn-phase:charge|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company"
+        ]
+      },
+      {
+        "id": "reminder:ability:2e749e91-4395-50f4-b2f4-1e7ec2f8694b@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:5fa64cbb-cbc5-578c-b382-ac0f85aea922@turn-phase:combat|active|any|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:773ef309-2257-5839-aa9f-709d6ab25dc6@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots"
+        ]
+      },
+      {
+        "id": "reminder:ability:6845a1f7-f5f5-5eeb-80bd-64aaab4b8209@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:8831fe13-c15f-52c6-b173-1e5844aba127@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard"
+        ]
+      },
+      {
+        "id": "reminder:ability:af373b51-5899-53d2-a6fb-909dfd47a950@turn-phase:combat|active|enemy|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:98607f93-6f8e-530c-8f7d-e4237f04f737@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:398525c9-705e-5efc-aeec-f9e91bf73b26@turn-phase:end-of-turn|active|any|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard"
+        ]
+      },
+      {
+        "id": "reminder:ability:01266aae-f84b-5304-ad83-af8fd0cadcb4@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Sentinels-of-Embergard"
+        ]
+      },
+      {
+        "id": "reminder:ability:d28050c3-3396-5ac2-a1be-04d2b96e5ca1@reaction|reaction|neutral|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:ce8d3cac-6e04-54b9-8695-9d38e67b9225@reaction|reaction|neutral|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:0913a5cf-18c1-576a-ad9e-0261e51342d2@reaction|reaction|neutral|normal|1:turn:unit",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots"
+        ]
+      },
+      {
+        "id": "reminder:ability:4b4ab7bc-2dca-5ad0-a6b1-b2c71b725a4d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Fusil-Platoon"
+        ]
+      },
+      {
+        "id": "reminder:ability:b4d40573-ec23-55b5-9b46-ea8d57f680bc@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:0063864e-2a5a-599a-85e2-00c9e3e907ad@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:34ac2d3a-6217-5703-884f-56181b63f274@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:3ca092cb-79c1-507c-a2d9-6c0c123e334a@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b72bfdeb-33fa-5d48-ba56-8b9d1d13003d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:e4375ab2-90a1-54f5-8c9a-eb16532c9b6e@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:9dda1eeb-2a72-5473-b67d-fe469a1ac99d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:9377eaca-2a50-5ae8-93c5-4f2a345d8280@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots"
+        ]
+      },
+      {
+        "id": "reminder:ability:ff50d496-6bf5-555f-9066-3fe46fe47195@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:bbd68494-30ff-5c08-b1db-9387cd55ecbe@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:1411a208-8a59-5bda-9fbe-1a53c854a7d2@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:bf2e2ba2-b7f9-57ab-9b11-521d5daddce6@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:d315c2d0-fe2f-5bca-96e2-848965de9745@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:d4c952de-ffc9-5d48-a39f-0027baa726cc@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/"
+        ]
+      },
+      {
+        "id": "reminder:ability:d17d41d4-4dff-5177-af7c-6e55c31073a3@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Zenestra-s-Zealots"
+        ]
+      },
+      {
+        "id": "reminder:ability:114c971e-1e53-5bda-a2c2-264095b96daf@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: cities of sigmar\thttps://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company\tartifact:sha256:d648ad20a07995a84d60f077a072946da64ff119bc971c33c2ed050179b106f4#https://wahapedia.ru/aos4/factions/cities-of-sigmar/#Castelite-Company"
+        ]
+      },
+      {
+        "id": "reminder:ability:b0e43ddf-eaa3-571c-9783-8fc41c00b338@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      }
+    ]
+  },
+  {
+    "faction": "Ogor Mawtribes",
+    "rulesContextId": "rules-context:90000000-0000-4000-8000-000000000002",
+    "reminders": [
+      {
+        "id": "reminder:ability:d86dcbde-9e3e-5b6c-90ae-797a490ff3e2@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:26a233ca-96db-51af-bbf1-773ee88a67fa@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:925adcfc-4d01-571c-a761-0c2c2fb91887@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:0be0eba7-a58a-5fc0-874c-0855708e1595@battle-round-start|active|neutral|normal|1:battle:army",
+        "links": [
+          "official\tSpearhead: Ogor Mawtribes - Warglutt Marauders\thttps://assets.warhammer-community.com/eng_15-07_aos_spearhead_ogor_mawtribes_warglutt_marauders-l0ewnuqqj7-sqi5tjabsr.pdf\tartifact:sha256:e04b8c1239d45585ff2fe96aa930fb5dfed7507909699a8435a17aa72a3cc797#https://assets.warhammer-community.com/eng_15-07_aos_spearhead_ogor_mawtribes_warglutt_marauders-l0ewnuqqj7-sqi5tjabsr.pdf",
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:8693659e-b896-56a2-a1f5-276e1e5227fc@battle-round-start:1|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:3d487b3e-93c9-5ee0-977c-cc57d6af471a@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:ef1402e0-85f8-591a-bfa3-46cffc78dc88@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt"
+        ]
+      },
+      {
+        "id": "reminder:ability:d71417b1-f3b5-5a18-abd1-e76ded5803a7@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-2\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-2"
+        ]
+      },
+      {
+        "id": "reminder:ability:af3777b5-231f-5c57-b3d3-96bc167585a5@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Butcher-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Butcher-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:8076f41c-7ec7-57d0-85d4-1693e71381fc@turn-phase:hero|active|any|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gutseers-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gutseers-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:49ca1314-dd7d-5d58-bd9e-194a96c2df3c@turn-phase:hero|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:e446fea7-ee3a-5f7f-90de-e42b981f11b3@turn-phase:hero|active|any|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:2fe9fed6-5f43-555b-baba-685319b80879@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "official\tSpearhead: Ogor Mawtribes - Tyrant's Bellow\thttps://assets.warhammer-community.com/eng_aos_spearhead_ogor_tyrant-s_bellow-2x4dua4hul-ybq3296fth.pdf\tartifact:sha256:c210be1999d6a29de4da02744fe03cb87bf5c84a194a7a8a6631800cc4796633#https://assets.warhammer-community.com/eng_aos_spearhead_ogor_tyrant-s_bellow-2x4dua4hul-ybq3296fth.pdf",
+          "official\tRules Updates\thttps://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf\tartifact:sha256:d78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda#https://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf",
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:8f6e9de0-a814-5a53-a434-d0e433b0ec26@turn-phase:movement|active|your|normal|1:turn:unit",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: fire and jade\thttps://wahapedia.ru/aos4/the-rules/fire-and-jade/\tartifact:sha256:8387b115f8b76c82a713d5494aa0fdb2c7589c01459832059df90970ccdae680#https://wahapedia.ru/aos4/the-rules/fire-and-jade/"
+        ]
+      },
+      {
+        "id": "reminder:ability:138220f6-9b44-50e8-a322-ee34a659cf7a@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "official\tSpearhead: Ogor Mawtribes - Scrapglutt\thttps://assets.warhammer-community.com/eng_01-04_aos_spearhead_ogor_mawtribes_scrapglutt-rscn8zyfsn-ersmm4yxe3.pdf\tartifact:sha256:2e4490a3a02581d685878f49373974e465570437d5e3838b25c4de21e9e84027#https://assets.warhammer-community.com/eng_01-04_aos_spearhead_ogor_mawtribes_scrapglutt-rscn8zyfsn-ersmm4yxe3.pdf",
+          "official\tRules Updates\thttps://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf\tartifact:sha256:d78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda#https://assets.warhammer-community.com/eng_18-11_aos_core&key_rules_updates-rpedzeoxhy-dfkljutao4.pdf",
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:ac3f5edd-265b-5037-a72e-5b0298539e6e@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "official\tSpearhead: Ogor Mawtribes - Warglutt Marauders\thttps://assets.warhammer-community.com/eng_15-07_aos_spearhead_ogor_mawtribes_warglutt_marauders-l0ewnuqqj7-sqi5tjabsr.pdf\tartifact:sha256:e04b8c1239d45585ff2fe96aa930fb5dfed7507909699a8435a17aa72a3cc797#https://assets.warhammer-community.com/eng_15-07_aos_spearhead_ogor_mawtribes_warglutt_marauders-l0ewnuqqj7-sqi5tjabsr.pdf",
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:74df2d8e-3a25-5901-a8f2-63fd5d771ffa@turn-phase:movement|active|your|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:5e59818f-2afb-5ad9-9924-a83b9c051a00@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b8d934e3-dbba-5918-b559-a554eb590e16@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:105b4ef1-0edd-5944-b967-042d860b9ac8@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:a6b10d1e-8907-5068-8e7a-c45deaa9df4f@turn-phase:movement|active|any|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:28fe8cca-64d3-5bab-8f52-16bc80c467eb@turn-phase:movement|active|enemy|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:561b6fb7-78a8-5883-b050-10bb6a5831c9@turn-phase:shooting|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt"
+        ]
+      },
+      {
+        "id": "reminder:ability:31ba5a11-583b-5497-bca9-0cf4f206b48d@turn-phase:shooting|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:4fa34498-6bd1-5dd6-ae5c-6b983d02e82f@turn-phase:charge|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:72243f03-7b5e-530c-b2d6-915bf56e836a@turn-phase:charge|active|any|normal|1:phase:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:6a07ac04-ae7e-5452-96c6-4b26e8862b07@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:4ad26be0-82be-559a-b340-a8698c80f5c3@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:6845a1f7-f5f5-5eeb-80bd-64aaab4b8209@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:daa6c284-81b4-583d-a230-0894d6980149@turn-phase:combat|active|any|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Maulbeast-Cavalry-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Maulbeast-Cavalry-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:29fe7949-94a9-50a5-8695-a7f0ffb6fa03@turn-phase:end-of-turn|active|your|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:dc69476c-b33e-51d3-92b9-f156d259de5e@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:c6f5740f-912d-5ee6-b5d1-e115b0a02f69@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:8cc18f45-09f2-59e4-99b6-82b05d995f0f@turn-phase:end-of-turn|active|any|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b514e86f-f254-5432-9df1-b9c57e89065b@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gnoblars-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gnoblars-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:bc2dde6f-d639-54f1-8d11-7e20172c26f8@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:15feb650-52b0-5f85-a4c0-7978630fdf07@reaction|reaction|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Butcher-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Butcher-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:6ef24911-5bbb-5629-b8a1-db55d98eaa56@reaction|reaction|neutral|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:80d3b64a-42f3-501a-a595-c0fd9086862d@reaction|reaction|neutral|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:915a168f-8d67-5483-8f67-6857e62afc6d@reaction|reaction|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:e050b0c5-be7d-5af3-ac31-4e01a401a068@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Cleavers-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Cleavers-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:ca45ac32-96cf-5397-bee4-4465e2f4af9d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gorger-Mawpack-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gorger-Mawpack-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:9896c5ec-83e7-5909-8c7f-d2b0b40dfb9a@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:6303653e-c0ac-58b0-a5d5-de6ca3ec882d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:d9234742-3986-55c4-9601-2fd3b261fd1c@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:9dbb862c-6474-5e85-a0d8-e50447e0c73e@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt"
+        ]
+      },
+      {
+        "id": "reminder:ability:db5280c6-b04a-5024-8487-6a348ef3cabf@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow"
+        ]
+      },
+      {
+        "id": "reminder:ability:a4acc4cb-cb57-5c8b-8c69-df912d99dc33@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:1f7f0ddb-d2a6-5fa1-8dcc-3d81d5f9c8a7@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow"
+        ]
+      },
+      {
+        "id": "reminder:ability:e4375ab2-90a1-54f5-8c9a-eb16532c9b6e@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:57142c2d-c7dd-5953-af8f-ed876acc3791@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:1411a208-8a59-5bda-9fbe-1a53c854a7d2@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b0d011c8-ae86-55c2-8889-5c83a62e6145@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow"
+        ]
+      },
+      {
+        "id": "reminder:ability:c6818a87-3916-5554-9fd4-237fd1336ec6@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:5f2ceb48-49c0-5959-ae1e-61071b09a96d@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:8c0b4926-7a54-5511-a619-7b80df6c3e50@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:80b26633-8d8a-50f2-bc99-9310669e6e4b@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Tyrant-s-Bellow"
+        ]
+      },
+      {
+        "id": "reminder:ability:e16e9705-73d7-5698-bdde-615bc58e30b8@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Scrapglutt"
+        ]
+      },
+      {
+        "id": "reminder:ability:7d4ad668-c720-51b8-814c-6d8c23bfb233@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Ironguts-2\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Ironguts-2"
+        ]
+      },
+      {
+        "id": "reminder:ability:a0d01e5d-0cbc-5399-8ef2-c681e08ea8de@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gluttons-1\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/#Gluttons-1"
+        ]
+      },
+      {
+        "id": "reminder:ability:23012a61-fbb7-5b27-9267-11f4bb23a1ba@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b0e43ddf-eaa3-571c-9783-8fc41c00b338@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:0e111e86-0e1e-564e-9b02-caf19aa218e8@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: ogor mawtribes\thttps://wahapedia.ru/aos4/factions/ogor-mawtribes/\tartifact:sha256:db119300b76f9652c1c31b027313931cc5a395d1015546ddfe03969f4bc8e969#https://wahapedia.ru/aos4/factions/ogor-mawtribes/"
+        ]
+      }
+    ]
+  },
+  {
+    "faction": "Skaven",
+    "rulesContextId": "rules-context:90000000-0000-4000-8000-000000000002",
+    "reminders": [
+      {
+        "id": "reminder:ability:d86dcbde-9e3e-5b6c-90ae-797a490ff3e2@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:26a233ca-96db-51af-bbf1-773ee88a67fa@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:925adcfc-4d01-571c-a761-0c2c2fb91887@deployment|active|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:7579e118-4bec-5179-8018-a876291f999a@deployment|active|neutral|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:a6a18291-b900-514b-8c26-6e685d9648a3@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack"
+        ]
+      },
+      {
+        "id": "reminder:ability:e489bb0e-4884-5270-9f06-b2fb43934a7f@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:3a8a352e-e4c8-59bc-89e6-7c78030e02d7@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack",
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:1da3b66d-4476-5e87-84bc-b0892d122929@turn-phase:hero|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack",
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:8f6e9de0-a814-5a53-a434-d0e433b0ec26@turn-phase:movement|active|your|normal|1:turn:unit",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: fire and jade\thttps://wahapedia.ru/aos4/the-rules/fire-and-jade/\tartifact:sha256:8387b115f8b76c82a713d5494aa0fdb2c7589c01459832059df90970ccdae680#https://wahapedia.ru/aos4/the-rules/fire-and-jade/"
+        ]
+      },
+      {
+        "id": "reminder:ability:e0f1917d-5179-54c1-bff6-b16d5225d715@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:5e59818f-2afb-5ad9-9924-a83b9c051a00@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b8d934e3-dbba-5918-b559-a554eb590e16@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:105b4ef1-0edd-5944-b967-042d860b9ac8@turn-phase:movement|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:adb0bcbd-a1df-560e-b0cf-46e354b21ce7@turn-phase:movement|active|your|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:43509989-ca61-5c4b-bbfb-70488a6f4813@turn-phase:movement|active|enemy|normal|1:phase:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:31ba5a11-583b-5497-bca9-0cf4f206b48d@turn-phase:shooting|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:bc7c5fdd-bbef-5c98-945b-330ae90f7066@turn-phase:shooting|active|your|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:78e1d328-3c79-5b38-ba68-761963002b01@turn-phase:charge|active|your|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack"
+        ]
+      },
+      {
+        "id": "reminder:ability:4fa34498-6bd1-5dd6-ae5c-6b983d02e82f@turn-phase:charge|active|your|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:578c7903-21b9-513c-9153-5e4006012499@turn-phase:combat|active|any|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:2244dd75-a824-5b09-9aad-4a25c5332ef4@turn-phase:combat|active|any|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:c806ac89-7edf-51d0-bd44-082dd2dbfa4e@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:6845a1f7-f5f5-5eeb-80bd-64aaab4b8209@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:fb1a83b4-7815-5a6d-a485-67a9987203ab@turn-phase:combat|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:2e206287-c98a-5668-bd70-c4829c2b4243@turn-phase:combat|active|any|normal|1:turn:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack"
+        ]
+      },
+      {
+        "id": "reminder:ability:610235c4-e856-5e9d-a636-284d1b67a658@turn-phase:combat|active|any|normal|1:battle:unit",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:b4b0776e-0f2f-5432-9c89-56c42a6951e8@turn-phase:combat|active|any|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:6a18e48a-6b01-5fda-9b38-6aaf78f8c1f8@turn-phase:end-of-turn|active|any|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Clanrats-2\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Clanrats-2",
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:7b93b5c3-0d88-5b80-92f6-b77ca8de1515@reaction|reaction|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:5de57b34-a676-546b-b425-0710aa6be12d@reaction|reaction|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:e016aacf-7839-5155-839d-00237054f86a@reaction|reaction|neutral|normal|1:battle:army",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:0131a083-b646-540f-a0ba-ce5ec54d347c@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:28c34311-3b2f-5982-97ac-a799f7a913a2@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Gnawfeast-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:de8e64ff-56ae-58e5-9ae7-17a020b2bfd2@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:e4375ab2-90a1-54f5-8c9a-eb16532c9b6e@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:1411a208-8a59-5bda-9fbe-1a53c854a7d2@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:41412c36-4dd9-54b2-8473-9159ab93b731@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:4371db10-040e-5c64-a86d-cc65afba768f@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:bb3a0618-9d22-5d0b-a62c-13178fbbaf91@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:256df1fe-0b2e-5881-b830-48187076fd69@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Crixxit-s-Kill-Pack"
+        ]
+      },
+      {
+        "id": "reminder:ability:00978708-0cac-50a7-a5b8-ec1e15202df5@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:f7672adb-9888-5cf8-aa39-c00ce514693a@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:a3706af2-1e13-5e78-beae-69db76eb823e@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:117a3b24-d5e6-53ae-b3f7-2b64c3223664@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
+        ]
+      },
+      {
+        "id": "reminder:ability:b0e43ddf-eaa3-571c-9783-8fc41c00b338@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 rules: the core rules\thttps://wahapedia.ru/aos4/the-rules/the-core-rules/\tartifact:sha256:9992cdea50e3cc1682ff9c2f0d1cde104b6fe2dc277d6157568a1bf7f2db7f10#https://wahapedia.ru/aos4/the-rules/the-core-rules/"
+        ]
+      },
+      {
+        "id": "reminder:ability:e683079f-dc4e-55cd-9316-95f30cda1a0e@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/#Warpspark-Clawpack"
+        ]
+      },
+      {
+        "id": "reminder:ability:9d070816-811e-51e7-a5b9-47d512d47b5e@always|passive|neutral|normal|unlimited",
+        "links": [
+          "secondary\tWahapedia AoS 4 warscroll: skaven\thttps://wahapedia.ru/aos4/factions/skaven/\tartifact:sha256:7c3a0c22d11c661e66b600873a98131ac12d7c22019543174f842b5e40c74e78#https://wahapedia.ru/aos4/factions/skaven/"
         ]
       }
     ]

@@ -317,10 +317,13 @@ describe('official-profile sweep', () => {
     // the extractor reads enhancement tables printed beside unit tables (562 rows, 543 effective);
     // the Wahapedia Khazalite Holds page now carries the 13 battletome picks; three new reviewed
     // naming discrepancies, and Blade-limbs matches through its reviewed name override.
+    // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon supersedes the core Seraphon rows and
+    // prints 19 roster options; the new battletome picks no accepted source prints stay unmatched,
+    // named by the Seraphon unavailable-rules notice (owner decision 2026-11-26).
     expect(result).toMatchObject({
-      rosterOptionRecords: 562,
+      rosterOptionRecords: 581,
       comparedRosterOptions: 543,
-      matchedByName: 527,
+      matchedByName: 521,
       matchedByReviewedDiscrepancy: 4,
     })
     const byName = (left: { name?: string }, right: { name?: string }) =>
@@ -351,6 +354,18 @@ describe('official-profile sweep', () => {
       ]
         // corpus 2026-11-19 (#1757): the 13 Khazalite Holds battletome picks now match the Wahapedia page.
         .map(name => ({ code: 'unmatched-roster-option', name, context: 'legends', page: 75 }))
+        .concat(
+          // corpus 2026-11-25 (#1757): new Battletome: Seraphon picks (Battle Profiles - Seraphon page 2)
+          // that no accepted source prints yet; the Seraphon unavailable-rules notice names them.
+          [
+            'Arcane Receptivity',
+            'Brightfang Warhost',
+            'Crest of Chotec',
+            'Golden Almanac',
+            'Prayers to the Old Ones',
+            'Swiftfeather Warhost',
+          ].map(name => ({ code: 'unmatched-roster-option', name, context: 'standard', page: 2 }))
+        )
         .sort(byName)
     )
   })

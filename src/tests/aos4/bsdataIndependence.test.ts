@@ -53,9 +53,13 @@ describe('BSData independence (corpus 2026-11-17, #1757)', () => {
         entity.kind === 'warscroll' && entity.rulesAvailability === 'profile-only'
     )
     // corpus 2026-11-19 (#1757): Wahapedia now prints every Khazalite Holds rule, so only the four
-    // White Dwarf Legends units stay profile-only.
+    // White Dwarf Legends units stay profile-only. corpus 2026-11-25 (#1757) adds three new Battletome:
+    // Seraphon units (Blessed Tetaxi, Prophet of Tepok; Saurus Scar-Veteran; Hunters of Huanchi).
     expect(profileOnly.map(unit => unit.id).sort()).toEqual(
       [
+        'warscroll:2c2e9914-4cb7-5543-a37b-3d4092a48f0b',
+        'warscroll:7a1090db-3bf8-5ede-98bc-c8457f875a5d',
+        'warscroll:c25199ad-54c5-5778-8a87-431746d1d725',
         'warscroll:800cdb59-c347-58d0-86c4-43a3e435b372',
         'warscroll:d0d201ac-d051-520b-a880-1b086709de81',
         GREYCAP_FUSILIERS,

@@ -231,6 +231,42 @@ describe('official Spearhead reader', () => {
     expect((await extract([composition, rules, warscrolls()])).armies[0].checksum).toBe(army.checksum)
   })
 
+  it('keeps a trait paragraph above the next section, a farther banner, and a wrapped weapon cell', async () => {
+    // The Claws of Tepok (November 2026) layout: a battle trait's last paragraph sits far above the
+    // next section's first banner, an army-page banner prints 14.8pt above its name, and a weapon's
+    // ability cell wraps over three lines, its first line printed at 9pt and split into items.
+    const traitRules = [
+      ...rules.filter(entry => entry.str !== 'Stray'),
+      item('Markers cannot be moved.', 96.2, 588.7, 9),
+      item('Any Hero Phase', 321.5, 683.5, 8),
+      item('SECOND TRAIT:', 316.3, 668.7, 9.5),
+      item('Effect:', 316.2, 648.7, 9),
+      item('Move a marker.', 343, 648.7, 9),
+    ]
+    const wrapped = warscrolls().flatMap(entry =>
+      entry.str === '-' && entry.x === 517.4 && entry.y === 622.4
+        ? [
+            item('Anti-', 490.9, 631.2, 9, 15),
+            item('Cavalry', 505.9, 631.2, 9),
+            item('(+1 Rend),', 500.4, 622.2, 8.5),
+            item('Companion', 497.2, 613.2, 8.5),
+          ]
+        : [entry]
+    )
+    const result = await extract([composition, traitRules, wrapped])
+    expect(result.diagnostics).toEqual([])
+    expect(result.fragments).toEqual([])
+    const [army] = result.armies
+    expect(army.battleTraits.map(trait => [trait.name, trait.timing, trait.effect])).toEqual([
+      ['TEST TRAIT', 'Passive', 'Add 1 to hit rolls.' + String.fromCharCode(10) + 'Markers cannot be moved.'],
+      ['SECOND TRAIT', 'Any Hero Phase', 'Move a marker.'],
+    ])
+    expect(army.regimentAbilities[0].preface).toBeUndefined()
+    const axe = army.warscrolls[0].weapons.find(weapon => weapon.name === 'Test Axe')
+    expect(axe?.abilities).toBe('Anti-Cavalry (+1 Rend), Companion')
+    expect(army.warscrolls[0].notes).toEqual(['This unit has a note.'])
+  })
+
   it('fails closed on a warscroll the composition does not list', async () => {
     const result = await extract([composition, rules, warscrolls('UNLISTED HERO')])
     expect(result.diagnostics.map(diagnostic => diagnostic.code)).toContain('spearhead-unknown-warscroll')

@@ -3,6 +3,8 @@ import { createHash } from 'node:crypto'
 import { mergeOfficialProfileOnlyWarscrolls } from '../data/gamesWorkshop/profileOnlyMerge'
 import { mergeOfficialWarscrollPages } from '../data/gamesWorkshop/officialWarscrollMerge'
 import { extractOfficialWarscrollPage } from '../data/gamesWorkshop/scourgeWarscroll'
+import { mergeOfficialUniversalCards } from '../data/gamesWorkshop/universalCardsMerge'
+import { extractUniversalCards } from '../data/gamesWorkshop/universalManifestations'
 import { extractOfficialRegimentOfRenownPage } from '../data/gamesWorkshop/rulesOfRenown'
 import { access, mkdir, readFile, writeFile } from 'node:fs/promises'
 import path from 'node:path'
@@ -1142,6 +1144,33 @@ const extractOfficialWarscrollSources = async (review: CorpusReview, cache: Arti
   return sources
 }
 
+/** Reviewed official universal cards (#1757), each read whole from its pinned artifact. */
+const extractOfficialUniversalCardSources = async (review: CorpusReview, cache: ArtifactCache) => {
+  const sources: Parameters<typeof mergeOfficialUniversalCards>[1] = []
+  for (const entry of review.officialUniversalCardSources ?? []) {
+    const document = review.officialDocuments.find(
+      candidate => candidate.artifact.checksum === entry.artifactChecksum
+    )
+    const pages = [...entry.lores, ...entry.manifestations, ...entry.artefactGroups].flatMap(
+      card => card.pages
+    )
+    if (!document || pages.some(page => !document.sourceRecords.some(record => record.page === page))) {
+      throw new Error(
+        `Official universal cards ${entry.artifactChecksum} cite an unreviewed document or page`
+      )
+    }
+    if (!(review.universalFactionContent ?? []).some(content => content.factionId === entry.factionId)) {
+      throw new Error(
+        `Official universal cards ${entry.artifactChecksum} name ${entry.factionId}, not a universal container`
+      )
+    }
+    const bytes = await cache.get(entry.artifactChecksum)
+    if (!bytes) throw new Error(`Official artifact ${entry.artifactChecksum} is missing`)
+    sources.push({ entry, extraction: await extractUniversalCards(bytes, entry) })
+  }
+  return sources
+}
+
 const extractOfficialSpearheadSources = async (
   review: CorpusReview,
   cache: ArtifactCache
@@ -1620,6 +1649,7 @@ export const loadAcceptedCorpusSourceData = async (
   const communityRegimentSources = await extractCommunityRegimentOfRenownFacts(review, cache)
   const officialSpearheadSources = await extractOfficialSpearheadSources(review, cache)
   const officialWarscrollSources = await extractOfficialWarscrollSources(review, cache)
+  const officialUniversalCardSources = await extractOfficialUniversalCardSources(review, cache)
   collectGarbage()
   const wahapediaHtml = await loadWahapediaHtmlPages(manifest, review, cache)
   collectGarbage()
@@ -1676,8 +1706,13 @@ export const loadAcceptedCorpusSourceData = async (
     officialWarscrollSources,
     officialBattleProfiles.reviewed
   )
-  const profileOnlyDataset = mergeOfficialProfileOnlyWarscrolls(
+  // The official universal cards replace the universal container's records wholesale (#1757).
+  const universalCardsMerged = mergeOfficialUniversalCards(
     officialWarscrollsMerged.dataset,
+    officialUniversalCardSources
+  )
+  const profileOnlyDataset = mergeOfficialProfileOnlyWarscrolls(
+    universalCardsMerged,
     officialWarscrollsMerged.reconciliation,
     review.profileOnlyWarscrolls ?? [],
     officialBattleProfiles.reviewed

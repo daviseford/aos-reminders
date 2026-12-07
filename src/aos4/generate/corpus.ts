@@ -1,6 +1,7 @@
 import type { CorpusFactionVariant, CorpusVariantAbility } from './factionVariants'
 import type { CorpusProfileOnlyWarscroll } from '../data/gamesWorkshop/profileOnlyMerge'
 import type { CorpusOfficialWarscrollPage } from '../data/gamesWorkshop/officialWarscrollMerge'
+import type { CorpusOfficialUniversalCardSource } from '../data/gamesWorkshop/universalCardsMerge'
 import { createHash } from 'node:crypto'
 import type { ArtifactManifestEntry, WahapediaRulesPageReview } from '../data'
 import {
@@ -632,6 +633,8 @@ export interface CorpusReview {
   profileOnlyWarscrolls?: CorpusProfileOnlyWarscroll[]
   /** Official full-page warscrolls read from a reviewed pack page (#1757); see officialWarscrollMerge.ts. */
   officialWarscrollPages?: CorpusOfficialWarscrollPage[]
+  /** Official universal manifestation cards and artefacts that replace the universal container's records (#1757); see universalCardsMerge.ts. */
+  officialUniversalCardSources?: CorpusOfficialUniversalCardSource[]
   /** Official Rules of Renown pages that supply Regiment of Renown rules (#1757). */
   officialRegimentOfRenownSources?: CorpusOfficialRegimentOfRenownSource[]
   /** Official faction packs transcribed by review and verified against the page text (#1757). */
