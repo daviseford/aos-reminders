@@ -131,12 +131,12 @@ describe('the official-first intake gate (#1820)', () => {
   it('accepts the current baseline: the accepted reconciliation passes with the recorded ledger', () => {
     const reconciliation = JSON.parse(
       readFileSync(
-        path.join(process.cwd(), 'data', 'aos4', 'reports', 'corpus-2026-11-24-reconciliation.json'),
+        path.join(process.cwd(), 'data', 'aos4', 'reports', 'corpus-2026-12-07-reconciliation.json'),
         'utf8'
       )
     ) as WahapediaHtmlReconciliation
     const review = JSON.parse(
-      readFileSync(path.join(process.cwd(), 'data', 'aos4', 'reviews', 'corpus-2026-11-24.json'), 'utf8')
+      readFileSync(path.join(process.cwd(), 'data', 'aos4', 'reviews', 'corpus-2026-12-07.json'), 'utf8')
     ) as CorpusReview
     const ledger = parseProfileOnlyDeviationLedger(
       JSON.parse(readFileSync(path.join(process.cwd(), DEFAULT_PROFILE_ONLY_DEVIATIONS_PATH), 'utf8'))
@@ -146,12 +146,19 @@ describe('the official-first intake gate (#1820)', () => {
     // BSData was taken down: 33 Khazalite Holds rows and four White Dwarf Legends rows.
     // corpus 2026-11-19 (#1757): Wahapedia now prints every Khazalite Holds rule, so its 33 rows retire
     // and only the four White Dwarf Legends rows remain.
-    expect(reconciliation.unmatchedOfficialUnitFacts).toHaveLength(4)
-    expect(ledger.deviations).toHaveLength(4)
+    // corpus 2026-11-25 (#1757): three new Battletome: Seraphon units (Battle Profiles - Seraphon) whose
+    // warscrolls no accepted source prints join them.
+    expect(reconciliation.unmatchedOfficialUnitFacts).toHaveLength(7)
+    expect(ledger.deviations).toHaveLength(7)
     expect(new Set(ledger.deviations.map(deviation => deviation.faction))).toEqual(
-      new Set(['Warhammer Legends'])
+      new Set(['Warhammer Legends', 'Seraphon'])
     )
-    ledger.deviations.forEach(deviation => expect(deviation.reason).toMatch(/BSData.*DMCA/))
+    ledger.deviations
+      .filter(deviation => deviation.faction === 'Warhammer Legends')
+      .forEach(deviation => expect(deviation.reason).toMatch(/BSData.*DMCA/))
+    expect(
+      ledger.deviations.filter(deviation => deviation.faction === 'Seraphon').map(deviation => deviation.name)
+    ).toEqual(['Blessed Tetaxi, Prophet of Tepok', 'Saurus Scar-Veteran', 'Hunters of Huanchi'])
     expect(
       profileOnlyGateIssues(reconciliation.unmatchedOfficialUnitFacts, ledger, review.officialDocuments)
     ).toEqual([])

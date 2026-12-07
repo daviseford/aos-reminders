@@ -227,14 +227,6 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
       43,
     ],
     [
-      'Scything Blade rolls a D6 for each target',
-      'ability:be5095cc-512f-5735-9806-721bf4c20973',
-      'effect',
-      'This MANIFESTATION can move a distance up to its Move characteristic in one direction (see ‘The Pendulum Swings’). It can pass through models during that move and can end that move in combat. Then, pick up to 3 enemy units that this MANIFESTATION passed across during that move or that are within 1⁄2" of it to be the targets. Roll a D6 for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.',
-      /for each targets/,
-      20,
-    ],
-    [
       'Shining Company (Spearhead) subtracts from hit rolls for attacks',
       'ability:9a0b84e4-0d25-5556-bf96-4f974240d6c9',
       'effect',
@@ -257,6 +249,22 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
     expect(entity.text[field]).toBe(expected)
     expect(entity.text[field]).not.toMatch(old)
     expect(citesOrPagePrints(entity, page)).toBe(true)
+  })
+
+  // corpus 2026-12-07 (#1757): the December 2026 Endless Spells Update card prints this erratum
+  // itself, so the override retired and the entity cites the card.
+  it('Scything Blade rolls a dice for each target, as the December 2026 card prints it', () => {
+    const entity = ability('ability:be5095cc-512f-5735-9806-721bf4c20973')
+    expect(entity.text.effect).toBe(
+      'This Manifestation can move a distance up to its Move characteristic in one direction (see ‘The Pendulum Swings’). It can pass through models during that move and can end that move in combat. Then, pick up to 3 enemy units that this Manifestation passed across during that move or that are within 1/2" of it to be the targets. Roll a dice for each target. On a 2+, inflict an amount of mortal damage on the target equal to the roll.'
+    )
+    expect(
+      entity.sourceRefs.some(reference =>
+        reference.sourceRecordId.startsWith(
+          'source-record:games-workshop:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6'
+        )
+      )
+    ).toBe(true)
   })
 
   it('repairs the secondary letter-pair losses inside erratum wording', () => {

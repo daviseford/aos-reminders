@@ -60,7 +60,8 @@ const offeringFactionNames = (groupId: string): string[] => {
 describe('Regiments of Renown in the corpus (issue #1858)', () => {
   it('classifies every source-classified Regiment of Renown with reviewed evidence', () => {
     // Corpus 2026-10-26 (#2087) adds Khazalite Holds' Fjori’s Vengeance and Thengin’s Grudgesettlers.
-    expect(regimentRoots).toHaveLength(80)
+    // corpus 2026-11-25 (#1757) adds The Horns of Quetzl and The Beacon of Zhanuax.
+    expect(regimentRoots).toHaveLength(82)
     const review = JSON.parse(readFileSync(REVIEW_PATH, 'utf8')) as {
       regimentsOfRenown: Array<{
         officialSourceRecordIds: string[]
@@ -468,10 +469,11 @@ describe('Regiments of Renown in the corpus (issue #1858)', () => {
     // four rows and, as the newer document, supersedes the September core rows for the two it reprints.
     // corpus 2026-11-19 (#1757): the 18 November core Battle Profiles prints all four Khazalite Holds
     // regiments, superseding every Battle Profiles - Khazalite Holds page 3 row: 76 core rows + 4 superseded.
-    expect(rows).toHaveLength(80)
+    // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon page 3 adds the two new Seraphon regiments.
+    expect(rows).toHaveLength(82)
     expect(rows.map(record => record.fact.name)).not.toContain('Stumblefoot Gargant')
     const applied = rows.filter(record => record.disposition === 'applied-to-runtime')
-    expect(applied).toHaveLength(76)
+    expect(applied).toHaveLength(78)
     // From corpus 2026-09-23 (#1757) the September 2026 core Battle Profiles is the single
     // battle-profile source: it re-publishes the four Sons of Behemat regiment rows and Krong the
     // Club, so nothing is superseded, and the July 2026 Ogor Mawtribes supplement's two regiments

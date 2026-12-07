@@ -99,9 +99,9 @@ const certifiedRuntime = JSON.parse(
   sourceRecords: Array<{ id: string }>
 }
 
-const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-11-24.json')
+const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-07.json')
 const identityRegistry = readJson<IdentityRegistry>('identities', 'corpus.json')
-const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-11-24-summary.json')
+const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-07-summary.json')
 const officialBattleProfiles = readJson<OfficialBattleProfileReport>(
   'catalog',
   'official-battle-profiles.json'
@@ -122,7 +122,9 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
   it('keeps a side-table entry for every entity, matching the records that entity cites', () => {
     // corpus 2026-11-19 (#1757): Khazalite Holds rules from Wahapedia (173 un-retired, 61 new ids, two removed)
     // corpus 2026-11-24 (#1757): one net new entity from the re-pinned Wahapedia pages.
-    expect(AOS4_CATALOG.entities).toHaveLength(12_298)
+    // corpus 2026-12-07 (#1757): 45 new entities from the three official Seraphon documents, and the
+    // Endless Spells Update adds 14 and removes the 8 abilities its cards no longer print.
+    expect(AOS4_CATALOG.entities).toHaveLength(12_349)
     expect(AOS4_SOURCE_RECORD_INDEXES.size).toBe(AOS4_CATALOG.entities.length)
     // Every kind, not only the 5,121 abilities a reminder cites: an ability-keyed table could not
     // back the provenance guarantee for the other 6,429.
@@ -162,8 +164,8 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
     expect(issues).toHaveLength(AOS4_CATALOG.entities.length)
   })
 
-  // corpus 2026-11-24 (#1757): 12,297 -> 12,298 entities.
-  it('reports no missing provenance for any of the 12,298 entities', () => {
+  // corpus 2026-11-24 (#1757): 12,297 -> 12,298 entities. corpus 2026-12-07 (#1757): 12,349.
+  it('reports no missing provenance for any of the 12,349 entities', () => {
     const provenance = validateCatalog(AOS4_FULL_CATALOG).filter(
       issue => issue.code === 'missing-entity-provenance'
     )
@@ -175,7 +177,7 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
         ...AOS4_FULL_CATALOG,
         entities: AOS4_FULL_CATALOG.entities.map(entity => ({ ...entity, sourceRefs: [] })),
       }).filter(issue => issue.code === 'missing-entity-provenance')
-    ).toHaveLength(12_298)
+    ).toHaveLength(12_349)
   })
 })
 
@@ -217,16 +219,19 @@ describe('AoS 4 catalog generation integrity', () => {
         // Battletome Supplement ship the faction's rules again; the KH Magmic Battleforge profile leaves.
         // corpus 2026-11-24 (#1757): 68 re-pinned Wahapedia pages add 53 records; the 2026-11-22
         // export adds 398 superseded bulk rows.
-        warscrolls: 1374,
-        battleProfiles: 1059,
-        abilities: 5519,
-        weapons: 2370,
-        sourceArtifacts: 244,
-        sourceRecords: 21360,
+        // corpus 2026-12-07 (#1757): the three official Seraphon documents add 84 records: three
+        // profile-only units, two regiments and the Claws of Tepok Spearhead. The Endless Spells
+        // Update adds its 42 pages and replaces the universal manifestation cards (3 abilities net).
+        warscrolls: 1381,
+        battleProfiles: 1062,
+        abilities: 5540,
+        weapons: 2377,
+        sourceArtifacts: 248,
+        sourceRecords: 21493,
         ignoredSourceRecords: 21556,
       },
       integrity: {
-        consumedSourceRecords: 21354,
+        consumedSourceRecords: 21487,
         issues: [],
         supersededSourceRecords: {
           count: 21550,
@@ -340,13 +345,14 @@ describe('AoS 4 catalog generation integrity', () => {
     // Corpus 2026-10-20b (#2087) adds the six Khazalite Holds BSData catalogues; corpus 2026-11-17
     // (#1757) removes all eight BSData catalogues after the takedown.
     // corpus 2026-11-19 (#1757): + two Wahapedia Khazalite Holds pages and the Khazalite Holds supplement.
-    expect(acceptedManifest.artifacts).toHaveLength(244)
+    // corpus 2026-12-07 (#1757): + the three official Seraphon documents and the Endless Spells Update.
+    expect(acceptedManifest.artifacts).toHaveLength(248)
     expect(
       acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'wahapedia-export/1')
     ).toHaveLength(13)
     expect(
       acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'games-workshop-pdf/1')
-    ).toHaveLength(157)
+    ).toHaveLength(161)
     // Corpus 2026-10-20b (#2087) pins six Khazalite Holds catalogues from the unmerged BSData
     // `khazalite-holds` branch at 5e52e2a5, provisional until `main` or Wahapedia carries them.
     // Corpus 2026-10-26 re-pins the two catalogues that changed upstream (the library and the faction
@@ -418,12 +424,14 @@ describe('AoS 4 catalog generation integrity', () => {
       // corpus 2026-11-19 (#1757): the 18 November Battle Profiles drops Fyreslayers, adds a full
       // Khazalite Holds section (superseding the Khazalite Holds pack rows) and the extractor now
       // emits enhancement tables printed on unit pages.
-      records: 1650,
-      effective: 1592,
-      superseded: 58,
-      units: 1008,
-      rosterOptions: 562,
-      regimentsOfRenown: 80,
+      // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon supersedes the 55 core Seraphon rows and
+      // adds 57 effective ones (units, 19 roster options, the two new regiments).
+      records: 1707,
+      effective: 1594,
+      superseded: 113,
+      units: 1044,
+      rosterOptions: 581,
+      regimentsOfRenown: 82,
       // The September 2026 Sons of Behemat supplement superseded the July 2026 main-document
       // rows it re-published (ten unit rows and, by name, four regiment-of-renown rows) and
       // applied its points corrections. As of 2026-09-22 (issue #1999) the four brand-new
@@ -450,18 +458,21 @@ describe('AoS 4 catalog generation integrity', () => {
       // White Dwarf Legends, ledgered in profile-only-deviations.json) ship from the official row alone.
       // corpus 2026-11-19 (#1757): Khazalite Holds rows now resolve to Wahapedia rules; only the four
       // White Dwarf Legends rows stay profile-only.
-      appliedToRuntime: 1045,
-      profileOnly: 4,
+      // corpus 2026-11-25 (#1757): 36 applied core Seraphon unit rows leave (three of them, Saurus Oldblood
+      // and both Hunters of Huanchi variants, have no supplement row and keep Wahapedia values); Battle
+      // Profiles - Seraphon applies 33 units and two regiments, and three new units are profile-only.
+      appliedToRuntime: 1044,
+      profileOnly: 7,
       structuredReference: 543,
     })
-    expect(officialBattleProfiles.records).toHaveLength(1650)
+    expect(officialBattleProfiles.records).toHaveLength(1707)
     officialBattleProfiles.records.forEach(record => {
       expect(record.fact.factChecksum).toMatch(/^[0-9a-f]{64}$/)
       expect(record.fact.sourceRecordId).toMatch(/^source-record:games-workshop:/)
     })
     expect(
       officialBattleProfiles.records.filter(record => record.disposition === 'profile-only')
-    ).toHaveLength(4)
+    ).toHaveLength(7)
   })
 
   it('does not allow superseded bulk rule rows into the live catalog', () => {
@@ -555,9 +566,15 @@ describe('AoS 4 catalog generation integrity', () => {
       )
       .map(regiment => regiment.name)
       .sort()
-    expect(regiments).toHaveLength(80)
+    // corpus 2026-11-25 (#1757) adds The Horns of Quetzl and The Beacon of Zhanuax.
+    expect(regiments).toHaveLength(82)
     expect(regiments.map(regiment => regiment.name)).toEqual(
-      expect.arrayContaining(['Fjori’s Vengeance', 'Thengin’s Grudgesettlers'])
+      expect.arrayContaining([
+        'Fjori’s Vengeance',
+        'Thengin’s Grudgesettlers',
+        'The Horns of Quetzl',
+        'The Beacon of Zhanuax',
+      ])
     )
     expect(memberless).toEqual(Object.keys(reviewedMemberlessRegiments).sort())
   })

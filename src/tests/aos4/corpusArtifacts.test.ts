@@ -74,8 +74,11 @@ describe('AoS 4 derived corpus artifacts', () => {
     // corpus 2026-11-19 (#1757): the Wahapedia Khazalite Holds root and warscrolls pages and the pinned
     // Battletome Supplement: Khazalite Holds add their records.
     // corpus 2026-11-24 (#1757): the 68 re-pinned Wahapedia pages add 53 consumed records.
-    expect(sources.sourceRecords).toHaveLength(21354)
-    expect(sources.sourceArtifacts).toHaveLength(234)
+    // corpus 2026-12-07 (#1757): the three official Seraphon documents add 84 records and the
+    // Endless Spells Update 49 net: 194 official records (42 pages, 152 card records) replace 145 of the
+    // Wahapedia Endless Spells page's records.
+    expect(sources.sourceRecords).toHaveLength(21487)
+    expect(sources.sourceArtifacts).toHaveLength(238)
   })
 
   it('keeps every core source-record index addressable in the sources artifact', () => {

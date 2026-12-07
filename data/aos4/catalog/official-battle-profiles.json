@@ -5352,7 +5352,7 @@
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5371,11 +5371,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:1",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "seasonal",
@@ -5394,11 +5394,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:10",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5417,11 +5417,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:11",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5440,11 +5440,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:12",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5463,11 +5463,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:13",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5486,11 +5486,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:14",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5509,11 +5509,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:15",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "seasonal",
@@ -5532,11 +5532,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:16",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "seasonal",
@@ -5555,11 +5555,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:17",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "seasonal",
@@ -5578,11 +5578,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:18",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5601,11 +5601,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:19",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5624,11 +5624,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:2",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5647,11 +5647,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:3",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5670,11 +5670,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:4",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5693,11 +5693,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:5",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5716,11 +5716,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:6",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "standard",
@@ -5739,11 +5739,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:7",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "seasonal",
@@ -5762,11 +5762,11 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:8",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "structured-reference",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "context": "seasonal",
@@ -5785,7 +5785,7 @@
         "sourceRecordId": "source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A19"
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:roster-option:page:19:roster-option:9",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
@@ -19053,7 +19053,7 @@
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19079,11 +19079,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:1",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19112,11 +19112,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:10",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19142,11 +19142,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:11",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19173,11 +19173,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:12",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19205,11 +19205,11 @@
         "unitSize": 3
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:13",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19235,11 +19235,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:14",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19266,11 +19266,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:15",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19297,11 +19297,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:16",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19327,11 +19327,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:2",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19357,11 +19357,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:3",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19386,11 +19386,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:4",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19415,11 +19415,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:5",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19444,11 +19444,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:6",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19474,11 +19474,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:7",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19505,11 +19505,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:8",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19538,11 +19538,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:18:unit:9",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19567,11 +19567,11 @@
         "unitSize": 3
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:1",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19596,11 +19596,11 @@
         "unitSize": 5
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:10",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19625,11 +19625,11 @@
         "unitSize": 3
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:11",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19656,11 +19656,11 @@
         "unitSize": 2
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:12",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19685,11 +19685,11 @@
         "unitSize": 5
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:13",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19714,11 +19714,11 @@
         "unitSize": 10
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:14",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19743,11 +19743,11 @@
         "unitSize": 10
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:15",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19773,11 +19773,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:16",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19802,11 +19802,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:17",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19831,11 +19831,11 @@
         "unitSize": 3
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:18",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19862,11 +19862,11 @@
         "unitSize": 2
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:19",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19891,11 +19891,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:2",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19919,11 +19919,11 @@
         "unitSize": 3
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:20",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19948,11 +19948,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:3",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -19977,11 +19977,11 @@
         "unitSize": 1
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:4",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -20007,11 +20007,11 @@
         "unitSize": 5
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:5",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -20037,11 +20037,11 @@
         "unitSize": 5
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:6",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -20066,11 +20066,11 @@
         "unitSize": 3
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:7",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -20095,11 +20095,11 @@
         "unitSize": 3
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:8",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
-      "disposition": "applied-to-runtime",
+      "disposition": "superseded",
       "documentTitle": "Battle Profiles",
       "fact": {
         "baseSizes": [
@@ -20124,7 +20124,7 @@
         "unitSize": 5
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:19:unit:9",
-      "status": "effective"
+      "status": "superseded"
     },
     {
       "artifactChecksum": "9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
@@ -45185,18 +45185,1569 @@
       },
       "id": "games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469:unit:page:8:unit:9",
       "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "f094cce529eb95524a6b25638cc1c2dcd28707e20787948402a6b471b9088808",
+        "faction": "Regiments of Renown",
+        "key": "page:3:regiment-of-renown:1",
+        "kind": "regiment-of-renown",
+        "name": "The Horns of Quetzl",
+        "notes": [
+          "This Regiment of Renown can be included in the following factions: Cities of Sigmar, Daughters of Khaine, Gloomspite Gitz, Idoneth Deepkin, Ironjawz, Kharadron Overlords, Khazalite Holds, Kruleboyz, Lumineth Realm-lords, Ogor Mawtribes, Sons of Behemat, Stormcast Eternals, Sylvaneth."
+        ],
+        "page": 3,
+        "points": 380,
+        "row": 1,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A3",
+        "unitSummary": [
+          "• 1 Stegadon Chief • 1 Stegadon"
+        ]
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:regiment-of-renown:page:3:regiment-of-renown:1",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "fd5c91147dded1d7fe204495b5967b7120127fc7ef8e1fc05cef8c293b401230",
+        "faction": "Regiments of Renown",
+        "key": "page:3:regiment-of-renown:2",
+        "kind": "regiment-of-renown",
+        "name": "The Beacon of Zhanuax",
+        "notes": [
+          "This Regiment of Renown can be included in the following factions: Cities of Sigmar, Daughters of Khaine, Idoneth Deepkin, Kharadron Overlords, Khazalite Holds, Lumineth Realm-lords, Stormcast Eternals, Sylvaneth."
+        ],
+        "page": 3,
+        "points": 260,
+        "row": 2,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A3",
+        "unitSummary": [
+          "• 1 Saurus Astrolith Bearer • 10 Saurus Warriors"
+        ]
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:regiment-of-renown:page:3:regiment-of-renown:2",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "aaa703590e4b1e0ca9581e41948da699d0ff51746a372d78dc38a32046d3efd5",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:1",
+        "kind": "roster-option",
+        "name": "Brightfang Warhost",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Battle Formation",
+        "page": 2,
+        "points": 0,
+        "row": 1,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:1",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "seasonal",
+        "factChecksum": "149e85b81887b75609ef86bc298c8755c039c77a54d6dabfe2f25e8e51f5bbcf",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:10",
+        "kind": "roster-option",
+        "name": "Lord of Space and Time",
+        "notes": [
+          "Scourge of Aqshy"
+        ],
+        "optionType": "Heroic Trait",
+        "page": 2,
+        "points": 20,
+        "row": 10,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:10",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "769c55b4eb4b6d6bc12a6a674d6f835d2adcd31b68c5c17b0dc37c4113d7dc7d",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:11",
+        "kind": "roster-option",
+        "name": "Coatl Familiar",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Artefact of Power",
+        "page": 2,
+        "points": 0,
+        "row": 11,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:11",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "86234f66b53158ec5fd6cffebba3fc39191eb4b525f621dd8641498544b9a81f",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:12",
+        "kind": "roster-option",
+        "name": "Crest of Chotec",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Artefact of Power",
+        "page": 2,
+        "points": 0,
+        "row": 12,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:12",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "ae284ae8f2ed4954b05700926aaf0d9947d2894cf97a64bec1fef5d49be496de",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:13",
+        "kind": "roster-option",
+        "name": "Golden Almanac",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Artefact of Power",
+        "page": 2,
+        "points": 0,
+        "row": 13,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:13",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "2e10b9ff215fcc3d961a604c7dfe3344df6404c8cda400bd250da5876d049991",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:14",
+        "kind": "roster-option",
+        "name": "Lore of Celestial Manipulation",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Spell Lore",
+        "page": 2,
+        "points": 0,
+        "row": 14,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:14",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "a12f67e3a77849b7d1e11eee2a3e98e6eb92ca015b81fc0eb768f8ffab237ae5",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:15",
+        "kind": "roster-option",
+        "name": "Prayers to the Old Ones",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Prayer Lore",
+        "page": 2,
+        "points": 0,
+        "row": 15,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:15",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "seasonal",
+        "factChecksum": "135bd7222aa066779ab158256d9f0c8d8903c2be204e4c68a81d854eddd3a6a3",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:16",
+        "kind": "roster-option",
+        "name": "Titanic Slam",
+        "notes": [
+          "Scourge of Aqshy"
+        ],
+        "optionType": "Monstrous Trait",
+        "page": 2,
+        "points": 10,
+        "row": 16,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:16",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "seasonal",
+        "factChecksum": "e3b3c94c0477281a5e79bada631ab6b66e9cec020787d51ffbef7f0db7eae3db",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:17",
+        "kind": "roster-option",
+        "name": "Chameleonic Camouflage",
+        "notes": [
+          "Scourge of Aqshy"
+        ],
+        "optionType": "Monstrous Trait",
+        "page": 2,
+        "points": 10,
+        "row": 17,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:17",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "seasonal",
+        "factChecksum": "496fc01ca0a56ac9711c8c4e599f3663ee60c0bb8ab5aebd9cf775fc0f48cfb2",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:18",
+        "kind": "roster-option",
+        "name": "Armour Cruncher",
+        "notes": [
+          "Scourge of Aqshy"
+        ],
+        "optionType": "Monstrous Trait",
+        "page": 2,
+        "points": 10,
+        "row": 18,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:18",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "bdbf51430fb0fd73ded919e611efc8adc2911c385cca48ef01062d518b97645f",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:19",
+        "kind": "roster-option",
+        "name": "Realmshaper Engine",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Faction Terrain",
+        "page": 2,
+        "points": 20,
+        "row": 19,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:19",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "bc31572e6cd412bbfbe5d41d5dac0bf7d0ffb30887fd8151bfa79f66d0241759",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:2",
+        "kind": "roster-option",
+        "name": "Shadowstrike Starhost",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Battle Formation",
+        "page": 2,
+        "points": 0,
+        "row": 2,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:2",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "c6b13894cc7be77f6374d76d5f2b6100b0f50db2fa03dc87e440ebd104fe4c06",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:3",
+        "kind": "roster-option",
+        "name": "Swiftfeather Warhost",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Battle Formation",
+        "page": 2,
+        "points": 0,
+        "row": 3,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:3",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "f1d86bbf86b01277e4f603320a1e7e5cdf712c704cc705a6120356dfdaf280eb",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:4",
+        "kind": "roster-option",
+        "name": "Thunderquake Starhost",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Battle Formation",
+        "page": 2,
+        "points": 0,
+        "row": 4,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:4",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "3c858ffd1e99ec8629aca8c83333347ccc591c753827162cfcd0d469bec4daed",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:5",
+        "kind": "roster-option",
+        "name": "Arcane Receptivity",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Heroic Trait",
+        "page": 2,
+        "points": 0,
+        "row": 5,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:5",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "b13fd1f0fa55c86c271084888131165af1199a903d28d85d114b35c0b2657f3e",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:6",
+        "kind": "roster-option",
+        "name": "Reptilian Cunning",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Heroic Trait",
+        "page": 2,
+        "points": 0,
+        "row": 6,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:6",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "standard",
+        "factChecksum": "ee5ffa70c5673639ae3056e548069f18df47e99bd59dda88c1e57c3fc6df1bb2",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:7",
+        "kind": "roster-option",
+        "name": "Beastmaster",
+        "notes": [
+          "Battletome: Seraphon"
+        ],
+        "optionType": "Heroic Trait",
+        "page": 2,
+        "points": 0,
+        "row": 7,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:7",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "seasonal",
+        "factChecksum": "5522e299856909c3a877041a8e06a1f23603b524dd309159810acdf035b5e66f",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:8",
+        "kind": "roster-option",
+        "name": "Arcane Determination",
+        "notes": [
+          "Scourge of Aqshy"
+        ],
+        "optionType": "Heroic Trait",
+        "page": 2,
+        "points": 0,
+        "row": 8,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:8",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "structured-reference",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "context": "seasonal",
+        "factChecksum": "b534962c32aa8f3d9be484e6bb0c4c9401e7c66bc621ca52626578bba5424d11",
+        "faction": "Seraphon",
+        "key": "page:2:roster-option:9",
+        "kind": "roster-option",
+        "name": "Calm and Collected",
+        "notes": [
+          "Scourge of Aqshy"
+        ],
+        "optionType": "Heroic Trait",
+        "page": 2,
+        "points": 0,
+        "row": 9,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2"
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:roster-option:page:2:roster-option:9",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "profile-only",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "90mm"
+        ],
+        "context": "standard",
+        "factChecksum": "856f4a80e4de1c70ed8c2aa7484cb5751ceb98fc8f0a293fa69f1cde524bd327",
+        "faction": "Seraphon",
+        "key": "page:1:unit:1",
+        "kind": "unit",
+        "name": "Blessed Tetaxi, Prophet of Tepok",
+        "notes": [],
+        "page": 1,
+        "points": 220,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 1,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:1",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "25mm"
+        ],
+        "context": "standard",
+        "factChecksum": "f5386abc659cdc76128736da7d6972c8f791be9b8d7221a85d70633953fb21dd",
+        "faction": "Seraphon",
+        "key": "page:1:unit:10",
+        "kind": "unit",
+        "name": "Skink Starpriest",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 100,
+        "regimentOptions": [
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 10,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:10",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "f999158527ad24dbafbf9848aa43e05bb78196b681d1d814269b1a61a992f2f2",
+        "faction": "Seraphon",
+        "key": "page:1:unit:11",
+        "kind": "unit",
+        "name": "Skink Starseer",
+        "notes": [],
+        "page": 1,
+        "points": 120,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 11,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:11",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "80mm"
+        ],
+        "context": "standard",
+        "factChecksum": "d89ddaf35ebf70e9606d2cb507bbd5df1861d326a13f515d0b3ad95015e8fa86",
+        "faction": "Seraphon",
+        "key": "page:1:unit:12",
+        "kind": "unit",
+        "name": "Slann Starmaster",
+        "notes": [],
+        "page": 1,
+        "points": 230,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 12,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:12",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "e9bf0225cd2674ac0b841e91011e2e4d4b3140244726f1aa3e44c39d15b0bf69",
+        "faction": "Seraphon",
+        "key": "page:1:unit:13",
+        "kind": "unit",
+        "name": "Stegadon Chief",
+        "notes": [],
+        "page": 1,
+        "points": 230,
+        "regimentOptions": [
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 13,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:13",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "40mm [1]",
+          "32mm [2]",
+          "25mm [1]"
+        ],
+        "context": "standard",
+        "factChecksum": "cf831206ef8c3af08249d6d28f68e4dc25df36bd0961896bdb86c117a994d1fd",
+        "faction": "Seraphon",
+        "key": "page:1:unit:14",
+        "kind": "unit",
+        "name": "Sunblood Pack",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning. This unit cannot be reinforced."
+        ],
+        "page": 1,
+        "points": 150,
+        "regimentOptions": [
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 14,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 3
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:14",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "e5cb3620a310e2df3a05651a82d81d4d47fec0b59c474ce72311f0e6c2df7513",
+        "faction": "Seraphon",
+        "key": "page:1:unit:15",
+        "kind": "unit",
+        "name": "Terradon Chief",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 110,
+        "regimentOptions": [
+          "0-1 Terrawings",
+          "Any Skink"
+        ],
+        "relevantKeywords": [],
+        "row": 15,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:15",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "90 × 52mm"
+        ],
+        "context": "seasonal",
+        "factChecksum": "80709464589c39111a5141706ac33ee68dacec9cf5880f4f49b8f95860fa2b5d",
+        "faction": "Seraphon",
+        "key": "page:1:unit:16",
+        "kind": "unit",
+        "name": "Scourge of Aqshy Saurus Scar-Veteran on Aggradon",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 130,
+        "regimentOptions": [
+          "Any Saurus"
+        ],
+        "relevantKeywords": [],
+        "row": 16,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:16",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "80mm"
+        ],
+        "context": "seasonal",
+        "factChecksum": "a260f8b1d118009d6f6713290237a1d430a71c269c3cd444bc2e183a83e76e99",
+        "faction": "Seraphon",
+        "key": "page:1:unit:17",
+        "kind": "unit",
+        "name": "Scourge of Aqshy Slann Starmaster",
+        "notes": [],
+        "page": 1,
+        "points": 230,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 17,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:17",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "80mm"
+        ],
+        "context": "standard",
+        "factChecksum": "7cd406ad1a22df7d61113e027c9a58d1cf53f992dd7d7ec81fcbe5ffa3b8948f",
+        "faction": "Seraphon",
+        "key": "page:1:unit:2",
+        "kind": "unit",
+        "name": "Lord Kroak",
+        "notes": [],
+        "page": 1,
+        "points": 330,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 2,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:2",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "944762a6d0cfc71032df2c2468289727eec63af4bc98738caa92af3941574099",
+        "faction": "Seraphon",
+        "key": "page:1:unit:3",
+        "kind": "unit",
+        "name": "Ripperdactyl Chief",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 120,
+        "regimentOptions": [
+          "0-1 Terrawings",
+          "Any Skink"
+        ],
+        "relevantKeywords": [],
+        "row": 3,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:3",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "40mm"
+        ],
+        "context": "standard",
+        "factChecksum": "bc1827c606cc67d7f63107437d247bb5b14f40adbc641eba1324d5e0f5536ae5",
+        "faction": "Seraphon",
+        "key": "page:1:unit:4",
+        "kind": "unit",
+        "name": "Saurus Astrolith Bearer",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 120,
+        "regimentOptions": [
+          "Any Saurus"
+        ],
+        "relevantKeywords": [],
+        "row": 4,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:4",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "profile-only",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "32mm"
+        ],
+        "context": "standard",
+        "factChecksum": "16c92053f2591bd25e7a93554352687d10625bbd5c371e3ae22a723fc17defa5",
+        "faction": "Seraphon",
+        "key": "page:1:unit:5",
+        "kind": "unit",
+        "name": "Saurus Scar-Veteran",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 110,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Saurus"
+        ],
+        "relevantKeywords": [],
+        "row": 5,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:5",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "fc6881a2091ac830e93fff1d742a922963768021cd789b871cda5a7a3b9aeb70",
+        "faction": "Seraphon",
+        "key": "page:1:unit:6",
+        "kind": "unit",
+        "name": "Saurus Oldblood on Carnosaur",
+        "notes": [],
+        "page": 1,
+        "points": 300,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 6,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:6",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "90 × 52mm"
+        ],
+        "context": "standard",
+        "factChecksum": "2984135a918ebdc20195654749e418f7c9d3c6a1445c699bd881fa487c50d47d",
+        "faction": "Seraphon",
+        "key": "page:1:unit:7",
+        "kind": "unit",
+        "name": "Saurus Scar-Veteran on Aggradon",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 130,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Saurus"
+        ],
+        "relevantKeywords": [],
+        "row": 7,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:7",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "fe9aa682477b3a071ee542c2b16b16bf476c77c37325487e3ab8fead28449938",
+        "faction": "Seraphon",
+        "key": "page:1:unit:8",
+        "kind": "unit",
+        "name": "Saurus Scar-Veteran on Carnosaur",
+        "notes": [],
+        "page": 1,
+        "points": 260,
+        "regimentOptions": [
+          "0-1 Favoured Spawning",
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 8,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:8",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "f7a165b4853bad052e02d09c8850f2267f312c73ffb302eb4cc92c82d0dda470",
+        "faction": "Seraphon",
+        "key": "page:1:unit:9",
+        "kind": "unit",
+        "name": "Skink Oracle on Troglodon",
+        "notes": [
+          "This Hero can join an eligible regiment as a Favoured Spawning."
+        ],
+        "page": 1,
+        "points": 200,
+        "regimentOptions": [
+          "Any Seraphon"
+        ],
+        "relevantKeywords": [],
+        "row": 9,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A1",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:1:unit:9",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "75 × 42mm"
+        ],
+        "context": "standard",
+        "factChecksum": "d338e08c8dab1854278b966c9863ea2cd8830c315f50a872818de0279958d300",
+        "faction": "Seraphon",
+        "key": "page:2:unit:1",
+        "kind": "unit",
+        "name": "Aggradon Lancers",
+        "notes": [],
+        "page": 2,
+        "points": 190,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Saurus",
+          "Cavalry"
+        ],
+        "row": 1,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 3
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:1",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "1cad7e45b9571f0a9a4211039ba93c68ee9c7f414f4595bcf5e67249606121e6",
+        "faction": "Seraphon",
+        "key": "page:2:unit:10",
+        "kind": "unit",
+        "name": "Ripperdactyl Riders",
+        "notes": [],
+        "page": 2,
+        "points": 110,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Cavalry"
+        ],
+        "row": 10,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 3
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:10",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "e5e564dc59213fd6359a9ae3d33d60dc98384aaa998d39d3a8ffee1e3cd11c27",
+        "faction": "Seraphon",
+        "key": "page:2:unit:11",
+        "kind": "unit",
+        "name": "Ripperdactyl Riders (2 models)",
+        "notes": [
+          "You can include 1 unit of this type for each Ripperdactyl Chief in your army. This unit cannot be reinforced."
+        ],
+        "page": 2,
+        "points": 70,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Cavalry"
+        ],
+        "row": 11,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 2
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:11",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "32mm"
+        ],
+        "context": "standard",
+        "factChecksum": "e7aeb42a33e696f916d1df0eeb672636fb36219aa0057a7c44df80cfea6c5df1",
+        "faction": "Seraphon",
+        "key": "page:2:unit:12",
+        "kind": "unit",
+        "name": "Saurus Guard",
+        "notes": [],
+        "page": 2,
+        "points": 120,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Saurus",
+          "Infantry"
+        ],
+        "row": 12,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 5
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:12",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "32mm"
+        ],
+        "context": "standard",
+        "factChecksum": "c3d3419f9e1b293009d21b2bd90e64fd582dc750d2b1228ac4a18659f900d5b9",
+        "faction": "Seraphon",
+        "key": "page:2:unit:13",
+        "kind": "unit",
+        "name": "Saurus Warriors",
+        "notes": [],
+        "page": 2,
+        "points": 140,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Saurus",
+          "Infantry"
+        ],
+        "row": 13,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 10
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:13",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "25mm"
+        ],
+        "context": "standard",
+        "factChecksum": "51a53ec183ce4877f33422afea2b900235c6e3b9ce5579000e348dfc1bb0ad17",
+        "faction": "Seraphon",
+        "key": "page:2:unit:14",
+        "kind": "unit",
+        "name": "Skinks",
+        "notes": [],
+        "page": 2,
+        "points": 80,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Infantry"
+        ],
+        "row": 14,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 10
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:14",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "90 × 52mm [1]",
+          "25mm [3]"
+        ],
+        "context": "standard",
+        "factChecksum": "f99e1c17ec20529d73a472699f8f1e1d3105ddb990d4cf19c2f04c09e37069c5",
+        "faction": "Seraphon",
+        "key": "page:2:unit:15",
+        "kind": "unit",
+        "name": "Spawn of Chotec",
+        "notes": [],
+        "page": 2,
+        "points": 130,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Beast"
+        ],
+        "row": 15,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:15",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "6859d9ee986e53b88ae95632ec582dd8851c0317b76be2e569dfebd2194f3e85",
+        "faction": "Seraphon",
+        "key": "page:2:unit:16",
+        "kind": "unit",
+        "name": "Stegadon",
+        "notes": [],
+        "page": 2,
+        "points": 150,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Monster"
+        ],
+        "row": 16,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:16",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "6f48cf801471efba34b995fbfa1a0b555bfd3f47f26e66b9afa87e8782a52450",
+        "faction": "Seraphon",
+        "key": "page:2:unit:17",
+        "kind": "unit",
+        "name": "Terradon Riders",
+        "notes": [],
+        "page": 2,
+        "points": 110,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Cavalry"
+        ],
+        "row": 17,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 3
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:17",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "05de920c4359f98d05deb0fd99b3531c2fd952382b117ef244646d6b70a730cb",
+        "faction": "Seraphon",
+        "key": "page:2:unit:18",
+        "kind": "unit",
+        "name": "Terradon Riders (2 models)",
+        "notes": [
+          "You can include 1 unit of this type for each Terradon Chief in your army. This unit cannot be reinforced."
+        ],
+        "page": 2,
+        "points": 70,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Cavalry"
+        ],
+        "row": 18,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 2
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:18",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "32mm"
+        ],
+        "context": "standard",
+        "factChecksum": "98d8a025916c21dbf4e5bf9c5860d0d477c226ec5e51ba8b8c684abbf08503be",
+        "faction": "Seraphon",
+        "key": "page:2:unit:19",
+        "kind": "unit",
+        "name": "Terrawings",
+        "notes": [],
+        "page": 2,
+        "points": 80,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Beast"
+        ],
+        "row": 19,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 3
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:19",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "6f935deded824fd553d423671d0dd7a17fb3d7bb2c30abc3eae203d52c5fae51",
+        "faction": "Seraphon",
+        "key": "page:2:unit:2",
+        "kind": "unit",
+        "name": "Bastiladon with Ark of Sotek",
+        "notes": [],
+        "page": 2,
+        "points": 220,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Monster"
+        ],
+        "row": 2,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:2",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "8173129557ce5d89552b31db09627225602d379bc67e04c875c145bb74b5b89f",
+        "faction": "Seraphon",
+        "key": "page:2:unit:3",
+        "kind": "unit",
+        "name": "Bastiladon with Solar Engine",
+        "notes": [],
+        "page": 2,
+        "points": 200,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Monster"
+        ],
+        "row": 3,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:3",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "120 × 92mm"
+        ],
+        "context": "standard",
+        "factChecksum": "891aee875da0078ec56ff1264d498376048b99d463909ad90f021191edc87f27",
+        "faction": "Seraphon",
+        "key": "page:2:unit:4",
+        "kind": "unit",
+        "name": "Engine of the Gods",
+        "notes": [],
+        "page": 2,
+        "points": 200,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Monster"
+        ],
+        "row": 4,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 1
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:4",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "profile-only",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "28.5mm [1]",
+          "25mm [4] or 28.5mm[2]",
+          "25mm [3]"
+        ],
+        "context": "standard",
+        "factChecksum": "0feeba13cdd2b26a76d2b20b47af5f4555000fa0d71d403a03feb8b362506837",
+        "faction": "Seraphon",
+        "key": "page:2:unit:5",
+        "kind": "unit",
+        "name": "Hunters of Huanchi",
+        "notes": [],
+        "page": 2,
+        "points": 90,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Infantry"
+        ],
+        "row": 5,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 5
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:5",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "a76f7cedad8bb4a666019d5c8ce9d2962be2f5dca0fb2ea68b6b4d6f431e5ad3",
+        "faction": "Seraphon",
+        "key": "page:2:unit:6",
+        "kind": "unit",
+        "name": "Kroxigor",
+        "notes": [],
+        "page": 2,
+        "points": 200,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Kroxigor",
+          "Infantry"
+        ],
+        "row": 6,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 3
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:6",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "50mm"
+        ],
+        "context": "standard",
+        "factChecksum": "7f0e4a8c5858f3df427d926d52cc78bd434e6e9b5fe638f8dee902a752dbc737",
+        "faction": "Seraphon",
+        "key": "page:2:unit:7",
+        "kind": "unit",
+        "name": "Kroxigor Warspawned",
+        "notes": [],
+        "page": 2,
+        "points": 220,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Kroxigor",
+          "Infantry"
+        ],
+        "row": 7,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 3
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:7",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "60 × 35mm"
+        ],
+        "context": "standard",
+        "factChecksum": "ab141a87d56f17a17f5866e29a9beac715a3b06e5a8b71594c8406bcea709d52",
+        "faction": "Seraphon",
+        "key": "page:2:unit:8",
+        "kind": "unit",
+        "name": "Raptadon Chargers",
+        "notes": [],
+        "page": 2,
+        "points": 120,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Cavalry"
+        ],
+        "row": 8,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 5
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:8",
+      "status": "effective"
+    },
+    {
+      "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+      "disposition": "applied-to-runtime",
+      "documentTitle": "Battle Profiles - Seraphon",
+      "fact": {
+        "baseSizes": [
+          "60 × 35mm"
+        ],
+        "context": "standard",
+        "factChecksum": "b6f922f2b4336280af7153fa76eb1d5dbd959002030d479333f956bbf998ae11",
+        "faction": "Seraphon",
+        "key": "page:2:unit:9",
+        "kind": "unit",
+        "name": "Raptadon Hunters",
+        "notes": [],
+        "page": 2,
+        "points": 130,
+        "regimentOptions": [],
+        "relevantKeywords": [
+          "Skink",
+          "Cavalry"
+        ],
+        "row": 9,
+        "sourceRecordId": "source-record:games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0%3Apage%3A2",
+        "unitSize": 5
+      },
+      "id": "games-workshop:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0:unit:page:2:unit:9",
+      "status": "effective"
     }
   ],
   "schemaVersion": 1,
   "summary": {
-    "appliedToRuntime": 1045,
-    "effective": 1592,
-    "profileOnly": 4,
-    "records": 1650,
-    "regimentsOfRenown": 80,
-    "rosterOptions": 562,
+    "appliedToRuntime": 1044,
+    "effective": 1594,
+    "profileOnly": 7,
+    "records": 1707,
+    "regimentsOfRenown": 82,
+    "rosterOptions": 581,
     "structuredReference": 543,
-    "superseded": 58,
-    "units": 1008
+    "superseded": 113,
+    "units": 1044
   }
 }

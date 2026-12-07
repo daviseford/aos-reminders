@@ -64,6 +64,53 @@ describe('official Rules of Renown page reader (#1757)', () => {
     expect(String(fact.abilities[0].sourceRecordId)).toContain(CHECKSUM)
   })
 
+  it('reads a page whose side panel extracts above the title, with a member name wrapped', () => {
+    // The extracted text layout of Regiments of Renown - Seraphon page 2 (November 2026).
+    const rotated = [
+      'ABILITIES',
+      '♦ Test Faction',
+      'ORGANISATION',
+      '♦ 1 Test',
+      'Banner Bearer',
+      '♦ 10 Test Warriors',
+      'THE BEACON OF TEST',
+      'REGIMENT OF RENOWN',
+      'INCLUSION',
+      'This Regiment of Renown can be included in armies from the following factions:',
+      'Flavour about the regiment.',
+      'TEST BARRIER: Flavour.',
+      'Effect: Roll a dice.',
+      '• On a 1-5, units have Ward (6+).',
+      'Once Per Turn (Army), Any Hero Phase',
+      'TEST ATTUNEMENT: More flavour.',
+      'Effect: You count as having witnessed 2 asterisms .',
+      'Passive RULES OF RENOWN',
+    ].join(String.fromCharCode(10))
+    const fact = extractOfficialRegimentOfRenownPage(page(rotated), CHECKSUM)
+    expect(fact).toMatchObject({
+      name: 'The Beacon of Test',
+      members: [
+        { name: 'Test Banner Bearer', count: 1 },
+        { name: 'Test Warriors', count: 1 },
+      ],
+    })
+    expect(fact.abilities.map(ability => [ability.name, ability.timing, ability.effect])).toEqual([
+      [
+        'TEST BARRIER',
+        'Once Per Turn (Army), Any Hero Phase',
+        'Roll a dice. • On a 1-5, units have Ward (6+).',
+      ],
+      ['TEST ATTUNEMENT', 'Passive', 'You count as having witnessed 2 asterisms.'],
+    ])
+    // Without the title further down, the page is still refused.
+    expect(() =>
+      extractOfficialRegimentOfRenownPage(
+        page(rotated.replace('REGIMENT OF RENOWN' + String.fromCharCode(10), '')),
+        CHECKSUM
+      )
+    ).toThrow(/does not open with a regiment name/)
+  })
+
   it('fails closed on a page that is not a regiment, lacks members, or an ability without timing', () => {
     expect(() =>
       extractOfficialRegimentOfRenownPage(page('SOMETHING ELSE\nNOT A REGIMENT'), CHECKSUM)

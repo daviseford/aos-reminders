@@ -147593,6 +147593,655 @@
       "canonicalId": "publication:250ec879-562f-56cb-b790-40f18260bc0e",
       "kind": "publication",
       "name": "Battletome Supplement: Khazalite Holds"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-rules-of-renown:regiment:the-beacon-of-zhanuax:ability:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:a75f9f00-3132-55e3-a136-72ea528e7b81",
+      "kind": "ability",
+      "name": "UNSTABLE ENERGIES"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-rules-of-renown:regiment:the-beacon-of-zhanuax:ability:2",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:c1a7e387-3379-5513-97a9-150b5bc4d0e9",
+      "kind": "ability",
+      "name": "STARBORNE ATTUNEMENT"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-rules-of-renown:regiment:the-horns-of-quetzl:ability:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:a185ad01-f7fc-5b2f-b2a2-2f83d5261406",
+      "kind": "ability",
+      "name": "UNSTOPPABLE STAMPEDE"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-rules-of-renown:regiment:the-horns-of-quetzl:ability:2",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:fe8a05ca-1a05-5195-8863-d7d8bdfe1581",
+      "kind": "ability",
+      "name": "ROVING TITANS"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:blot-toad",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:303b167a-c673-5518-9f71-a34484c2d86b",
+      "kind": "ability",
+      "name": "BLOT TOAD"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:circling-flocks",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:2ffaa388-699b-572a-ba2a-6145654caaf4",
+      "kind": "ability",
+      "name": "CIRCLING FLOCKS"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:dispersed-formations",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:a6d2fc3e-53f6-5192-9144-27a544bdb366",
+      "kind": "ability",
+      "name": "DISPERSED FORMATIONS"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:harmless-hopping",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:5ed0a7ed-17af-5eae-ae28-1990e2944790",
+      "kind": "ability",
+      "name": "HARMLESS HOPPING"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:fury-of-the-flock",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:e0049625-0575-50f8-886c-7f3677b4a541",
+      "kind": "ability",
+      "name": "FURY OF THE FLOCK"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:shield-of-tepok",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:5f3c49ad-3f67-549b-940e-7d8b38c6b917",
+      "kind": "ability",
+      "name": "SHIELD OF TEPOK"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:swift-prognostication",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:26709cfa-708d-51ab-88c6-209e03939cea",
+      "kind": "ability",
+      "name": "SWIFT PROGNOSTICATION"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:wrath-of-xapati",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:130d2ca7-8071-5c53-bb51-63af3e1d5efa",
+      "kind": "ability",
+      "name": "WRATH OF XAPATI"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities:toad-bait",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:3dda4318-ef92-5569-94b4-7f69cecfe423",
+      "kind": "ability",
+      "name": "TOAD BAIT"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities:toad-stink",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:47e2a0ab-99e0-5257-873c-dbcfeeff3791",
+      "kind": "ability",
+      "name": "TOAD STINK"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/ability:toad-rage",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:2df1c694-1ae5-59ce-9444-27ff5464efc6",
+      "kind": "ability",
+      "name": "TOAD RAGE"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer/ability:marked-for-doom",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:99fbd527-a81c-5153-8469-047803177126",
+      "kind": "ability",
+      "name": "MARKED FOR DOOM"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/ability:peppered-with-hallucinogens",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:b9866439-891b-5fab-b616-4d5bf816500f",
+      "kind": "ability",
+      "name": "PEPPERED WITH HALLUCINOGENS"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/ability:swooping-assault",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:8a9a596d-78ea-594a-8b11-070874a5e633",
+      "kind": "ability",
+      "name": "SWOOPING ASSAULT"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok:battle-profile",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "battle-profile:68b19da2-ff9f-5b50-b38c-d47484bfb22c",
+      "kind": "battle-profile",
+      "name": "Blessed Tetaxi, Prophet of Tepok battle profile"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "profile-only:seraphon:hunters-of-huanchi:battle-profile",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "battle-profile:f02ee801-7eaa-5672-8485-1f1bfd3de1d8",
+      "kind": "battle-profile",
+      "name": "Hunters of Huanchi battle profile"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "profile-only:seraphon:saurus-scar-veteran:battle-profile",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "battle-profile:2e557d67-ea06-5a12-b4b2-4fcf066db032",
+      "kind": "battle-profile",
+      "name": "Saurus Scar-Veteran battle profile"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-rules-of-renown:regiment:the-beacon-of-zhanuax",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:8771f55d-9e79-5b46-b794-2cbe114c6de5",
+      "kind": "content-group",
+      "name": "The Beacon of Zhanuax"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-rules-of-renown:regiment:the-horns-of-quetzl",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:147903bb-3ac8-5403-b836-6d1bb630dedd",
+      "kind": "content-group",
+      "name": "The Horns of Quetzl"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/army",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:f501e584-2c63-59eb-8eec-cce19116fbb6",
+      "kind": "content-group",
+      "name": "Claws of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:7ab73b4f-a697-505a-92a1-110768af711b",
+      "kind": "content-group",
+      "name": "Battle Traits"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:5b45b20f-617d-5377-b00a-b0ba74213dab",
+      "kind": "content-group",
+      "name": "Enhancements"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:99dfe1bb-3436-5004-9dd9-099e956ff9c9",
+      "kind": "content-group",
+      "name": "Regiment Abilities"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/type",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:218f1816-a3ef-5fa2-b4da-912e555a2bf0",
+      "kind": "content-group",
+      "name": "Claws of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "official:42724908f5a7f3bf2f278c18a2751c841ecd030df6a9ed227957c51e5a8c4b40",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "publication:12ff22ee-211e-5719-b56b-7c4aefde92fc",
+      "kind": "publication",
+      "name": "Regiments of Renown - Seraphon"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "official:7935a184eb9c089d965c298963198a10db9068a0ea0fb3aa0c865523a4c601ae",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "publication:f0c393e6-b33d-55d9-b4e3-28ae36b623a0",
+      "kind": "publication",
+      "name": "Spearhead: Seraphon - Claws of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "official:c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "publication:d5abad8f-7d30-5288-99cb-4f4fd651fa46",
+      "kind": "publication",
+      "name": "Battle Profiles - Seraphon"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "warscroll:2c2e9914-4cb7-5543-a37b-3d4092a48f0b",
+      "kind": "warscroll",
+      "name": "Blessed Tetaxi, Prophet of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "profile-only:seraphon:hunters-of-huanchi",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "warscroll:c25199ad-54c5-5778-8a87-431746d1d725",
+      "kind": "warscroll",
+      "name": "Hunters of Huanchi"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "profile-only:seraphon:saurus-scar-veteran",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "warscroll:7a1090db-3bf8-5ede-98bc-c8457f875a5d",
+      "kind": "warscroll",
+      "name": "Saurus Scar-Veteran"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "warscroll:14c9702e-9bd3-5bb4-92b5-74abf146f297",
+      "kind": "warscroll",
+      "name": "Ripperdactyl Riders"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "warscroll:80cf7175-0800-5640-98f6-763986a4e31a",
+      "kind": "warscroll",
+      "name": "Skink Starseer"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "warscroll:bed189e9-4a43-55b1-aa99-31986d4d9b2f",
+      "kind": "warscroll",
+      "name": "Skinks"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "warscroll:1c0156e8-02a6-52af-90ab-081358127f8b",
+      "kind": "warscroll",
+      "name": "Terradon Riders"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/weapon:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "weapon:8d16993f-1b96-5e7c-8428-c1669b156fd7",
+      "kind": "weapon",
+      "name": "Moonstone Warspear"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/weapon:2",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "weapon:96768021-822c-5a71-8d4e-4f408aea6333",
+      "kind": "weapon",
+      "name": "Ripperdactyl’s Jaws and Talons"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer/weapon:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "weapon:9c170e04-bed9-5f63-9a69-9a8d6ae90a67",
+      "kind": "weapon",
+      "name": "Astromancer’s Staff"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/weapon:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "weapon:f56076b6-9e34-586a-812d-36b46dd28f57",
+      "kind": "weapon",
+      "name": "Javelin or Boltspitter"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/weapon:2",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "weapon:87ed72cb-70eb-527e-a423-1aa781929341",
+      "kind": "weapon",
+      "name": "Moonstone Dagger or Club"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/weapon:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "weapon:3bf6ade1-b9e8-5e2a-a643-5938eeef377c",
+      "kind": "weapon",
+      "name": "Javelins or Sunleech Bolas"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/weapon:2",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "weapon:7ca25dd7-d385-5e03-bc3d-8acc06f449f9",
+      "kind": "weapon",
+      "name": "Terradon’s Beak"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-artefacts:sparks-of-aqshy-hero-only/ability:magma-tunnel-map",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:a7ea5909-2171-5fe1-8331-5f531b88595c",
+      "kind": "ability",
+      "name": "MAGMA-TUNNEL MAP"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-artefacts:sparks-of-aqshy-hero-only/ability:rage-runes",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:79f703c1-4af1-50de-9b1e-63fd2018a3fe",
+      "kind": "ability",
+      "name": "RAGE RUNES"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-artefacts:sparks-of-aqshy-hero-only/ability:tinderbox-charge",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:39b1b1a9-3733-5ba0-899b-5bd8b1177cd4",
+      "kind": "ability",
+      "name": "TINDERBOX CHARGE"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:geminids-of-uhl-gysh/ability:circling-spheres",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:a82fb41f-add1-5929-95ce-70f580ac8d8d",
+      "kind": "ability",
+      "name": "CIRCLING SPHERES"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:krondspine-incarnate-of-ghur/ability:inspired-ferocity",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:ab529217-a8b5-5ac3-bef9-a21a76709db0",
+      "kind": "ability",
+      "name": "INSPIRED FEROCITY"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:krondspine-incarnate-of-ghur/ability:siphon-power",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:b6ceafd7-aefc-558b-b8b4-33ec46f05054",
+      "kind": "ability",
+      "name": "SIPHON POWER"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:lauchon-the-soulseeker/ability:broken-link",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:28699f54-5f01-5989-b58e-1e1e2bb2d4f1",
+      "kind": "ability",
+      "name": "BROKEN LINK"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:prismatic-palisade/ability:dazzling-illumination",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:84b8b0d9-ec4e-5488-be4b-34bde66f708f",
+      "kind": "ability",
+      "name": "DAZZLING ILLUMINATION"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:soulsnare-shackles/ability:chained-to-the-realms",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:a14749df-213d-577c-a2df-c525a33f19d0",
+      "kind": "ability",
+      "name": "CHAINED TO THE REALMS"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:the-burning-head/ability:fuelled-by-fury",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:e871aa15-5447-5640-8f40-534d2efaf3a1",
+      "kind": "ability",
+      "name": "FUELLED BY FURY"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-manifestation:umbral-spellportal/ability:two-way-mirror",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:608533d1-d50d-5646-b0a3-dd2b91515088",
+      "kind": "ability",
+      "name": "TWO-WAY MIRROR"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-artefacts:sparks-of-aqshy-hero-only",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:4db6125e-f589-59cf-bd5a-4fa8dbb687b7",
+      "kind": "content-group",
+      "name": "Sparks of Aqshy (Hero only)"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "universal-cards:universal-artefacts:sparks-of-aqshy-hero-only/type",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:23d20233-c65e-5da1-b431-1dc2311a523e",
+      "kind": "content-group",
+      "name": "Artefacts of Power"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "official:5022e3b9afbf5c6a8e7d160325e5d9f4dcb6e85497544218c3aa134bbb550bd6",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "publication:cb5c779c-8420-5526-9017-2e9e2013ac97",
+      "kind": "publication",
+      "name": "Endless Spells Update"
     }
   ],
   "schemaVersion": 1

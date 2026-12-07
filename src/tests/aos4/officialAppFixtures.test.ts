@@ -134,7 +134,8 @@ describe('official app list resolution', () => {
     // Corpus 2026-10-29 adds the Khazalite Holds Lofnir Drothkeepers and The Duardin Ascendant variants (#1757);
     // corpus 2026-11-17 retires Fyrd of Fyrepeak and Throngankor Alliance (#1757); corpus 2026-11-19
     // (#1757) restores both, adds Valankrom’s War Throng and the Khazalite Holds Saga Axeband Spearhead.
-    expect(index.containerIds.size).toBe(129)
+    // corpus 2026-11-25 (#1757) adds the official Claws of Tepok Spearhead.
+    expect(index.containerIds.size).toBe(130)
   })
 
   it('resolves an Army of Renown and the lores nested under it', () => {

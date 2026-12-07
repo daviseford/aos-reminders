@@ -126,6 +126,10 @@ const WARD_X = 115
 const BODY_LEFT = 145
 const LORE_HEIGHT = 7.5
 const WEAPON_ABILITY_LEFT = 480
+// A weapon-ability cell can wrap over three lines around its row (Claws of Tepok's Ripperdactyl Riders).
+const ABILITY_CELL_REACH = 10
+// On the army page banners are told apart by size, so a banner may sit a little farther above its name.
+const RULES_BANNER_GAP = 16
 
 const collapse = (value: string): string => value.replace(/\s+/g, ' ').trim()
 const squash = (value: string): string => value.replace(/[^A-Za-z0-9]/g, '').toUpperCase()
@@ -215,7 +219,8 @@ export interface ParsedColumnAbility {
  */
 export const parseColumn = (
   column: Segment[],
-  isBannerSegment: (segment: Segment) => boolean
+  isBannerSegment: (segment: Segment) => boolean,
+  bannerGap = BANNER_GAP
 ): { abilities: ParsedColumnAbility[]; unplaced: Segment[] } => {
   const segments = [...column].sort((left, right) => right.y - left.y)
   const nameIndexes = segments.flatMap((segment, index) => (isAbilityName(segment) ? [index] : []))
@@ -227,7 +232,7 @@ export const parseColumn = (
     while (cursor >= 0) {
       const candidate = segments[cursor]
       const gap = candidate.y - below.y
-      const limit = banner.length ? 10 : BANNER_GAP
+      const limit = banner.length ? 10 : bannerGap
       if (gap > limit || isAbilityName(candidate) || !isBannerSegment(candidate)) break
       banner.unshift(cursor)
       below = candidate
@@ -446,14 +451,17 @@ const parseRulesPage = (
   const bodyTop = Math.max(...headers.map(header => header.y))
   // Banners print smaller than rules text on the army page.
   const isBanner = (segment: Segment) => segment.height <= 8.5
-  ;[
+  // Each section is read on its own, so a rule's last paragraph cannot become the next section's preface.
+  const bands = [
     body.filter(segment => segment.x < COLUMN_SPLIT),
     body.filter(segment => segment.x >= COLUMN_SPLIT),
-  ].forEach(column => {
-    const { abilities, unplaced } = parseColumn(
-      column.filter(segment => segment.y < bodyTop),
-      isBanner
+  ].flatMap(column =>
+    SECTION_HEADERS.map(header =>
+      column.filter(segment => segment.y < bodyTop && sectionFor(headers, segment.y) === header)
     )
+  )
+  bands.forEach(column => {
+    const { abilities, unplaced } = parseColumn(column, isBanner, RULES_BANNER_GAP)
     abilities.forEach(({ ability, nameY }) => {
       const header = sectionFor(headers, nameY)
       if (!header) return
@@ -549,7 +557,7 @@ const parseWarscrollPage = (
     const tableItems = block.filter(
       item =>
         item.height > 8.2 &&
-        item.height < 9 &&
+        (item.height < 9 || (item.height === 9 && item.x >= WEAPON_ABILITY_LEFT)) &&
         item.x >= BODY_LEFT &&
         !headerRowYs.has(item.y) &&
         item.y < headers[0].y &&
@@ -576,7 +584,10 @@ const parseWarscrollPage = (
     const rowOf = new Map<Item, number>()
     tableItems.forEach(item => {
       const header = headerAbove(item.y)
-      const candidates = rowYs.filter(rowY => headerAbove(rowY) === header && Math.abs(rowY - item.y) <= 6)
+      const reach = item.x >= WEAPON_ABILITY_LEFT ? ABILITY_CELL_REACH : 6
+      const candidates = rowYs.filter(
+        rowY => headerAbove(rowY) === header && Math.abs(rowY - item.y) <= reach
+      )
       const nearest = candidates.sort((left, right) => Math.abs(left - item.y) - Math.abs(right - item.y))[0]
       if (nearest !== undefined) rowOf.set(item, nearest)
     })
@@ -610,7 +621,12 @@ const parseWarscrollPage = (
         wound: byColumn(388, 420),
         rend: byColumn(420, 450),
         damage: byColumn(450, WEAPON_ABILITY_LEFT),
-        abilities: collapse(abilityItems.map(item => item.str).join(' ')).replace(/^-$/, ''),
+        // Joined line by line so a cell split into items (`Anti-` + `Cavalry`) keeps its words whole.
+        abilities: collapse(
+          Array.from(new Set(abilityItems.map(item => item.y)))
+            .map(y => joinItems(abilityItems.filter(item => item.y === y)))
+            .join(' ')
+        ).replace(/^-$/, ''),
       }
       if (
         !weapon.name ||

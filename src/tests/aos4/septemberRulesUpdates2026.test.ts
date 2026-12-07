@@ -155,9 +155,15 @@ describe('the September 2026 Games Workshop update (#1757)', () => {
     // Corpus 2026-10-26 (#2087) also applied Battle Profiles - Khazalite Holds (October 2026).
     // corpus 2026-11-19 (#1757): the 18 November core document prints Khazalite Holds itself, so every
     // Khazalite Holds pack row is superseded and the core document is the single effective source.
+    // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon (November 2026) is the effective source for
+    // every Seraphon row and the core document for every other faction.
+    const SERAPHON_BATTLE_PROFILES = 'c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0'
     expect(new Set(effective.map(record => record.artifactChecksum))).toEqual(
-      new Set([SEPTEMBER_BATTLE_PROFILES])
+      new Set([SEPTEMBER_BATTLE_PROFILES, SERAPHON_BATTLE_PROFILES])
     )
+    effective
+      .filter(record => (record.fact as { faction?: string }).faction === 'Seraphon')
+      .forEach(record => expect(record.artifactChecksum, record.fact.name).toBe(SERAPHON_BATTLE_PROFILES))
     const khazalitePack = ledger.records.filter(
       record => record.artifactChecksum === KHAZALITE_BATTLE_PROFILES
     )

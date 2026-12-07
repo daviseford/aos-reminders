@@ -3,15 +3,17 @@ import { NotificationBanner } from 'components/info/banners/notification_banner'
 import { useCheckoutOutcome } from 'utils/checkoutOutcome'
 
 /**
- * The rules-update note for the latest Rules Radar reconciliation (corpus 2026-11-24). Each
+ * The rules-update note for the latest Rules Radar reconciliation (corpus 2026-12-07). Each
  * reconciliation that reaches production gets its own banner name so the note shows once to
  * everyone, including people who dismissed the previous one; keep the copy to a few sentences.
  */
 const RulesUpdateBanner = () => (
-  <NotificationBanner enableLog name="2026-11-rules-update-1" variant="info">
+  <NotificationBanner enableLog name="2026-12-rules-update-1" variant="info">
     <span>
-      The November rules update is in. Warscrolls and army rules across many factions now include the latest
-      errata and fixes. If anything looks wrong, please let us know.
+      Seraphon have their new November points, two new Regiments of Renown and the Claws of Tepok Spearhead,
+      and endless spells now use the December update, with three new artefacts for this season’s games. The
+      rest of the new Seraphon battletome will follow as soon as we can add it. If anything looks wrong,
+      please let us know.
     </span>
   </NotificationBanner>
 )

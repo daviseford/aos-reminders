@@ -47,11 +47,22 @@ export const extractOfficialRegimentOfRenownPage = (
   input: OfficialRegimentOfRenownPage,
   artifactChecksum: string
 ): BsDataRegimentOfRenownFact => {
-  const lines = input.text
+  const printed = input.text
     .replace(new RegExp(String.fromCharCode(160), 'g'), ' ')
     .split('\n')
     .map(line => line.trim())
     .filter(Boolean)
+  // A page can extract its side panel (the ABILITIES label, inclusion list and ORGANISATION) above
+  // the title (Regiments of Renown - Seraphon page 2); move the title back to the top.
+  const titleAt = printed.indexOf('REGIMENT OF RENOWN')
+  const lines =
+    printed[0] === 'ABILITIES' && titleAt > 1
+      ? [
+          ...printed.slice(titleAt - 1, titleAt + 1),
+          ...printed.slice(1, titleAt - 1),
+          ...printed.slice(titleAt + 1),
+        ]
+      : printed
   const name = collapse(lines[0] ?? '')
   if (!name || !/^REGIMENT OF RENOWN$/.test(lines[1] ?? '')) {
     throw new Error(`Rules of Renown page ${input.page} does not open with a regiment name`)
@@ -67,10 +78,20 @@ export const extractOfficialRegimentOfRenownPage = (
     if (/ with$/.test(line)) {
       cursor += 1
       line = `${line} ${lines[cursor]}`
+    } else if (
+      // A name wrapped onto its own line ("♦ 1 Saurus" / "Astrolith Bearer") before the next member.
+      /^♦\s*\d/.test(lines[cursor + 2] ?? '') &&
+      /^[A-Z][A-Za-z’' -]*[a-z]$/.test(lines[cursor + 1] ?? '')
+    ) {
+      cursor += 1
+      line = `${line} ${lines[cursor]}`
     }
     const match = line.match(/^(\d+)\s+(.+?)(?:\s+unit\s+with\s+\d+\s+models)?$/)
     if (!match) throw new Error(`Rules of Renown page ${input.page} has an unreadable member ${line}`)
-    members.push({ name: match[2].trim(), count: Number.parseInt(match[1], 10) })
+    // Without "unit with M models" the number is one unit's model count ("♦ 10 Saurus Warriors",
+    // Seraphon page 2), as the battle-profile organisation reads it.
+    const sizedAsUnits = / with \d+ models$/.test(line)
+    members.push({ name: match[2].trim(), count: sizedAsUnits ? Number.parseInt(match[1], 10) : 1 })
     cursor += 1
   }
   if (!members.length) throw new Error(`Rules of Renown page ${input.page} lists no members`)
@@ -144,10 +165,9 @@ export const extractOfficialRegimentOfRenownPage = (
     kind: 'regiment-of-renown',
     name: name
       .toLowerCase()
-      .replace(
-        /(^|[\s-])([a-z])/g,
-        (_, prefix: string, letter: string) => `${prefix}${letter.toUpperCase()}`
-      ),
+      .replace(/(^|[\s-])([a-z])/g, (_, prefix: string, letter: string) => `${prefix}${letter.toUpperCase()}`)
+      // Minor words stay lower case after the first word, as the battle profiles print them.
+      .replace(/(?<=\s)(Of|The|And)(?=\s)/g, word => word.toLowerCase()),
     section,
     abilities,
     members,
