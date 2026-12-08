@@ -697,6 +697,17 @@ small {
   }
 }
 
+// A long source title wraps instead of pushing the menu off a phone screen. `max-content` keeps every
+// shorter menu at its one-line width, which wrapping alone would shrink (#2123).
+.ReminderOptions .dropdown-menu {
+  width: max-content;
+  max-width: calc(100vw - 2rem);
+
+  .dropdown-item {
+    white-space: normal;
+  }
+}
+
 .dropdown-toggle.btn-link::after {
   display: none;
 }
