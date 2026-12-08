@@ -40,10 +40,10 @@ const GREYCAP_FUSILIERS = 'warscroll:fb78e7a3-b445-5e07-a428-234297003622'
 const RAVEN_PRIEST = 'warscroll:c733f40b-77b8-5e0e-a7db-4e43771d16d2'
 
 describe('BSData independence (corpus 2026-11-17, #1757)', () => {
-  it('pins no BSData input and keeps the radar lane disabled', () => {
-    expect(manifest.artifacts.filter(artifact => artifact.adapterVersion.startsWith('bsdata'))).toEqual([])
-    expect(review.communityWarscrollSources).toBeUndefined()
-    expect(JSON.stringify(review)).not.toMatch(/"sourceRecordId":"source-record:bsdata:/)
+  it('pins no input from the removed BSData repository and keeps the radar lane disabled', () => {
+    // corpus 2026-12-08b (#2126) reuses the adapter for one approved aos-data commit, Seraphon only
+    // (seraphonPinnedBattletome.test.ts).
+    expect(JSON.stringify([manifest, review.communityWarscrollSources])).not.toMatch(/BSData\//i)
     expect(radar.bsData.status).toBe('disabled')
   })
 
@@ -54,12 +54,9 @@ describe('BSData independence (corpus 2026-11-17, #1757)', () => {
     )
     // corpus 2026-11-19 (#1757): Wahapedia now prints every Khazalite Holds rule, so only the four
     // White Dwarf Legends units stay profile-only. corpus 2026-11-25 (#1757) adds three new Battletome:
-    // Seraphon units (Blessed Tetaxi, Prophet of Tepok; Saurus Scar-Veteran; Hunters of Huanchi).
+    // Seraphon units, which corpus 2026-12-08b (#2126) gives their rules.
     expect(profileOnly.map(unit => unit.id).sort()).toEqual(
       [
-        'warscroll:2c2e9914-4cb7-5543-a37b-3d4092a48f0b',
-        'warscroll:7a1090db-3bf8-5ede-98bc-c8457f875a5d',
-        'warscroll:c25199ad-54c5-5778-8a87-431746d1d725',
         'warscroll:800cdb59-c347-58d0-86c4-43a3e435b372',
         'warscroll:d0d201ac-d051-520b-a880-1b086709de81',
         GREYCAP_FUSILIERS,

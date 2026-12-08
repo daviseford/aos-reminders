@@ -24,19 +24,18 @@ const army = (name: string, ...ids: CanonicalId[]) =>
   })
 
 describe('Seraphon Prayers to the Old Ones (#2123)', () => {
-  it('is selectable for Seraphon only, with a notice that it is incomplete', () => {
+  it('is selectable for Seraphon only', () => {
     const builder = createAos4BuilderViewModel(AOS4_CATALOG, army('Seraphon'))
     expect(builder.options.map(option => option.id)).toContain(LORE)
-    expect(builder.rulesNotice?.affected.join()).toContain('only Bite of Chotec is included')
     const other = createAos4BuilderViewModel(AOS4_CATALOG, army('Stormcast Eternals'))
     expect(other.options.map(option => option.id)).not.toContain(LORE)
   })
 
-  it('contains exactly the printed prayer', () => {
+  it('contains the printed prayer', () => {
     const included = AOS4_CATALOG.relationships.filter(
       relationship => relationship.kind === 'includes' && relationship.from === LORE
     )
-    expect(included.map(relationship => relationship.to)).toEqual([PRAYER])
+    expect(included.map(relationship => relationship.to)).toContain(PRAYER)
     expect(AOS4_CATALOG.entities.find(entity => entity.id === PRAYER)).toMatchObject({
       name: 'Bite of Chotec',
       cost: { kind: 'prayer', value: 4 },

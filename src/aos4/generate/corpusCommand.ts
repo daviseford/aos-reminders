@@ -17,6 +17,7 @@ import {
   createArtifactManifest,
   extractBsDataFactionOptions,
   extractBsDataRegimentsOfRenown,
+  bsDataOfficialVariant,
   extractBsDataWarscrolls,
   extractGamesWorkshopBattleProfileSupplement,
   extractGamesWorkshopBattleProfiles,
@@ -458,7 +459,7 @@ const extractCommunityWarscrollFacts = async (
     const extracted = extractBsDataWarscrolls(
       bytes,
       source.artifact.checksum,
-      source.units.map(unit => unit.name)
+      Array.from(new Set(source.units.map(unit => unit.name)))
     )
     const errors = extracted.diagnostics.filter(diagnostic => diagnostic.severity === 'error')
     if (errors.length) {
@@ -470,8 +471,12 @@ const extractCommunityWarscrollFacts = async (
     }
     // A community fact enters generation only when its reviewed section and checksum both pin the
     // extracted content exactly; a drifted transcription must fail closed, never silently update.
-    source.units.forEach(unit => {
-      const fact = extracted.facts.find(candidate => candidate.name === unit.name)
+    const facts = source.units.map(unit => {
+      const entry = extracted.facts.find(candidate => candidate.name === unit.name)
+      const fact =
+        entry && unit.officialName && !unit.context
+          ? bsDataOfficialVariant(entry, source.artifact.checksum, unit.officialName)
+          : entry
       if (!fact || fact.section !== unit.section || fact.factChecksum !== unit.recordChecksum) {
         throw new Error(
           `Community warscroll ${unit.name} no longer matches its reviewed section or checksum ` +
@@ -484,6 +489,7 @@ const extractCommunityWarscrollFacts = async (
             'a rename is only meaningful on a reviewed datasheet replacement'
         )
       }
+      return fact
     })
     const replacesBySection = Object.fromEntries(
       source.units.flatMap(unit =>
@@ -505,7 +511,7 @@ const extractCommunityWarscrollFacts = async (
     inputs.push({
       artifact: source.artifact,
       repository: source.repository,
-      facts: extracted.facts,
+      facts,
       officialSourceRecordIds: source.officialSourceRecordIds,
       ...(Object.keys(replacesBySection).length ? { replacesBySection } : {}),
       ...(Object.keys(renamesBySection).length ? { renamesBySection } : {}),
@@ -566,6 +572,14 @@ const extractCommunityFactionOptionFacts = async (
     const armyOfRenownSections = Object.fromEntries(
       options.flatMap(option => (option.armyOfRenown ? [[option.section, option.armyOfRenown]] : []))
     )
+    const officialNamesBySection = Object.fromEntries(
+      options.flatMap(option => (option.officialName ? [[option.section, option.officialName]] : []))
+    )
+    const joinsBySection = Object.fromEntries(
+      options.flatMap(option =>
+        option.joinsSourceRecordId ? [[option.section, option.joinsSourceRecordId] as const] : []
+      )
+    )
     inputs.push({
       artifact: source.artifact,
       repository: source.repository,
@@ -576,6 +590,8 @@ const extractCommunityFactionOptionFacts = async (
       ...(seasonalSections.length ? { seasonalSections } : {}),
       ...(source.armyOfRenown ? { armyOfRenown: source.armyOfRenown } : {}),
       ...(Object.keys(armyOfRenownSections).length ? { armyOfRenownSections } : {}),
+      officialNamesBySection,
+      joinsBySection,
     })
   }
   return inputs
@@ -1794,9 +1810,10 @@ export const loadAcceptedCorpusSourceData = async (
   const communityOptionsMerged = mergeBsDataFactionOptions(
     profileOnlyDataset,
     officialWarscrollsMerged.reconciliation,
+    // Official options come first, so a community lore can join the one they establish (#2126).
     [
-      ...communityOptionSources,
       ...extractOfficialFactionOptionSources(review, officialPageTextBySourceRecordId),
+      ...communityOptionSources,
     ],
     officialBattleProfiles.effective
   )

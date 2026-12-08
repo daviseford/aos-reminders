@@ -199,6 +199,10 @@ export interface BsDataFactionOptionSourceInput {
    * catalogue's own lore title, and the merge fails closed if the army's root does not exist yet.
    */
   armyOfRenownSections?: Record<string, string>
+  /** Official roster-option names the catalogue spells differently, keyed by section (#2126). */
+  officialNamesBySection?: Record<string, string>
+  /** Groups a higher-tier source already supplies, which these sections join (#2126). */
+  joinsBySection?: Record<string, SourceRecordId>
   /** Publisher of the rules text (#1757): an official faction pack reuses this merge. */
   publisher?: 'bsdata' | 'games-workshop'
 }
@@ -446,7 +450,8 @@ export const mergeBsDataFactionOptions = (
             candidate =>
               candidate.context === (seasonal ? 'seasonal' : 'standard') &&
               canonical(candidate.optionType) === canonical(labels.officialOptionType) &&
-              canonical(candidate.name) === canonical(fact.name) &&
+              canonical(candidate.name) ===
+                canonical(source.officialNamesBySection?.[fact.section] ?? fact.name) &&
               (!source.faction || canonical(candidate.faction) === canonical(source.faction))
           )
           if (matches.length !== 1) {
@@ -538,7 +543,53 @@ export const mergeBsDataFactionOptions = (
         let subtypeId: string
         let subtypeName: string
         let lineOffset = 0
-        if (OWN_SUBTYPE_OPTION_TYPES.has(fact.optionType)) {
+        let abilities = fact.abilities
+        const joinPin = source.joinsBySection?.[fact.section]
+        if (joinPin) {
+          const joined = [...dataset.factionAbilitySubtypes, ...newSubtypes].find(
+            subtype => subtype.meta.sourceRecordId === joinPin && subtype.typeId === type.id
+          )
+          if (!joined) {
+            throw new Error(
+              `BSData faction option ${fact.name} joins ${joinPin}, which its group does not carry`
+            )
+          }
+          subtypeId = joined.id
+          subtypeName = joined.name
+          const carried = [...dataset.factionAbilities, ...newAbilities].filter(
+            ability => ability.subtypeId === joined.id && ability.typeId === type.id
+          )
+          lineOffset = Math.max(0, ...carried.map(ability => Number(ability.line)))
+          abilities = fact.abilities.filter(ability => {
+            const existing = carried.find(record => canonical(record.name) === canonical(ability.name))
+            if (!existing) return true
+            const points = abilityPoints(ability)
+            const printed = [
+              existing.conditionHtml,
+              existing.descriptionHtml,
+              existing.keywordsHtml,
+              existing.pointsType,
+              existing.points,
+            ]
+            const transcribed = [
+              abilityCondition(ability),
+              abilityDescription(ability),
+              ability.keywords.join(', '),
+              points.pointsType,
+              points.points,
+            ]
+            if (
+              printed.some(
+                (value, index) => canonical(String(value)) !== canonical(String(transcribed[index]))
+              )
+            ) {
+              throw new Error(
+                `BSData ability ${ability.name} differs from the higher-tier copy in ${joined.name}; review the conflict`
+              )
+            }
+            return false
+          })
+        } else if (OWN_SUBTYPE_OPTION_TYPES.has(fact.optionType)) {
           const displayName = official?.name ?? fact.name
           subtypeId = bsDataGeneratedId(fact.sourceRecordId)
           subtypeName = displayName
@@ -609,7 +660,7 @@ export const mergeBsDataFactionOptions = (
           fact.optionType === 'realm-shaking-rampage' ||
           fact.optionType === 'mark-of-vulcatrix'
         const abilityOfficialIds = official ? [official.sourceRecordId] : source.officialSourceRecordIds
-        fact.abilities.forEach(ability => {
+        abilities.forEach(ability => {
           const points = abilityPoints(ability)
           newAbilities.push({
             factionId: optionFactionId,
@@ -862,13 +913,14 @@ export const mergeBsDataWarscrolls = (
           descriptionHtml: '',
           role: '',
           virtual: false,
-          noReinforced: null,
+          // The catalogue has no such field; a rewrite keeps the replaced datasheet's flag (#2126).
+          noReinforced: replaced?.noReinforced ?? null,
           link: sourceUrl,
           move: fact.characteristics.move,
           save: fact.characteristics.save,
           control: fact.characteristics.control,
           health: fact.characteristics.health,
-          ward: '',
+          ward: fact.keywords.map(keyword => /^WARD \((\d\+)\)$/.exec(keyword)?.[1]).find(Boolean) ?? '',
           unitSize: String(official.unitSize),
           cost: String(official.points),
           // Identity continuity: the rewrite keeps the replaced datasheet's canonical identity.

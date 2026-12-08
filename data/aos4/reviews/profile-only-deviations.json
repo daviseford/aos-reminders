@@ -28,27 +28,6 @@
       "reason": "BSData/age-of-sigmar-4th was disabled by the Games Workshop DMCA notice of 2026-11-12 (github/dmca 2026/11/2026-11-12-warhammer.md); corpus 2026-11-17 removes every BSData input under the owner-approved disposition (#1757). No accepted source carries this unit's rules (a White Dwarf Legends warscroll), so it ships from its official battle-profile row (Battle Profiles, page 75) with its canonical id unchanged and no rules text.",
       "targetDate": "2027-02-17",
       "recordedAt": "2026-11-17"
-    },
-    {
-      "faction": "Seraphon",
-      "name": "Blessed Tetaxi, Prophet of Tepok",
-      "reason": "A November 2026 Battletome: Seraphon unit printed on Battle Profiles - Seraphon page 1. No accepted source prints its warscroll yet (the pinned Wahapedia Seraphon pages predate the battletome), so it ships from its official battle-profile row with no rules text until a source carrying the warscroll is accepted (#1757).",
-      "targetDate": "2027-02-25",
-      "recordedAt": "2026-11-25"
-    },
-    {
-      "faction": "Seraphon",
-      "name": "Saurus Scar-Veteran",
-      "reason": "A November 2026 Battletome: Seraphon unit printed on Battle Profiles - Seraphon page 1. No accepted source prints its warscroll yet (the pinned Wahapedia Seraphon pages predate the battletome), so it ships from its official battle-profile row with no rules text until a source carrying the warscroll is accepted (#1757).",
-      "targetDate": "2027-02-25",
-      "recordedAt": "2026-11-25"
-    },
-    {
-      "faction": "Seraphon",
-      "name": "Hunters of Huanchi",
-      "reason": "A November 2026 Battletome: Seraphon unit printed on Battle Profiles - Seraphon page 2. No accepted source prints its warscroll yet (the pinned Wahapedia Seraphon pages predate the battletome), so it ships from its official battle-profile row with no rules text until a source carrying the warscroll is accepted (#1757).",
-      "targetDate": "2027-02-25",
-      "recordedAt": "2026-11-25"
     }
   ]
 }

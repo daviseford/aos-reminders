@@ -12,6 +12,18 @@
           "needle": "/factions/khazalite-holds"
         }
       ]
+    },
+    {
+      "id": "wahapedia-seraphon-battletome",
+      "issueNumber": 2126,
+      "reason": "Corpus 2026-12-08b ships the November 2026 Battletome: Seraphon rules from one pinned community catalogue (#2126). Wahapedia ranks above it, so a Wahapedia page with the new battletome starts a normal candidate intake that replaces those rules.",
+      "url": "https://wahapedia.ru/aos4/factions/seraphon/",
+      "sentinels": [
+        {
+          "label": "New battle formation Swiftfeather Warhost",
+          "needle": "Swiftfeather"
+        }
+      ]
     }
   ]
 }

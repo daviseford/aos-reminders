@@ -71,6 +71,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000708:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:lord-kroak:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:005c9b5c-af6a-596b-ac20-b9082297b170",
@@ -93,6 +97,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000727:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:ability:3",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:006665f3-a4c2-5f8f-a44f-2bffd21bca15",
@@ -991,6 +999,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000721:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-carnosaur:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:03dc4d27-99b6-5681-a57c-1d532b1fe10f",
@@ -2180,6 +2192,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001986:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders-2-models:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:0a1af311-24cc-5404-bb30-4c3992f26231",
@@ -2298,7 +2314,8 @@
       ],
       "canonicalId": "ability:0a6899d2-7c1f-5631-a9ba-c0c4dac30b4c",
       "kind": "ability",
-      "name": "SPEARHEAD OF THE CHARGE"
+      "name": "SPEARHEAD OF THE CHARGE",
+      "retired": true
     },
     {
       "aliases": [
@@ -3480,6 +3497,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001560:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:terrawings:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:0f3334ab-5ffb-5d1b-b5d4-07bb678211eb",
@@ -3491,6 +3512,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000708:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:lord-kroak:ability:3",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:0f3752e4-2f8d-5054-85e8-f822a7cf5f0c",
@@ -4546,7 +4571,8 @@
       ],
       "canonicalId": "ability:142811ba-2a12-502d-8d16-118dd1887c23",
       "kind": "ability",
-      "name": "CELESTIAL DELIVERANCE"
+      "name": "CELESTIAL DELIVERANCE",
+      "retired": true
     },
     {
       "aliases": [
@@ -4557,7 +4583,8 @@
       ],
       "canonicalId": "ability:142ccc02-9b42-5fc7-8952-d7e31746b20b",
       "kind": "ability",
-      "name": "FIERCE GUARDIANS"
+      "name": "FIERCE GUARDIANS",
+      "retired": true
     },
     {
       "aliases": [
@@ -6390,7 +6417,8 @@
       ],
       "canonicalId": "ability:1c4d8164-8b09-5017-870a-407a65ae6c0c",
       "kind": "ability",
-      "name": "ALPHA ROAR"
+      "name": "ALPHA ROAR",
+      "retired": true
     },
     {
       "aliases": [
@@ -7100,6 +7128,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000727:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:1f7f26ad-024b-59b7-8174-b465b63867e6",
@@ -8710,7 +8742,8 @@
       ],
       "canonicalId": "ability:2569a1c1-ea9e-58de-868e-188b3a4e9973",
       "kind": "ability",
-      "name": "SWIFT AND NIMBLE"
+      "name": "SWIFT AND NIMBLE",
+      "retired": true
     },
     {
       "aliases": [
@@ -10115,6 +10148,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001629:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:spawn-of-chotec:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:2c1b4596-d9d2-5775-a669-596afb37a10d",
@@ -10211,6 +10248,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000719:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-chief:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:2c50f589-2e98-57b9-aea0-b5d88ff5e0fb",
@@ -10310,6 +10351,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000732:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:2cf884c8-700d-580c-bb4d-f58ae1c32824",
@@ -10319,13 +10364,13 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_abilities.csv:SN:000000720:000002401:2",
-          "publisher": "wahapedia"
+          "externalId": "opengameproject/aos-data:option:coatl-familiar",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:2d054351-640c-5ee1-ba30-88accf5154cb",
       "kind": "ability",
-      "name": "COATL FAMILIAR"
+      "name": "Coatl Familiar"
     },
     {
       "aliases": [
@@ -10424,7 +10469,8 @@
       ],
       "canonicalId": "ability:2d50e0fe-04df-52f0-8e8e-bf711075dd57",
       "kind": "ability",
-      "name": "VENOMITE SWARM"
+      "name": "VENOMITE SWARM",
+      "retired": true
     },
     {
       "aliases": [
@@ -11361,7 +11407,8 @@
       ],
       "canonicalId": "ability:318cc4ef-ac59-565f-84e5-a49822126888",
       "kind": "ability",
-      "name": "TERROR"
+      "name": "TERROR",
+      "retired": true
     },
     {
       "aliases": [
@@ -11879,6 +11926,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000729:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-guard:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:33c5a3b0-7c06-5d63-8a5f-89c32d71b685",
@@ -12056,7 +12107,8 @@
       ],
       "canonicalId": "ability:34aa72a4-919e-5158-a3f4-29a9f59c552d",
       "kind": "ability",
-      "name": "CELESTIAL CONDUIT"
+      "name": "CELESTIAL CONDUIT",
+      "retired": true
     },
     {
       "aliases": [
@@ -12355,7 +12407,8 @@
       ],
       "canonicalId": "ability:360be1c0-8b0e-5cc3-b122-a0724da4c6b5",
       "kind": "ability",
-      "name": "TERROR"
+      "name": "TERROR",
+      "retired": true
     },
     {
       "aliases": [
@@ -12536,6 +12589,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001635:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:raptadon-hunters:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:3701962a-b67a-5552-9f80-5597f24bec73",
@@ -14060,7 +14117,8 @@
       ],
       "canonicalId": "ability:3e0d9485-8b3f-529b-abf0-3b5e9e0f6e6d",
       "kind": "ability",
-      "name": "ACID-FUELLED FLAME"
+      "name": "ACID-FUELLED FLAME",
+      "retired": true
     },
     {
       "aliases": [
@@ -14446,6 +14504,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001986:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders-2-models:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:3fc1446a-640e-53e3-a017-87339edba87e",
@@ -14958,6 +15020,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000727:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:41ae6d70-fc3a-5a8c-a339-86e0d07be58b",
@@ -16021,6 +16087,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001985:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders-2-models:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:470cdfbe-9c6f-5bce-91ad-6981f59d97fd",
@@ -16596,7 +16666,8 @@
       ],
       "canonicalId": "ability:49393d2a-3e56-5848-9035-ec45ebc74887",
       "kind": "ability",
-      "name": "UNSTOPPABLE STAMPEDE"
+      "name": "UNSTOPPABLE STAMPEDE",
+      "retired": true
     },
     {
       "aliases": [
@@ -17228,7 +17299,8 @@
       ],
       "canonicalId": "ability:4c2ba2a0-f8e3-5028-9248-bb33b02beb13",
       "kind": "ability",
-      "name": "MAIM AND TEAR"
+      "name": "MAIM AND TEAR",
+      "retired": true
     },
     {
       "aliases": [
@@ -19390,7 +19462,8 @@
       ],
       "canonicalId": "ability:55698e71-c4cc-5313-823c-1a97ddd07856",
       "kind": "ability",
-      "name": "TERROR"
+      "name": "TERROR",
+      "retired": true
     },
     {
       "aliases": [
@@ -20373,7 +20446,8 @@
       ],
       "canonicalId": "ability:59929b18-313a-5372-8487-cd02ccdceb45",
       "kind": "ability",
-      "name": "BLOOD FRENZY"
+      "name": "BLOOD FRENZY",
+      "retired": true
     },
     {
       "aliases": [
@@ -20461,7 +20535,8 @@
       ],
       "canonicalId": "ability:59c8cb0a-5db4-5e2a-882e-a7fa9f41b1c4",
       "kind": "ability",
-      "name": "CELESTIAL EQUILIBRIUM"
+      "name": "CELESTIAL EQUILIBRIUM",
+      "retired": true
     },
     {
       "aliases": [
@@ -21684,7 +21759,8 @@
       ],
       "canonicalId": "ability:5eca7b92-108d-5cdc-8658-0a13efcbaeb4",
       "kind": "ability",
-      "name": "BRUTAL BLOWS"
+      "name": "BRUTAL BLOWS",
+      "retired": true
     },
     {
       "aliases": [
@@ -22546,6 +22622,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000722:4",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:6273df42-a2fd-5122-8dc0-4a88b5de4210",
@@ -27070,7 +27150,8 @@
       ],
       "canonicalId": "ability:76aab904-3d29-5310-8067-b1cdb8d17394",
       "kind": "ability",
-      "name": "SERPENT STAFF"
+      "name": "SERPENT STAFF",
+      "retired": true
     },
     {
       "aliases": [
@@ -27448,7 +27529,8 @@
       ],
       "canonicalId": "ability:784ffa28-b2d9-576a-95dc-398252d93938",
       "kind": "ability",
-      "name": "ATTACK FROM ON HIGH"
+      "name": "ATTACK FROM ON HIGH",
+      "retired": true
     },
     {
       "aliases": [
@@ -29093,7 +29175,8 @@
       ],
       "canonicalId": "ability:7f5b2e38-5dc9-567e-8e0d-09c171dae6a1",
       "kind": "ability",
-      "name": "ARCANE VASSAL"
+      "name": "ARCANE VASSAL",
+      "retired": true
     },
     {
       "aliases": [
@@ -29315,6 +29398,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000705:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-warriors:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:8032fb96-cab3-526c-904f-a9ec027d0e6b",
@@ -29495,7 +29582,8 @@
       ],
       "canonicalId": "ability:81018d5b-12bf-52d4-b68e-b46999637511",
       "kind": "ability",
-      "name": "COLD-BLOODED UNITY"
+      "name": "COLD-BLOODED UNITY",
+      "retired": true
     },
     {
       "aliases": [
@@ -29606,7 +29694,8 @@
       ],
       "canonicalId": "ability:81bb7a87-b0b2-5ef0-9527-e5cfc64f737f",
       "kind": "ability",
-      "name": "SKINK COORDINATION"
+      "name": "SKINK COORDINATION",
+      "retired": true
     },
     {
       "aliases": [
@@ -30059,7 +30148,8 @@
       ],
       "canonicalId": "ability:842896f8-3509-5808-9eb2-e7683ae42eb3",
       "kind": "ability",
-      "name": "BLOT TOAD"
+      "name": "BLOT TOAD",
+      "retired": true
     },
     {
       "aliases": [
@@ -30305,6 +30395,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000722:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:4",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:85827f90-a91b-5388-8dc9-dc6a1eb26e0c",
@@ -30750,6 +30844,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000717:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-starseer:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:87a00568-874d-53e2-838b-21d55c4403c9",
@@ -32200,6 +32298,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000720:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:8dc232cb-d0ab-59d0-b802-95a45117cabc",
@@ -32977,7 +33079,8 @@
       ],
       "canonicalId": "ability:9125c649-8138-5051-98e7-7c629bacb227",
       "kind": "ability",
-      "name": "CELESTIAL DOOM"
+      "name": "CELESTIAL DOOM",
+      "retired": true
     },
     {
       "aliases": [
@@ -33857,6 +33960,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000704:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:951e87ae-087d-5599-a362-d9dc7d0e828c",
@@ -34317,6 +34424,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000722:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:977a41cc-24ad-58ce-99a6-55c9cd5f310d",
@@ -38141,6 +38252,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000707:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:a5c16a7a-8f65-597e-9e0e-f8e73e1f67c4",
@@ -40368,7 +40483,8 @@
       ],
       "canonicalId": "ability:aedf0026-80ab-59d1-bd6b-07d30ac4486b",
       "kind": "ability",
-      "name": "ARK OF SOTEK"
+      "name": "ARK OF SOTEK",
+      "retired": true
     },
     {
       "aliases": [
@@ -41573,6 +41689,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001985:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders-2-models:ability:3",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:b3e5939e-a6c1-5106-a05e-452e0b37781f",
@@ -42334,6 +42454,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000002492:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:sunblood-pack:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:b6537a10-4efc-540a-a813-ea780cf8ee51",
@@ -43140,7 +43264,8 @@
       ],
       "canonicalId": "ability:ba1d9176-1d1f-5523-b769-0ab78df9a69d",
       "kind": "ability",
-      "name": "ATTACK FROM ON HIGH"
+      "name": "ATTACK FROM ON HIGH",
+      "retired": true
     },
     {
       "aliases": [
@@ -43217,6 +43342,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000758:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon-chief:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:ba92e5ac-29a9-59ab-8035-f724a1c3bc5a",
@@ -43589,7 +43718,8 @@
       ],
       "canonicalId": "ability:bbbf1bd5-aa56-5526-b40a-d95c81f08bb5",
       "kind": "ability",
-      "name": "HEAVY-SCALED SKIN"
+      "name": "HEAVY-SCALED SKIN",
+      "retired": true
     },
     {
       "aliases": [
@@ -43868,6 +43998,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000001985:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders-2-models:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:bd6f230f-e685-50e3-8ab1-d74ad3b4e49d",
@@ -43993,7 +44127,8 @@
       ],
       "canonicalId": "ability:bde61192-9e81-572e-8765-b41b07745a7f",
       "kind": "ability",
-      "name": "ARCANE VASSAL"
+      "name": "ARCANE VASSAL",
+      "retired": true
     },
     {
       "aliases": [
@@ -44544,6 +44679,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000704:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:c00481e6-49c9-5acc-83cd-1a5aaaffff70",
@@ -45000,7 +45139,8 @@
       ],
       "canonicalId": "ability:c277a09b-82ef-5e5b-a7df-82cf20cced1c",
       "kind": "ability",
-      "name": "CELESTIAL REINFORCEMENTS"
+      "name": "CELESTIAL REINFORCEMENTS",
+      "retired": true
     },
     {
       "aliases": [
@@ -45022,7 +45162,8 @@
       ],
       "canonicalId": "ability:c283e7cd-1f1b-587f-941d-18a88948270e",
       "kind": "ability",
-      "name": "NERVE-SHREDDING SCREECHES"
+      "name": "NERVE-SHREDDING SCREECHES",
+      "retired": true
     },
     {
       "aliases": [
@@ -46212,7 +46353,8 @@
       ],
       "canonicalId": "ability:c7c54ac6-861e-56f7-92a3-a9f250b623c8",
       "kind": "ability",
-      "name": "CREST OF HORNS"
+      "name": "CREST OF HORNS",
+      "retired": true
     },
     {
       "aliases": [
@@ -46318,6 +46460,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000709:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:ability:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:c831260b-375a-5ccf-8567-37caf2fc6d1c",
@@ -46978,7 +47124,8 @@
       ],
       "canonicalId": "ability:caf9b097-d7bb-5047-8538-6574d70580fe",
       "kind": "ability",
-      "name": "RIPPERDACTYL ASSAULT"
+      "name": "RIPPERDACTYL ASSAULT",
+      "retired": true
     },
     {
       "aliases": [
@@ -47730,7 +47877,8 @@
       ],
       "canonicalId": "ability:ce3382af-902b-545b-9b0d-de21d8043c41",
       "kind": "ability",
-      "name": "ATTACK FROM ON HIGH"
+      "name": "ATTACK FROM ON HIGH",
+      "retired": true
     },
     {
       "aliases": [
@@ -49572,7 +49720,8 @@
       ],
       "canonicalId": "ability:d62fec91-5a0b-5dd3-b704-128a9c1d1f45",
       "kind": "ability",
-      "name": "PRIMAL RAGE"
+      "name": "PRIMAL RAGE",
+      "retired": true
     },
     {
       "aliases": [
@@ -50039,7 +50188,8 @@
       ],
       "canonicalId": "ability:d7ee1afd-5338-5949-9f2f-7e24d5512056",
       "kind": "ability",
-      "name": "POWER UNLEASHED"
+      "name": "POWER UNLEASHED",
+      "retired": true
     },
     {
       "aliases": [
@@ -50580,7 +50730,8 @@
       ],
       "canonicalId": "ability:da923569-395b-54bb-841f-9c5c6b9430ea",
       "kind": "ability",
-      "name": "SPAWN OF SOTEK"
+      "name": "SPAWN OF SOTEK",
+      "retired": true
     },
     {
       "aliases": [
@@ -50657,6 +50808,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000002492:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:sunblood-pack:ability:3",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:dadbcb60-8f54-5700-b3fa-f4765715ec29",
@@ -52617,6 +52772,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000732:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:e3c0b014-9c96-5f93-b0e9-713223b4b273",
@@ -52948,7 +53107,8 @@
       ],
       "canonicalId": "ability:e583012b-2e29-5e30-974b-0c9008422580",
       "kind": "ability",
-      "name": "CRUSHING STOMPS"
+      "name": "CRUSHING STOMPS",
+      "retired": true
     },
     {
       "aliases": [
@@ -55308,7 +55468,8 @@
       ],
       "canonicalId": "ability:f06b5a83-1f67-5c89-958e-0a579aae7f90",
       "kind": "ability",
-      "name": "TAIL SWIPE"
+      "name": "TAIL SWIPE",
+      "retired": true
     },
     {
       "aliases": [
@@ -55569,6 +55730,10 @@
         {
           "externalId": "Warscrolls_abilities.csv:000000710:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-astrolith-bearer:ability:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "ability:f1be9595-bc23-534a-bd2c-a8e2b352581f",
@@ -56721,7 +56886,8 @@
       ],
       "canonicalId": "ability:f6a006c3-ff0b-5ac4-b24c-a18c36e6353f",
       "kind": "ability",
-      "name": "MASTERS OF ORDER"
+      "name": "MASTERS OF ORDER",
+      "retired": true
     },
     {
       "aliases": [
@@ -57922,7 +58088,8 @@
       ],
       "canonicalId": "ability:fbeb5311-2bb6-5197-a227-1897ed2a88df",
       "kind": "ability",
-      "name": "PRIMAL RAGE"
+      "name": "PRIMAL RAGE",
+      "retired": true
     },
     {
       "aliases": [
@@ -74483,8 +74650,8 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_ability_subtypes.csv:SN:000002405:000000723",
-          "publisher": "wahapedia"
+          "externalId": "opengameproject/aos-data:option:thunderquake-warhost",
+          "publisher": "other"
         }
       ],
       "canonicalId": "content-group:3fbd19bd-e04c-551f-a7f2-ca135fa89f96",
@@ -75198,8 +75365,8 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_ability_subtypes.csv:SN:000002404:000000722",
-          "publisher": "wahapedia"
+          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation",
+          "publisher": "other"
         }
       ],
       "canonicalId": "content-group:498132e2-0e62-538c-adfc-9ebc710291b9",
@@ -79639,8 +79806,8 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_ability_subtypes.csv:SN:000002406:000000723",
-          "publisher": "wahapedia"
+          "externalId": "opengameproject/aos-data:option:shadowstrike-warhost",
+          "publisher": "other"
         }
       ],
       "canonicalId": "content-group:8e7b7de7-ef5a-5d5c-8c65-b5440af9a8f4",
@@ -83356,8 +83523,8 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_ability_subtypes.csv:SN:000002401:000000720",
-          "publisher": "wahapedia"
+          "externalId": "opengameproject/aos-data:option-group:treasures-of-the-old-ones",
+          "publisher": "other"
         }
       ],
       "canonicalId": "content-group:c2445e1f-f662-5aad-bb19-9893a270edb2",
@@ -106775,6 +106942,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001635:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:raptadon-hunters:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:0772dd41-cc65-57bd-8e58-472a410cded4",
@@ -107084,7 +107255,8 @@
       ],
       "canonicalId": "weapon:0aa1c062-85a1-53fb-aaa4-bcbf5e73c405",
       "kind": "weapon",
-      "name": "Celestite Spear and Club"
+      "name": "Celestite Spear and Club",
+      "retired": true
     },
     {
       "aliases": [
@@ -107187,7 +107359,8 @@
       ],
       "canonicalId": "weapon:0bdd39f5-a00f-57dc-ae2e-2243ff6d0305",
       "kind": "weapon",
-      "name": "Carnosaur’s Massive Jaws"
+      "name": "Carnosaur’s Massive Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -107286,6 +107459,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001988:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-solar-engine:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:0d3e2b3d-0a51-5e32-b8a7-49b45f56503a",
@@ -107385,6 +107562,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001635:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:raptadon-hunters:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:0e674695-9308-56be-82d5-1336ae3e375f",
@@ -107396,6 +107577,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000002492:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:sunblood-pack:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:0e67cee0-2b3c-573d-b03a-ed15a4607b5b",
@@ -108630,7 +108815,8 @@
       ],
       "canonicalId": "weapon:1ac35091-5a24-5fee-9f45-48a3e982712b",
       "kind": "weapon",
-      "name": "Skystreak Bow"
+      "name": "Skystreak Bow",
+      "retired": true
     },
     {
       "aliases": [
@@ -108895,7 +109081,8 @@
       ],
       "canonicalId": "weapon:1ce8395c-cedb-5221-898a-a41483ede034",
       "kind": "weapon",
-      "name": "Stegadon’s Horns and Jaws"
+      "name": "Stegadon’s Horns and Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -108958,7 +109145,8 @@
       ],
       "canonicalId": "weapon:1d60cc34-d801-556b-a841-d6bfae893eb4",
       "kind": "weapon",
-      "name": "Snapping Beaks"
+      "name": "Snapping Beaks",
+      "retired": true
     },
     {
       "aliases": [
@@ -109381,7 +109569,8 @@
       ],
       "canonicalId": "weapon:21bbae45-df8d-5cfe-9462-46d93d05498f",
       "kind": "weapon",
-      "name": "Aggradon’s Rending Bites and Striking Talons"
+      "name": "Aggradon’s Rending Bites and Striking Talons",
+      "retired": true
     },
     {
       "aliases": [
@@ -109675,6 +109864,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000720:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:2504847e-856d-5850-b5ea-015910bbfcdf",
@@ -109690,7 +109883,8 @@
       ],
       "canonicalId": "weapon:251ca123-00ae-5fd7-819c-aaea5c6fa9d5",
       "kind": "weapon",
-      "name": "Handlers’ Meteoric Javelins"
+      "name": "Handlers’ Meteoric Javelins",
+      "retired": true
     },
     {
       "aliases": [
@@ -109966,7 +110160,8 @@
       ],
       "canonicalId": "weapon:28bf980b-c108-57a1-b050-167b111cc0e9",
       "kind": "weapon",
-      "name": "Stream of Fire"
+      "name": "Stream of Fire",
+      "retired": true
     },
     {
       "aliases": [
@@ -110036,7 +110231,8 @@
       ],
       "canonicalId": "weapon:29a44c65-be70-5d33-83c5-97792c7d51b3",
       "kind": "weapon",
-      "name": "Celestite Daggers and Moonstone Clubs"
+      "name": "Celestite Daggers and Moonstone Clubs",
+      "retired": true
     },
     {
       "aliases": [
@@ -110562,6 +110758,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000722:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:2f483370-8ee7-5852-b18c-657b9fd832d4",
@@ -111000,6 +111200,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001987:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-ark-of-sotek:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:34184b22-5acd-59d6-a407-e87f0f89ab91",
@@ -111331,6 +111535,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001629:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:spawn-of-chotec:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:36af6768-2a01-5cc6-baa5-c072dbea6182",
@@ -111427,7 +111635,8 @@
       ],
       "canonicalId": "weapon:37a84f0e-9d0f-5a50-8615-a6b92fde7ed9",
       "kind": "weapon",
-      "name": "Glob of Flame Acid"
+      "name": "Glob of Flame Acid",
+      "retired": true
     },
     {
       "aliases": [
@@ -111600,7 +111809,8 @@
       ],
       "canonicalId": "weapon:391ce986-d488-5a70-a4ed-38f732d01d82",
       "kind": "weapon",
-      "name": "Stegadon’s Horns and Jaws"
+      "name": "Stegadon’s Horns and Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -112174,7 +112384,8 @@
       ],
       "canonicalId": "weapon:3f1e5fe5-ab34-5d45-abb9-27f9343c5f1e",
       "kind": "weapon",
-      "name": "Javelins and Bolas"
+      "name": "Javelins and Bolas",
+      "retired": true
     },
     {
       "aliases": [
@@ -112541,7 +112752,8 @@
       ],
       "canonicalId": "weapon:435664d3-41a1-5f39-8b86-9d4648543b78",
       "kind": "weapon",
-      "name": "Terradon’s Razor-sharp Jaws"
+      "name": "Terradon’s Razor-sharp Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -113078,7 +113290,8 @@
       ],
       "canonicalId": "weapon:48ea4d3c-8503-5d2e-b413-b9b963fab9e5",
       "kind": "weapon",
-      "name": "Bludgeoning Tail"
+      "name": "Bludgeoning Tail",
+      "retired": true
     },
     {
       "aliases": [
@@ -113384,7 +113597,8 @@
       ],
       "canonicalId": "weapon:4c13ed0e-3e0c-5155-9ab2-daf46beaf9f9",
       "kind": "weapon",
-      "name": "Meteoric Warspear"
+      "name": "Meteoric Warspear",
+      "retired": true
     },
     {
       "aliases": [
@@ -113498,7 +113712,8 @@
       ],
       "canonicalId": "weapon:4cd2b698-af15-5c49-af8f-9f4320a72ee2",
       "kind": "weapon",
-      "name": "Celestite Spear or Club"
+      "name": "Celestite Spear or Club",
+      "retired": true
     },
     {
       "aliases": [
@@ -114351,6 +114566,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000727:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:547c27c1-1b7d-5e1a-a66f-e6d6d7238d0e",
@@ -114436,7 +114655,8 @@
       ],
       "canonicalId": "weapon:5583f961-26f1-5df7-a1e3-1511d6171a65",
       "kind": "weapon",
-      "name": "Carnosaur’s Massive Jaws"
+      "name": "Carnosaur’s Massive Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -114495,6 +114715,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001635:3",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:raptadon-hunters:weapon:3",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:5664f57c-0417-5624-b156-cf80a53861f4",
@@ -114815,7 +115039,8 @@
       ],
       "canonicalId": "weapon:599d2e65-36a7-5e0e-b103-ebbe0c2a2056",
       "kind": "weapon",
-      "name": "Terradon’s Razor-sharp Jaws"
+      "name": "Terradon’s Razor-sharp Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -115223,6 +115448,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000725:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:5eb2d09e-b182-5725-8f27-a2553ba78b76",
@@ -115753,7 +115982,8 @@
       ],
       "canonicalId": "weapon:63a4bdd1-4300-556c-a31d-c45d2ceb8669",
       "kind": "weapon",
-      "name": "Carnosaur’s Clawed Forelimbs"
+      "name": "Carnosaur’s Clawed Forelimbs",
+      "retired": true
     },
     {
       "aliases": [
@@ -115933,6 +116163,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000710:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-astrolith-bearer:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:65164fb0-65ce-5567-8ae4-215a0ee651c7",
@@ -115959,7 +116193,8 @@
       ],
       "canonicalId": "weapon:654d90d6-abf4-5753-87c5-fd42be691697",
       "kind": "weapon",
-      "name": "Troglodon’s Talons"
+      "name": "Troglodon’s Talons",
+      "retired": true
     },
     {
       "aliases": [
@@ -116320,7 +116555,8 @@
       ],
       "canonicalId": "weapon:68961af5-8585-577e-8293-9c45b6aa6b59",
       "kind": "weapon",
-      "name": "Ripperdactyl’s Tearing Jaws"
+      "name": "Ripperdactyl’s Tearing Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -116430,7 +116666,8 @@
       ],
       "canonicalId": "weapon:69b960ef-d97b-5847-8d31-54315fc5f4d0",
       "kind": "weapon",
-      "name": "Aggradon’s Rending Bites and Striking Talons"
+      "name": "Aggradon’s Rending Bites and Striking Talons",
+      "retired": true
     },
     {
       "aliases": [
@@ -116507,6 +116744,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000722:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:6a5207ed-1b6d-54ed-a4f6-916637cc9f16",
@@ -116518,6 +116759,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001985:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders-2-models:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:6a629f7d-de6e-5f09-915f-9db9cc185b1c",
@@ -117001,6 +117246,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000708:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:lord-kroak:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:6f03722a-2b28-556c-aadb-569232d26bdf",
@@ -117909,7 +118158,8 @@
       ],
       "canonicalId": "weapon:779d7c12-65c2-51bc-bdc7-3aa86d148ec6",
       "kind": "weapon",
-      "name": "Ripperdactyl’s Tearing Jaws"
+      "name": "Ripperdactyl’s Tearing Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -118024,7 +118274,8 @@
       ],
       "canonicalId": "weapon:788a6381-180d-58e5-ad39-a77ce0a946f4",
       "kind": "weapon",
-      "name": "Sunbolt Gauntlet"
+      "name": "Sunbolt Gauntlet",
+      "retired": true
     },
     {
       "aliases": [
@@ -118238,7 +118489,8 @@
       ],
       "canonicalId": "weapon:79c1b3e3-572a-5d22-9295-f7b22a0d1881",
       "kind": "weapon",
-      "name": "Javelins and Bolas"
+      "name": "Javelins and Bolas",
+      "retired": true
     },
     {
       "aliases": [
@@ -118539,6 +118791,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000709:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:7c034878-132f-52b9-8ee6-cf6d68acad62",
@@ -118653,6 +118909,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001634:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:raptadon-chargers:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:7d464038-3c80-5863-81cd-a1c2e52537da",
@@ -119179,7 +119439,8 @@
       ],
       "canonicalId": "weapon:83c188de-9945-5d06-82e7-e5376a050d99",
       "kind": "weapon",
-      "name": "Troglodon’s Jaws"
+      "name": "Troglodon’s Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -119407,6 +119668,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000719:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-chief:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:85cf0cdc-970c-5716-8041-aed25ee737f4",
@@ -120242,6 +120507,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000717:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-starseer:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:8f1f6c9d-903b-53dd-8635-29d9f813e2a9",
@@ -120918,6 +121187,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001634:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:raptadon-chargers:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:96c7eab2-8593-5b10-9c04-23a5fbfefc1b",
@@ -122241,6 +122514,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001633:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor-warspawned:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:a1a5a491-2d72-5e80-b86e-a3b37aaf3214",
@@ -122524,7 +122801,8 @@
       ],
       "canonicalId": "weapon:a46438cc-e312-5383-9ce9-dd55a48ff4ae",
       "kind": "weapon",
-      "name": "Sunfire Throwers"
+      "name": "Sunfire Throwers",
+      "retired": true
     },
     {
       "aliases": [
@@ -124250,7 +124528,8 @@
       ],
       "canonicalId": "weapon:b247081a-9d19-5e81-9256-d297e57c456b",
       "kind": "weapon",
-      "name": "Skystreak Bow"
+      "name": "Skystreak Bow",
+      "retired": true
     },
     {
       "aliases": [
@@ -124312,6 +124591,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000001633:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor-warspawned:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:b3291a46-df1c-5f02-bc8b-40b5d6e783d1",
@@ -124695,7 +124978,8 @@
       ],
       "canonicalId": "weapon:b6651bcc-f9d6-5e5e-b1c4-68f973241759",
       "kind": "weapon",
-      "name": "Javelins and Boltspitters"
+      "name": "Javelins and Boltspitters",
+      "retired": true
     },
     {
       "aliases": [
@@ -124945,6 +125229,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000716:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-starpriest:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:b894a325-1f2f-5781-b032-83ad1542f6d3",
@@ -125100,7 +125388,8 @@
       ],
       "canonicalId": "weapon:ba4fe6f3-c820-53ad-9005-837cb5d145f9",
       "kind": "weapon",
-      "name": "Handlers’ Meteoric Javelins"
+      "name": "Handlers’ Meteoric Javelins",
+      "retired": true
     },
     {
       "aliases": [
@@ -125313,7 +125602,8 @@
       ],
       "canonicalId": "weapon:bc819998-19e3-5ad5-8f88-05b9f5b9b2db",
       "kind": "weapon",
-      "name": "Stegadon’s Horns and Jaws"
+      "name": "Stegadon’s Horns and Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -125711,6 +126001,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000708:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:lord-kroak:weapon:2",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:c0a6198a-e7af-56c3-b456-00150af3f15c",
@@ -125744,6 +126038,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000721:2",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-carnosaur:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:c0c57d41-da74-5877-a708-28363d9c06a1",
@@ -126245,7 +126543,8 @@
       ],
       "canonicalId": "weapon:c5ff2221-0be7-5dd7-91de-94b271d9d25d",
       "kind": "weapon",
-      "name": "Handlers’ Meteoric Javelins"
+      "name": "Handlers’ Meteoric Javelins",
+      "retired": true
     },
     {
       "aliases": [
@@ -127547,7 +127846,8 @@
       ],
       "canonicalId": "weapon:d2dc38d0-052c-5803-bb5f-21f7efa78bf7",
       "kind": "weapon",
-      "name": "Terradon’s Razor-sharp Jaws"
+      "name": "Terradon’s Razor-sharp Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -128002,7 +128302,8 @@
       ],
       "canonicalId": "weapon:d77646c4-441b-51c6-9816-ccce0b0c8ade",
       "kind": "weapon",
-      "name": "Ripperdactyl’s Tearing Jaws"
+      "name": "Ripperdactyl’s Tearing Jaws",
+      "retired": true
     },
     {
       "aliases": [
@@ -128658,6 +128959,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000725:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:dddd10b7-7033-5a2e-946a-090ac2216d62",
@@ -129136,6 +129441,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000729:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-guard:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:e1ec5f6b-0ede-52fc-911e-238c7a46acf5",
@@ -129225,7 +129534,8 @@
       ],
       "canonicalId": "weapon:e2ecc74b-6ab0-52a6-a6d7-d4ae82de8176",
       "kind": "weapon",
-      "name": "Carnosaur’s Clawed Forelimbs"
+      "name": "Carnosaur’s Clawed Forelimbs",
+      "retired": true
     },
     {
       "aliases": [
@@ -130038,6 +130348,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000718:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:slann-starmaster:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:e9d4161a-e84d-5b3e-9850-c346e1dd9511",
@@ -130340,6 +130654,10 @@
         {
           "externalId": "Warscrolls_weapons.csv:000000705:1",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-warriors:weapon:1",
+          "publisher": "other"
         }
       ],
       "canonicalId": "weapon:ec067116-99f1-5cb9-944d-17a3451396d2",
@@ -131309,7 +131627,8 @@
       ],
       "canonicalId": "weapon:f761525c-2887-50ba-988a-140644686645",
       "kind": "weapon",
-      "name": "Handlers’ Meteoric Javelins"
+      "name": "Handlers’ Meteoric Javelins",
+      "retired": true
     },
     {
       "aliases": [
@@ -131519,7 +131838,8 @@
       ],
       "canonicalId": "weapon:f956afe6-ba34-5290-88bd-2aa832740447",
       "kind": "weapon",
-      "name": "Sunfire Throwers"
+      "name": "Sunfire Throwers",
+      "retired": true
     },
     {
       "aliases": [
@@ -131692,7 +132012,8 @@
       ],
       "canonicalId": "weapon:fb8147ad-5a9e-5be4-9611-17fccd192afd",
       "kind": "weapon",
-      "name": "Bludgeoning Tail"
+      "name": "Bludgeoning Tail",
+      "retired": true
     },
     {
       "aliases": [
@@ -131872,7 +132193,8 @@
       ],
       "canonicalId": "weapon:fd04d442-0a7c-51b4-879f-a4682024108d",
       "kind": "weapon",
-      "name": "Handlers’ Meteoric Javelins"
+      "name": "Handlers’ Meteoric Javelins",
+      "retired": true
     },
     {
       "aliases": [
@@ -147797,6 +148119,10 @@
         {
           "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok:battle-profile",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:battle-profile",
+          "publisher": "other"
         }
       ],
       "canonicalId": "battle-profile:68b19da2-ff9f-5b50-b38c-d47484bfb22c",
@@ -147808,6 +148134,10 @@
         {
           "externalId": "profile-only:seraphon:hunters-of-huanchi:battle-profile",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:battle-profile",
+          "publisher": "other"
         }
       ],
       "canonicalId": "battle-profile:f02ee801-7eaa-5672-8485-1f1bfd3de1d8",
@@ -147819,6 +148149,10 @@
         {
           "externalId": "profile-only:seraphon:saurus-scar-veteran:battle-profile",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:battle-profile",
+          "publisher": "other"
         }
       ],
       "canonicalId": "battle-profile:2e557d67-ea06-5a12-b4b2-4fcf066db032",
@@ -147940,6 +148274,10 @@
         {
           "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok",
+          "publisher": "other"
         }
       ],
       "canonicalId": "warscroll:2c2e9914-4cb7-5543-a37b-3d4092a48f0b",
@@ -147951,6 +148289,10 @@
         {
           "externalId": "profile-only:seraphon:hunters-of-huanchi",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi",
+          "publisher": "other"
         }
       ],
       "canonicalId": "warscroll:c25199ad-54c5-5778-8a87-431746d1d725",
@@ -147962,6 +148304,10 @@
         {
           "externalId": "profile-only:seraphon:saurus-scar-veteran",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran",
+          "publisher": "other"
         }
       ],
       "canonicalId": "warscroll:7a1090db-3bf8-5ede-98bc-c8457f875a5d",
@@ -148286,6 +148632,1271 @@
       "canonicalId": "publication:bd2a3334-eb4a-5a62-b852-a7b3890a0e71",
       "kind": "publication",
       "name": "Warhammer Community: Enact the Great Plan with new Seraphon army rules"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:arcane-receptivity",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:7a2b2240-8943-5995-a40d-adb2c1740f32",
+      "kind": "ability",
+      "name": "Arcane Receptivity"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:battle-traits-seraphon:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:ef3a437b-6013-50ab-ac67-63e1488eb0c8",
+      "kind": "ability",
+      "name": "Interpret the Great Plan"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:battle-traits-seraphon:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:f7dd11d4-1505-54da-a8a5-b2997c6e7323",
+      "kind": "ability",
+      "name": "Will of the Old Ones"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:battle-traits-seraphon:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:34fc649f-d754-547d-9599-ca00c71eaf74",
+      "kind": "ability",
+      "name": "Heed the Stars"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:battle-traits-seraphon:ability:4",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:e4fb6992-883a-5eff-b96b-a10c23d1a6a9",
+      "kind": "ability",
+      "name": "Coils of Sotek"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:battle-traits-seraphon:ability:5",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:c652cc8d-2461-5ddf-8de7-3a6d3693f7e5",
+      "kind": "ability",
+      "name": "Rays of Chotec"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:battle-traits-seraphon:ability:6",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:9ed8b34e-e370-5429-88ac-9aa297aeecee",
+      "kind": "ability",
+      "name": "Jaws of Itzl"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:battle-traits-seraphon:ability:7",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:36c25b33-c593-5951-8165-b649ce06c643",
+      "kind": "ability",
+      "name": "Eye of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:brightfang-warhost:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:e1268e31-2cb7-5ab0-b388-8cb6a3de737d",
+      "kind": "ability",
+      "name": "Expert Beasthandlers"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000000720:000002401:2",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "ability:f7c4b916-b504-5448-9d03-9feca98647d3",
+      "kind": "ability",
+      "name": "COATL FAMILIAR"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:crest-of-chotec",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:9090371c-9f96-5bd1-be55-5b415738f9d5",
+      "kind": "ability",
+      "name": "Crest of Chotec"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:golden-almanac",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:20c32557-fdc3-5274-8e44-e4a789c2d48b",
+      "kind": "ability",
+      "name": "Golden Almanac"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:595af896-149b-5682-b778-2462e8509a13",
+      "kind": "ability",
+      "name": "Empower Celestite"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:42944c58-49f8-5bd5-b68d-810d3b54497c",
+      "kind": "ability",
+      "name": "Comet's Call"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:44a0e680-5125-5440-86b5-76e948369b34",
+      "kind": "ability",
+      "name": "Celestial Reinforcements"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:prayers-to-the-old-ones:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:69456d52-47ba-59ca-a147-436983b95822",
+      "kind": "ability",
+      "name": "Speed of Huanchi"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:prayers-to-the-old-ones:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:688f08cd-8eaa-5c3b-a462-4d6d20689fdb",
+      "kind": "ability",
+      "name": "Teachings of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:shadowstrike-warhost:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:08d3e7ca-7308-5f7c-ae79-40d59251eda3",
+      "kind": "ability",
+      "name": "Stealthy Stalkers"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:swiftfeather-warhost:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:2ef78a08-5726-589b-9dea-040ef6e4fe7c",
+      "kind": "ability",
+      "name": "Agile Skirmishers"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:thunderquake-warhost:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:3d21449c-0441-52e9-be77-e67ab2edcad6",
+      "kind": "ability",
+      "name": "Living Bastions"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:aggradon-lancers:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:dd99183a-1bc2-593a-81b4-2bd1cee7bb7e",
+      "kind": "ability",
+      "name": "Invigorated by Slaughter"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:aggradon-lancers:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:6ead4ec9-d6ef-5918-a4be-8c20204baa08",
+      "kind": "ability",
+      "name": "Shredding Charge"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-ark-of-sotek:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:e70b3cd9-791f-5fe1-bb19-623ab437985c",
+      "kind": "ability",
+      "name": "Gauntlet of Serpents"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-solar-engine:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:ddf808a2-6acb-521c-b8f0-adefe4e4e407",
+      "kind": "ability",
+      "name": "Concentrated Beam"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:1cd18a5b-f8d2-5d15-a14a-60905e9f5ca5",
+      "kind": "ability",
+      "name": "Guardian of the Skies"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:478446f1-200f-5800-b2c4-4a2fa79450ee",
+      "kind": "ability",
+      "name": "Dark Omens"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:afe069d5-3688-5c73-8f14-4b060aa6d045",
+      "kind": "ability",
+      "name": "The Stone of Tehemundi"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:4",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:be5b8b2f-706c-5d60-bdb5-53e1e8e8ea8f",
+      "kind": "ability",
+      "name": "Tepok's Will"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:dfcc356d-c785-501d-9ea3-d3856fcfcf26",
+      "kind": "ability",
+      "name": "Starlight Summons"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:51820e7e-ba4d-5797-9c60-cc5ca2b5cbaa",
+      "kind": "ability",
+      "name": "Hidden Hunters"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:d0f7f1de-0849-577e-9e91-150993485acc",
+      "kind": "ability",
+      "name": "Chameleon Ambush"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:b3bcb820-4fb4-568d-833a-3f920d4df2cd",
+      "kind": "ability",
+      "name": "Envenomed and Entangled"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor-warspawned:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:2b136253-7453-53e9-92fc-9c7cd9fdd6dd",
+      "kind": "ability",
+      "name": "Thick Scales"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor-warspawned:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:4b31f346-e3e1-5889-871d-77dad3d8eb64",
+      "kind": "ability",
+      "name": "Warspawned"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:1ffa0ee6-1441-5672-8323-4550291f0411",
+      "kind": "ability",
+      "name": "Thick Scales"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:kroxigor:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:7026da23-ccc3-54f3-b239-bd27b874981b",
+      "kind": "ability",
+      "name": "Chargebreakers"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:lord-kroak:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:8df51a03-063c-5a09-a414-b9835b66f939",
+      "kind": "ability",
+      "name": "Astral Meditations"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:lord-kroak:ability:4",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:493c1d62-63ec-5b86-86db-c0a466710ff8",
+      "kind": "ability",
+      "name": "Might of the Old Ones"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:raptadon-chargers:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:630f6910-6be9-563e-aa5b-deb85b9890b5",
+      "kind": "ability",
+      "name": "Residual Shocks"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:realmshaper-engine:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:760f0759-7368-5442-a9f5-e3ccb1890220",
+      "kind": "ability",
+      "name": "Sacred Edifice"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:realmshaper-engine:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:5a91d4ce-01b7-5ea7-a9d1-136c786e7a1d",
+      "kind": "ability",
+      "name": "Focused Realmshaping"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:6927a1b9-6e10-586d-8912-a3000627440f",
+      "kind": "ability",
+      "name": "Scent of Blot Toad"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-astrolith-bearer:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:26f45bb2-7285-5ad0-83e0-58ce1ca6168a",
+      "kind": "ability",
+      "name": "Cupped Hands of the Old Ones"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:0fa6f257-6777-53dd-b776-1dbca4fa14de",
+      "kind": "ability",
+      "name": "Bloodroar"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:e07ffdf0-935e-52bf-99cf-8fa97fae9823",
+      "kind": "ability",
+      "name": "Crimson Frenzy"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:ability:4",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:3fcc92e0-5d6f-55c2-86b7-7baa758b0ab8",
+      "kind": "ability",
+      "name": "Inspire Carnage"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-aggradon:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:9e9a43c8-e3cd-5ed5-ae88-3d6b4988948d",
+      "kind": "ability",
+      "name": "Leaping Horror"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-aggradon:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:68873efc-8e28-54e5-b999-991c9f90afa4",
+      "kind": "ability",
+      "name": "Fury of the Pack"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-carnosaur:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:5059cadd-108a-5c3c-8839-da4e42cd6b05",
+      "kind": "ability",
+      "name": "Devour"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-carnosaur:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:8b518eb1-40ce-575a-85cc-1ba905c00011",
+      "kind": "ability",
+      "name": "Enforcer of the Great Plan"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:e7e0956c-601b-5990-9c81-f7c462a1b621",
+      "kind": "ability",
+      "name": "Wrath of the Seraphon"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:5cd466e3-28aa-5c7c-82db-d52cd4846dd2",
+      "kind": "ability",
+      "name": "Enforcer of the Great Plan"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:ebfd4179-bec6-5836-bb04-239db3c8441a",
+      "kind": "ability",
+      "name": "Geomantic Divination"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-starpriest:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:4bcd54d4-d73a-5b17-af8e-528706dca007",
+      "kind": "ability",
+      "name": "Wings of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-starseer:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:9cee5635-4431-53e4-9c3c-0ffaca6a9aa0",
+      "kind": "ability",
+      "name": "Astral Revelation"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:skinks:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:2a3d4e64-a3ae-5732-a51e-d82f79e1d90b",
+      "kind": "ability",
+      "name": "Cunning Skirmishers"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:slann-starmaster:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:2902058f-b4e9-5c44-8cab-40273acb73b0",
+      "kind": "ability",
+      "name": "Priestly Attendants"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:slann-starmaster:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:419f54bb-10e5-55b8-a7a4-d0c762d805fc",
+      "kind": "ability",
+      "name": "Will of the Slann"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:slann-starmaster:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:392d6cca-8159-560f-a7f4-54766cec3ac1",
+      "kind": "ability",
+      "name": "Guided by the Stars"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:spawn-of-chotec:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:eaa73f90-b37b-5d40-9618-d16331585e52",
+      "kind": "ability",
+      "name": "Scorching Splash"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon-chief:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:71b04b07-9f3c-55d5-ab63-8119013ebf3d",
+      "kind": "ability",
+      "name": "Call of Itzl"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon-chief:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:19e511cf-1b1f-5119-b9a2-b9b29317e2bb",
+      "kind": "ability",
+      "name": "Thunderous Charge"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:05a741f7-38e6-5f0f-96a0-1f01fa122576",
+      "kind": "ability",
+      "name": "Stegadon Charge"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:052d3a1f-9f41-50b5-baaa-1813a132407a",
+      "kind": "ability",
+      "name": "Lead the Stampede"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:sunblood-pack:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:a5efdaf8-04a3-55d3-8b07-e2357e19e75f",
+      "kind": "ability",
+      "name": "Venomites"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-chief:ability:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:42a94d81-be84-5b51-850e-9c8b04ed9894",
+      "kind": "ability",
+      "name": "Commander of the Skies"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders-2-models:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:d4beff91-6eb6-5eed-9875-9960956eedec",
+      "kind": "ability",
+      "name": "Swooping Assault"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders:ability:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:092b7386-b63c-5612-8976-a7be841bf0c3",
+      "kind": "ability",
+      "name": "Swooping Assault"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terrawings:ability:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "ability:379eab68-5776-5c6f-b8f6-8c082682c5bc",
+      "kind": "ability",
+      "name": "Circling Terrawings"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000002401:000000720",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "content-group:aa4b91aa-9f4d-54c6-afb9-993765ed4533",
+      "kind": "content-group",
+      "name": "Treasures of the Old Ones"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:brightfang-warhost",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "content-group:f559f712-1dcc-5f59-9385-32aa8639ad36",
+      "kind": "content-group",
+      "name": "Brightfang Warhost"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000002404:000000722",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "content-group:309ea593-bc22-5751-82ac-5e697c5f53ad",
+      "kind": "content-group",
+      "name": "Lore of Celestial Manipulation"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000002406:000000723",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "content-group:2db87a61-a199-5232-b8ee-770f38f8f17a",
+      "kind": "content-group",
+      "name": "Shadowstrike Starhost"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:option:swiftfeather-warhost",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "content-group:6164477c-8d84-55f0-a7ec-ba51d6278e84",
+      "kind": "content-group",
+      "name": "Swiftfeather Warhost"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000002405:000000723",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "content-group:84cdb331-062d-5999-b890-1723302268c0",
+      "kind": "content-group",
+      "name": "Thunderquake Starhost"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "community:10d2284d8e91a6ce76c878fa69761af3225b9986a944f87c4853ebe6939bbe24",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "publication:9136e700-0544-52b9-9e8f-d67a694e117c",
+      "kind": "publication",
+      "name": "Open Game Project aos-data Seraphon library (provisional community transcription, pending official verification)"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "community:2b28de8c48d1b5e744bc6c6cfda5a1a894cae5b2b2211ce4a22617126d67290d",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "publication:9257cc59-dc3f-5d01-85f0-79ad41ec543b",
+      "kind": "publication",
+      "name": "Open Game Project aos-data Seraphon faction catalogue (provisional community transcription, pending official verification)"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "community:870a56bda5063e71234a0ce48d3fe0a76976d5674329fa8355810233c9e46677",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "publication:fc866ba3-9f65-5193-99fb-2b3aec41e9cc",
+      "kind": "publication",
+      "name": "Open Game Project aos-data shared lores - Seraphon (provisional community transcription, pending official verification)"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:aggradon-lancers:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:ca1c97f3-b9e5-52f1-90ed-10dd1ceb4999",
+      "kind": "weapon",
+      "name": "Celestite Cavalry Weapon"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:aggradon-lancers:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:4a6338c2-37c7-57f4-ba23-8c8f768ff6d8",
+      "kind": "weapon",
+      "name": "Aggradon's Jaws and Talons"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-ark-of-sotek:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:c902813a-ad4b-53d9-98cf-6c588dbed2ac",
+      "kind": "weapon",
+      "name": "Handlers' Javelins"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-ark-of-sotek:weapon:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:2ad6b7b2-42bc-5e09-a473-2bd2fafb9af0",
+      "kind": "weapon",
+      "name": "Javelins and Bludgeoning Tail"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-solar-engine:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:c8979a8d-7c73-5659-963d-0b3821545801",
+      "kind": "weapon",
+      "name": "Handlers' Javelins"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:bastiladon-with-solar-engine:weapon:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:7acddc00-ef08-507a-9ae1-f258fd100702",
+      "kind": "weapon",
+      "name": "Javelins and Bludgeoning Tail"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:01942990-641e-5839-93b0-f52102d23d03",
+      "kind": "weapon",
+      "name": "Seerstave of Tepok"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:56df6968-cff9-5be6-8fec-834f04468943",
+      "kind": "weapon",
+      "name": "Ma'toq's Beak and Claws"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:1ce6f876-89e9-5256-b322-922b6aa9285a",
+      "kind": "weapon",
+      "name": "Skink Handlers' Javelins"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:cb7f2e91-a2b4-5877-8c91-9058fa6cd618",
+      "kind": "weapon",
+      "name": "Stegadon's Horns and Feet"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:f5017205-6d59-5a6a-9164-f701d43a1483",
+      "kind": "weapon",
+      "name": "Bolas or Dartpipe"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:f8b545f2-6438-50c8-8c8f-495d1d3dc91a",
+      "kind": "weapon",
+      "name": "Moonstone Club"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:516dfad1-5744-5a05-a34e-4a7981cf956c",
+      "kind": "weapon",
+      "name": "Ripperdactyl's Jaws and Talons"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders-2-models:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:d5b02712-98b3-5780-9883-211206bd711e",
+      "kind": "weapon",
+      "name": "Ripperdactyl's Jaws and Talons"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:7ec857d8-30e1-5bda-a333-084732a2e71b",
+      "kind": "weapon",
+      "name": "Ripperdactyl's Jaws and Talons"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:f605c5a2-d505-5847-89f8-a128bd259c6e",
+      "kind": "weapon",
+      "name": "Carnosaur's Jaws and Claws"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-aggradon:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:8b14dd13-1da4-52de-8bed-6c311fa26dfa",
+      "kind": "weapon",
+      "name": "Relic Celestite Weapon"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-aggradon:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:7146b551-679b-5f32-8070-06b99be34f1c",
+      "kind": "weapon",
+      "name": "Aggradon's Jaws and Talons"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-carnosaur:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:1632c472-a268-5a62-976c-c1635dcecf47",
+      "kind": "weapon",
+      "name": "Carnosaur's Jaws and Claws"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:04055968-27fa-5cdb-9479-1ad341b8c567",
+      "kind": "weapon",
+      "name": "Relic Celestite Weapon"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:weapon:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:bf14b3b6-03f3-51f7-8e56-4c42dd4e14d7",
+      "kind": "weapon",
+      "name": "Troglodon's Jaws and Claws"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:skinks:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:c71237a9-6d0c-5a99-b1dc-c37219900a46",
+      "kind": "weapon",
+      "name": "Javelin or Boltspitter"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:skinks:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:0f86d61c-2306-5cf3-957f-364fe26cfcee",
+      "kind": "weapon",
+      "name": "Moonstone Dagger or Club"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:spawn-of-chotec:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:4a5903a5-8a6b-5eee-9b08-25a27b392c58",
+      "kind": "weapon",
+      "name": "Glob of Flaming Acid"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon-chief:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:669a9a3c-f486-5a2e-a153-b6c798d997d7",
+      "kind": "weapon",
+      "name": "Howdah Heavy Weaponry"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon-chief:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:87862b43-f541-515c-a3e1-caadd1588552",
+      "kind": "weapon",
+      "name": "Skink Handlers' Javelins"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon-chief:weapon:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:c3b32ece-a777-5fca-853e-1feb8593cfe3",
+      "kind": "weapon",
+      "name": "Chief's Warspear"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon-chief:weapon:4",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:01edcbd5-d8cd-58ff-97c6-c0d1e898e9ae",
+      "kind": "weapon",
+      "name": "Stegadon's Horns and Feet"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:5f9ce04a-1f25-5d72-a8e7-f68fbb799a39",
+      "kind": "weapon",
+      "name": "Howdah Heavy Weaponry"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:13067fda-f9f0-504a-9674-4321352db7d4",
+      "kind": "weapon",
+      "name": "Skink Handlers' Javelins"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:stegadon:weapon:3",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:f35acd07-f70a-57ac-9a4c-46e0766f6210",
+      "kind": "weapon",
+      "name": "Stegadon's Horns and Feet"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-chief:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:4b870429-f322-56d8-83c5-b0db820374df",
+      "kind": "weapon",
+      "name": "Terradon's Beak"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders-2-models:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:e27611ec-3a84-5d5f-b10d-faaa379c97b6",
+      "kind": "weapon",
+      "name": "Javelins or Sunleech Bolas"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders-2-models:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:d2df29e6-1461-55e5-a0cf-b66cf87ae4f2",
+      "kind": "weapon",
+      "name": "Terradon's Beak"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:f56cf64c-86ed-5f39-adfd-1adb2623144e",
+      "kind": "weapon",
+      "name": "Javelins or Sunleech Bolas"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terradon-riders:weapon:2",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:4fa5fef8-fb57-5cec-8141-ae13a5c60f8c",
+      "kind": "weapon",
+      "name": "Terradon's Beak"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "opengameproject/aos-data:unit:terrawings:weapon:1",
+          "publisher": "other"
+        }
+      ],
+      "canonicalId": "weapon:8f8657d1-7aa9-5daa-9da6-995548499fc8",
+      "kind": "weapon",
+      "name": "Snapping Beak"
     }
   ],
   "schemaVersion": 1

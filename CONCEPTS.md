@@ -79,7 +79,7 @@ The test for whether something gets a builder card: the card exists only if the 
 ## Sourcing & Review
 
 ### Source Tier
-The authority hierarchy for rules facts: official Games Workshop publications are authoritative, and Wahapedia and BSData are co-equal preferred secondaries whose rules text is accepted as fact. BSData was raised from fallback to peer by owner decision on 2026-08-18 (#1757), retiring the former three-level hierarchy. Official publications still win every conflict, and neither secondary supplies battle-profile values officialdom already provides.
+The authority hierarchy for rules facts: official Games Workshop publications are authoritative, and Wahapedia and BSData are co-equal preferred secondaries whose rules text is accepted as fact. BSData was raised from fallback to peer by owner decision on 2026-08-18 (#1757), retiring the former three-level hierarchy. Official publications still win every conflict, and neither secondary supplies battle-profile values officialdom already provides. The BSData repository was taken down in November 2026 and no accepted content uses it. One pinned `opengameproject/aos-data` commit ranks below Wahapedia, for Battletome: Seraphon only (#2126).
 
 ### Provisional Content
 Legacy vocabulary from the pre-2026-08-18 three-tier policy: rules text admitted from the community fallback tier, pinned to an exact upstream revision, visibly attributed as provisional, and obliged to be replaced or verified once a preferred source published it. BSData is now a peer secondary (see Source Tier), so nothing new is admitted on those terms; accepted entries keep the provisional wording only until the legacy tier vocabulary is flattened in code. Official facts override every overlapping field either way.

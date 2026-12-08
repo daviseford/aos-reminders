@@ -45675,7 +45675,7 @@
     },
     {
       "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
-      "disposition": "profile-only",
+      "disposition": "applied-to-runtime",
       "documentTitle": "Battle Profiles - Seraphon",
       "fact": {
         "baseSizes": [
@@ -46032,7 +46032,7 @@
     },
     {
       "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
-      "disposition": "profile-only",
+      "disposition": "applied-to-runtime",
       "documentTitle": "Battle Profiles - Seraphon",
       "fact": {
         "baseSizes": [
@@ -46592,7 +46592,7 @@
     },
     {
       "artifactChecksum": "c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0",
-      "disposition": "profile-only",
+      "disposition": "applied-to-runtime",
       "documentTitle": "Battle Profiles - Seraphon",
       "fact": {
         "baseSizes": [
@@ -46740,9 +46740,9 @@
   ],
   "schemaVersion": 1,
   "summary": {
-    "appliedToRuntime": 1044,
+    "appliedToRuntime": 1047,
     "effective": 1594,
-    "profileOnly": 7,
+    "profileOnly": 4,
     "records": 1707,
     "regimentsOfRenown": 82,
     "rosterOptions": 581,

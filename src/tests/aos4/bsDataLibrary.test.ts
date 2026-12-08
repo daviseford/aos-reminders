@@ -1,6 +1,11 @@
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
-import { extractBsDataWarscrolls, mergeBsDataWarscrolls, parseXmlDocument } from '../../aos4/data/bsdata'
+import {
+  bsDataOfficialVariant,
+  extractBsDataWarscrolls,
+  mergeBsDataWarscrolls,
+  parseXmlDocument,
+} from '../../aos4/data/bsdata'
 import type {
   GamesWorkshopRosterOptionFact,
   GamesWorkshopUnitProfileFact,
@@ -127,8 +132,8 @@ describe('BSData community-tier catalogue extraction', () => {
     const abilityNames = fact.abilities.map(ability => `${ability.name}:${ability.kind}`)
     expect(abilityNames).toEqual(['Iron Hide:passive', 'Test Smash:activated', 'Test Bolt:spell'])
     const smash = fact.abilities[1]
-    // BSData markup (**bold**, ^^smallcaps^^) is stripped to plain text.
-    expect(smash.declare).toBe('Pick a visible Testers unit within 3" of this unit.')
+    // Markup is stripped to plain text; ^^small caps^^ mark a keyword, printed in capitals.
+    expect(smash.declare).toBe('Pick a visible TESTERS unit within 3" of this unit.')
     expect(smash.timing).toBe('Once Per Turn (Army), Any Combat Phase')
     expect(smash.keywords).toEqual(['RAMPAGE'])
     const bolt = fact.abilities[2]
@@ -136,6 +141,25 @@ describe('BSData community-tier catalogue extraction', () => {
     // Extraction is deterministic: the same bytes always produce the same fact checksum.
     const again = extractBsDataWarscrolls(encode(FIXTURE), CHECKSUM, ['Testfist Brute'])
     expect(again.facts[0].factChecksum).toBe(fact.factChecksum)
+  })
+
+  it('reads a weapon line repeated per model once, and restates a unit for a second official row', () => {
+    const club = /<selectionEntry type="upgrade" import="true" name="Big Club"[\s\S]*?<\/selectionEntry>/
+    const [fact] = extractBsDataWarscrolls(encode(FIXTURE.replace(club, entry => entry + entry)), CHECKSUM, [
+      'Testfist Brute',
+    ]).facts
+    expect(fact.weapons).toHaveLength(1)
+    const variant = bsDataOfficialVariant(fact, CHECKSUM, 'Testfist Brute (2 models)')
+    expect(variant).toMatchObject({
+      name: 'Testfist Brute (2 models)',
+      section: 'unit:testfist-brute-2-models',
+      characteristics: fact.characteristics,
+    })
+    const ids = [fact, variant].flatMap(unit => [
+      unit.sourceRecordId,
+      ...[...unit.abilities, ...unit.weapons].map(record => record.sourceRecordId),
+    ])
+    expect(new Set(ids).size).toBe(ids.length)
   })
 
   it('reports a missing unit instead of silently extracting nothing', () => {
@@ -222,6 +246,7 @@ describe('BSData community-tier catalogue extraction', () => {
       cost: '210',
       regimentOptions: 'Any Testers',
       move: '6"',
+      ward: '5+',
     })
     expect(warscroll.meta.officialSourceRecordIds).toEqual([official.sourceRecordId])
     // Identity aliases are keyed on the repository and section, not the artifact checksum, so a
