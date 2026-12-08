@@ -1038,10 +1038,13 @@ export const extractOfficialFactionOptionSources = (
     const checksumOf = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex')
     const facts = source.options.map(option => {
       const abilities = option.abilities.map((ability, index) => {
-        // An article card transcript has clean lines, so every field must match its whole printed line.
+        // An article card must be exactly the reviewed ability, line for line and in order. The only other
+        // line allowed is one flavour sentence under the title: a label, title or timing there is rejected.
         if (isArticle(document)) {
           const cost = ability.costValue === undefined ? '' : ` (${ability.costValue})`
-          const lines = text.split('\n')
+          const lines = text
+            .split('\n')
+            .filter((line, position) => position !== 3 || !/^[^:]+[.!?]$/.test(line))
           const expected = [
             option.name.toUpperCase(),
             ability.timing,
@@ -1050,13 +1053,13 @@ export const extractOfficialFactionOptionSources = (
             `Effect: ${ability.effect}`,
             ...(ability.keywords.length ? [`KEYWORDS: ${ability.keywords.join(', ').toUpperCase()}`] : []),
           ]
-          const omitted = lines.filter(
-            line => /^(?:Declare|KEYWORDS):/.test(line) && !expected.includes(line)
+          const mismatch = Array.from({ length: Math.max(lines.length, expected.length) }).findIndex(
+            (_, position) => lines[position] !== expected[position]
           )
-          const mismatched = [...expected.filter(line => !lines.includes(line)), ...omitted]
-          if (mismatched.length) {
+          if (mismatch >= 0) {
             throw new Error(
-              `Official option ${option.name} ability ${ability.name} does not match its ${document.title} card: ${mismatched[0]}`
+              `Official option ${option.name} ability ${ability.name} does not match its ${document.title} card: ` +
+                `expected ${expected[mismatch] ?? 'no more lines'}, printed ${lines[mismatch] ?? 'no more lines'}`
             )
           }
         }

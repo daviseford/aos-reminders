@@ -173,6 +173,53 @@ describe('reviewed article evidence', () => {
     expect(() => extract(review(changes))).toThrow(/does not match|omits|not reviewed evidence/)
   })
 
+  // Each variant is parsed from its own page and correctly pinned, so only the card match can reject it.
+  const extractFrom = (transcript: string) => {
+    const changed = page(card(IMAGE, `<div class="wysiwyg">${transcript}</div>`))
+    const changedChecksum = artifactChecksum(changed)
+    const [changedCard] = parseGamesWorkshopArticle(changed).cards
+    const value = review({
+      document: {
+        artifact: { ...artifact, checksum: changedChecksum, byteLength: changed.byteLength },
+        sourceRecords: [
+          {
+            id: sourceRecordId('games-workshop', `${changedChecksum}:${SECTION}`),
+            section: SECTION,
+            recordChecksum: changedCard.recordChecksum,
+          },
+        ],
+      },
+    })
+    value.officialFactionOptionSources![0].artifactChecksum = changedChecksum
+    return extractOfficialFactionOptionSources(
+      value,
+      officialArticleCardText(value.officialDocuments[0], changed)
+    )
+  }
+  const EFFECT = '<p><strong>Effect:</strong> If the roll was 8+, pick <strong>another</strong> unit.</p>'
+  const FLAVOUR = '<p><em>Flavour.</em></p>'
+
+  it('accepts a card with or without its one flavour sentence', () => {
+    expect(extractFrom(TRANSCRIPT)).toHaveLength(1)
+    expect(extractFrom(TRANSCRIPT.replace(FLAVOUR, ''))).toHaveLength(1)
+  })
+
+  it.each([
+    ['a second effect', EFFECT, `${EFFECT}<p>Effect: Heal (3) that unit.</p>`],
+    ['a repeated effect', EFFECT, EFFECT + EFFECT],
+    ['an unlabelled paragraph after the effect', EFFECT, `${EFFECT}<p>Heal (3) that unit.</p>`],
+    ['another labelled rule', FLAVOUR, '<p>Reaction: You declared a Fight ability.</p>'],
+    ['a second flavour line', FLAVOUR, FLAVOUR + FLAVOUR],
+    ['a second declare step', EFFECT, `<p>Declare: Pick a unit.</p>${EFFECT}`],
+    ['a repeated timing', FLAVOUR, '<p>Your Hero Phase</p>'],
+    ['a second ability title', FLAVOUR, '<p>OTHER BITE (5)</p>'],
+    ['a repeated lore title', FLAVOUR, '<p>FIXTURE PRAYERS</p>'],
+    ['text after the keywords', /$/, '<p>Designer’s note.</p>'],
+    ['repeated keywords', /$/, '<p>KEYWORDS: PRAYER, UNLIMITED</p>'],
+  ])('rejects a card that also prints %s', (_label, from, to) => {
+    expect(() => extractFrom(TRANSCRIPT.replace(from, to))).toThrow(/does not match its New rules card/)
+  })
+
   it('rejects a changed transcript or a record that names another card', () => {
     const record = { id: recordId, section: SECTION, recordChecksum: parsed.recordChecksum }
     ;[
