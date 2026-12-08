@@ -51,7 +51,9 @@ const normalizedUrl = (value: string): string => {
 }
 
 const publisherForArtifact = (artifact: ArtifactManifestEntry): SourceInventoryEntry['publisher'] => {
-  if (artifact.adapterVersion === 'games-workshop-pdf/1') return 'games-workshop'
+  if (['games-workshop-pdf/1', 'games-workshop-article/1'].includes(artifact.adapterVersion)) {
+    return 'games-workshop'
+  }
   if (artifact.adapterVersion === 'bsdata-cat/1') return 'bsdata'
   if (artifact.adapterVersion === 'wahapedia-export/1' || artifact.adapterVersion === 'wahapedia-html/1') {
     return 'wahapedia'

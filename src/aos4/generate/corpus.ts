@@ -100,7 +100,8 @@ export interface CorpusAbilityTextOverride {
 
 export interface CorpusOfficialSourceRecord {
   id: SourceRecordId
-  page: number
+  /** The PDF page; absent on a Warhammer Community article card, which `section` locates instead. */
+  page?: number
   recordChecksum: string
   section?: string
 }
@@ -504,7 +505,8 @@ export interface CorpusFactionRulesAvailability {
  */
 export interface CorpusOfficialFactionOptionSource {
   artifactChecksum: string
-  page: number
+  /** The cited PDF page, or the `card:` section of a Warhammer Community article. */
+  page: number | string
   faction: string
   /** Official roster-option or faction records that establish the options (the battle-profile row). */
   officialSourceRecordIds: SourceRecordId[]
@@ -1467,11 +1469,14 @@ const sourceRecords = (
     document.sourceRecords.map(record => ({
       id: record.id,
       artifactId: artifactId(document.artifact.checksum),
-      locator: {
-        kind: 'page' as const,
-        page: record.page,
-        ...(record.section ? { section: record.section } : {}),
-      },
+      locator:
+        record.page === undefined
+          ? { kind: 'section' as const, section: record.section ?? '' }
+          : {
+              kind: 'page' as const,
+              page: record.page,
+              ...(record.section ? { section: record.section } : {}),
+            },
       recordChecksum: record.recordChecksum,
       rulesContextIds: officialRulesContextIdsBySourceRecord.get(record.id) ?? document.rulesContextIds,
     }))

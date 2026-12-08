@@ -34,6 +34,7 @@
     "data:aos4:cache:push": "vite-node --script src/aos4/data/cacheCommand.ts push",
     "data:aos4:cache:verify": "vite-node --script src/aos4/data/cacheCommand.ts verify",
     "data:aos4:candidate": "vite-node --script src/aos4/data/candidateCommand.ts",
+    "data:aos4:candidate:article": "vite-node --script src/aos4/data/gamesWorkshop/articleCommand.ts",
     "data:aos4:candidate:bsdata": "vite-node --script src/aos4/data/bsdata/acquireCommand.ts",
     "data:aos4:discover-official": "vite-node --script src/aos4/data/gamesWorkshop/catalogCommand.ts",
     "data:aos4:certify": "vite-node --script src/aos4/review/certificationCommand.ts",
