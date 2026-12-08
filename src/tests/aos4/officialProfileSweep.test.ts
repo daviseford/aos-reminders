@@ -323,7 +323,7 @@ describe('official-profile sweep', () => {
     expect(result).toMatchObject({
       rosterOptionRecords: 581,
       comparedRosterOptions: 543,
-      matchedByName: 521,
+      matchedByName: 522,
       matchedByReviewedDiscrepancy: 4,
     })
     const byName = (left: { name?: string }, right: { name?: string }) =>
@@ -362,7 +362,6 @@ describe('official-profile sweep', () => {
             'Brightfang Warhost',
             'Crest of Chotec',
             'Golden Almanac',
-            'Prayers to the Old Ones',
             'Swiftfeather Warhost',
           ].map(name => ({ code: 'unmatched-roster-option', name, context: 'standard', page: 2 }))
         )

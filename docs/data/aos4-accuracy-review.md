@@ -12,11 +12,37 @@ full automated gate.
 
 ## Current campaign
 
-The current revision is `aos4-corpus-2026-12-07` (issue #1757): the three official Seraphon documents
+The current revision is `aos4-corpus-2026-12-08` (issue #2123): the Seraphon prayer Bite of Chotec,
+from the Warhammer Community article of 23 November 2026, on top of `aos4-corpus-2026-12-07`. The
+manifest `accepted-2026-12-08.json` holds 249 artifacts; `aos4-maintenance.md` has every disposition.
+Its automated review is complete:
+
+| Measure | Result |
+| --- | ---: |
+| Accepted artifacts independently inventoried | 249/249 |
+| Explicit non-material discovery entries | 11 |
+| Final official/secondary reconciliation discrepancies | 400/400 |
+| Live audit source records | 21,497/21,497 |
+| Ignored-record dispositions (superseded + explicit) | 21,556/21,556 |
+| Live review pairs | 45,168/45,168 |
+| Independent outcomes | 90,336 pass; 0 finding; 0 cannot-verify |
+
+The source inventory binds fresh observations taken for this intake on 2026-12-08, from 18:22:11Z to
+18:22:22Z: a `discover-official` snapshot observed with the reviewed classifications (169 sources, 8
+explicitly non-material), the named article through `data:aos4:candidate:article` (1 source), and the
+Wahapedia navigation, faction pages, rules pages and exports (90 sources, 0 inaccessible). Every
+accepted artifact matched. The article observation confirms the URL the operator names; it does not
+discover articles. The certification is `aos4-corpus-2026-12-08-machine-r1` (campaign
+2026-12-08T18:29:46Z, evaluated 18:32:17Z). Reuse of `aos4-corpus-2026-12-07-machine-r1` was offered and
+none applied, so every pair was reviewed fresh.
+
+### `aos4-corpus-2026-12-07` (superseded)
+
+This revision was `aos4-corpus-2026-12-07` (issue #1757): the three official Seraphon documents
 Games Workshop published on 25 November 2026 (Battle Profiles - Seraphon, Regiments of Renown -
 Seraphon, Spearhead: Seraphon - Claws of Tepok) and the Endless Spells Update of 6 December 2026, on
 top of `aos4-corpus-2026-11-24`. The manifest `accepted-2026-12-07.json` holds 248 artifacts;
-`aos4-maintenance.md` has every disposition. Its automated review is complete:
+`aos4-maintenance.md` has every disposition. Its automated review was complete:
 
 | Measure | Result |
 | --- | ---: |
@@ -1064,6 +1090,9 @@ yarn data:aos4:inventory `
   --observation .cache/aos4/review/games-workshop-observation.json `
   --observation .cache/aos4/review/wahapedia-observation.json
 ```
+
+When the manifest pins a Warhammer Community article, add the `article-observation.json` that
+`yarn data:aos4:candidate:article` writes as another `--observation`.
 
 Any missing, unexpected, inaccessible, or ambiguous entry blocks beta readiness. A non-material
 entry needs a specific evidence-backed disposition.

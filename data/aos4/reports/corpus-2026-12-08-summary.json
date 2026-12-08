@@ -1,0 +1,114 @@
+{
+  "acceptedManifest": "data/aos4/manifests/accepted-2026-12-08.json",
+  "generatedAt": "2026-10-29T10:58:31.000Z",
+  "identities": "data/aos4/identities/corpus.json",
+  "integrity": {
+    "consumedSourceRecords": 21491,
+    "dispositions": [
+      {
+        "reason": "Illustrative EXAMPLE PRAYER card (Resurrection) that the General's Handbook 2024-25 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2024-25%2F%23rules-ability%3APrayers%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE SPELL card (Mystic Shield) that the General's Handbook 2024-25 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2024-25%2F%23rules-ability%3ASpells%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE PRAYER card (Resurrection) that the General's Handbook 2025-26 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2025-26%2F%23rules-ability%3APrayers%3Aability%3A2",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE SPELL card (Mystic Shield) that the General's Handbook 2025-26 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2025-26%2F%23rules-ability%3ASpells%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE PRAYER card (Resurrection) that the core rules page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fthe-core-rules%2F%23rules-ability%3APrayers%3Aability%3A2",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE SPELL card (Mystic Shield) that the core rules page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fthe-core-rules%2F%23rules-ability%3ASpells%3Aability%3A1",
+        "status": "ignored"
+      }
+    ],
+    "issues": [],
+    "supersededSourceRecords": {
+      "checksum": "0340e4962a82438b9e63b2e21a59af0e3341164bd4efa4dcc7917a9e89c681a3",
+      "count": 21550,
+      "reason": "Current reviewed Wahapedia HTML replaces the accepted May 2026 bulk warscroll and faction-rule records. The July 2026 Ogor Mawtribes battletome content is sourced directly from the battletome-current Wahapedia pages re-pinned in the 2026-08-28b revision (issues #1812/#1828/#1850), so the index-era Ogor datasheets the earlier BSData replacement machinery dispositioned are no longer present in the source at all; the count drops by their 216 rows. Superseded rows remain dispositioned for audit but cannot enter the current runtime. Extended 2026-09-22 (issue #1999): the September 2026 Sons of Behemat battletome rewrites six legacy datasheets (King Brodd, Beast-smasher Mega-Gargant, Gatebreaker Mega-Gargant, Kraken-eater Mega-Gargant, Warstomper Mega-Gargant, Mancrusher Gargant); their prior Wahapedia rows (warscroll, abilities, weapons, keywords, bases) move to superseded, adding 92 rows, each rewrite adopting its replaced datasheet’s canonical identity. Reduced 2026-09-25 (issue #1999): Wahapedia republished the Sons of Behemat faction and warscroll collection pages with the September 2026 battletome, re-pinned in the 2026-09-25 revision, so the six rewritten datasheets are native page content and the 92 prior rows the BSData replacement superseded are no longer present in the source; the count drops by those 92 rows. Corpus 2026-10-20 re-pins the 2026-10-19 exports; the bulk rows they add (the September 2026 catch-up, Legions of Nagash, Blighted Wilds Path to Glory and re-numbered rows) are superseded by the reviewed pages on the same terms, so the count rises by 500. The 2026-10-22 18:12:05 export (corpus 2026-10-27, #1757) adds 194 decoded rows across the ten superseded tables (warscrolls 20, warscroll abilities 23 net, weapons 22 net, keywords 54 net, bases 27, organisation 8, Regiment of Renown factions 2, faction ability types 3, subtypes 9, faction abilities 26 net), which the reviewed pages supersede in the same way. The 2026-11-22 21:15:57 export (corpus 2026-11-24, #1757) adds 398 decoded rows across the superseded tables (warscrolls 36, warscroll abilities 47, weapons 30, keywords 111, bases 26, organisation 61, Regiment of Renown factions 12, faction ability types 5, subtypes 18, faction abilities 52; mostly the Khazalite Holds rows that replace the Fyreslayers rows it drops), which the reviewed pages supersede in the same way."
+    }
+  },
+  "products": {
+    "data/aos4/catalog/catalog.json": {
+      "byteLength": 37394893,
+      "checksum": "320477e684b313fed34655aad997ad68ece213893777fdef138946abfb685c78"
+    },
+    "data/aos4/catalog/official-battle-profiles.json": {
+      "byteLength": 1785971,
+      "checksum": "77b2ff13f7d2a5c247c362f848d20ebb626e87ed63808099783011a0062c68d8"
+    },
+    "data/aos4/identities/corpus.json": {
+      "byteLength": 4290683,
+      "checksum": "5ad2b21f6b73546fea2a97a10a55c6e45b5cef26ae32f22dc31c31952628328d"
+    },
+    "data/aos4/reports/corpus-2026-12-08-reconciliation.json": {
+      "byteLength": 163588,
+      "checksum": "01b6f7cd7f2dc2457f4a29d0525197f3c5210449595d967422a1ece74681e932"
+    },
+    "src/aos4/generated/corpus/defaults.json": {
+      "byteLength": 169,
+      "checksum": "56f2897a563b6a9e6a31e83ce8ffd9e3d361d12aa0a8890bf24d374264ffb0a6"
+    },
+    "src/aos4/generated/corpus/faction-index.json": {
+      "byteLength": 5331,
+      "checksum": "6d80404627182ece045bd12a6b054e2a296d4aa7075c4470c9fac16e8896ed2b"
+    },
+    "src/aos4/generated/corpus/runtime.core.json": {
+      "byteLength": 7050621,
+      "checksum": "140800bd16a719ec83c8b2014275503775959b00f7bf9123d663b1be3f4a6f5c"
+    },
+    "src/aos4/generated/corpus/runtime.json": {
+      "byteLength": 14643708,
+      "checksum": "acc2349072ce00f487ed2b22a610b2022d6cc64aec4b1775381bfd60c42e13c9"
+    },
+    "src/aos4/generated/corpus/runtime.sources.json": {
+      "byteLength": 7593089,
+      "checksum": "07e9c36c34affa13defb4dbf60e9592acde1ba79b4b97a734e253e6c610e7c4d"
+    }
+  },
+  "review": "data/aos4/reviews/corpus-2026-12-08.json",
+  "schemaVersion": 1,
+  "sourceDiagnostics": {
+    "byCode": {
+      "duplicate-identical-record": 545,
+      "empty-association-record": 700,
+      "missing-faction": 1,
+      "missing-warscroll": 26,
+      "polluted-marker": 616
+    },
+    "reviewed": 1888
+  },
+  "status": "strict-pass",
+  "summary": {
+    "abilities": 5541,
+    "attribution": "Powered by Wahapedia",
+    "battleProfiles": 1062,
+    "contentGroups": 1646,
+    "factions": 29,
+    "ignoredSourceRecords": 21556,
+    "publications": 317,
+    "relationships": 15321,
+    "revision": "aos4-corpus-2026-12-08",
+    "schemaVersion": 1,
+    "sourceArtifacts": 249,
+    "sourceRecords": 21497,
+    "status": "strict-pass",
+    "warscrolls": 1381,
+    "weapons": 2377
+  }
+}

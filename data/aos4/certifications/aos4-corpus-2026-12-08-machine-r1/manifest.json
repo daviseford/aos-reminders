@@ -1,0 +1,300 @@
+{
+  "certifiedAt": "2026-12-08T18:32:17.457Z",
+  "coverage": {
+    "factionContextStrata": {
+      "expected": 162,
+      "reviewed": 162
+    },
+    "highRiskCohorts": {
+      "expected": 22,
+      "reviewed": 22
+    },
+    "ignoredRecords": {
+      "expected": 21556,
+      "reviewed": 21556
+    },
+    "officialRecords": {
+      "expected": 1707,
+      "reviewed": 1707
+    },
+    "profileOnlyFacts": {
+      "expected": 7,
+      "reviewed": 7
+    },
+    "reconciliationDiscrepancies": {
+      "expected": 400,
+      "reviewed": 400
+    },
+    "sourceRecords": {
+      "expected": 21497,
+      "reviewed": 21497
+    }
+  },
+  "execution": {
+    "checksum": "dee3f9eaf481b78f313f6fcb8f393dc2415056d148e2ec6c33430162017e33ea",
+    "freshPairs": 45168,
+    "mode": "incremental",
+    "reusedPairs": 0,
+    "totalPairs": 45168
+  },
+  "inputs": [
+    {
+      "checksum": "5f257b375a66ae777f39849c28fab188149042e09529902d11d49e80bbe7d694",
+      "name": "accepted-manifest",
+      "path": "data/aos4/manifests/accepted-2026-12-08.json"
+    },
+    {
+      "checksum": "320477e684b313fed34655aad997ad68ece213893777fdef138946abfb685c78",
+      "name": "audit-catalog",
+      "path": "data/aos4/catalog/catalog.json"
+    },
+    {
+      "checksum": "684d0f8adfe5d7ba509a57edb99d05c190d3fe383cb8ba806cb01ebb152de18a",
+      "name": "corpus-review",
+      "path": "data/aos4/reviews/corpus-2026-12-08.json"
+    },
+    {
+      "checksum": "77b2ff13f7d2a5c247c362f848d20ebb626e87ed63808099783011a0062c68d8",
+      "name": "official-ledger",
+      "path": "data/aos4/catalog/official-battle-profiles.json"
+    },
+    {
+      "checksum": "01b6f7cd7f2dc2457f4a29d0525197f3c5210449595d967422a1ece74681e932",
+      "name": "reconciliation-report",
+      "path": "data/aos4/reports/corpus-2026-12-08-reconciliation.json"
+    },
+    {
+      "checksum": "7d126820ba99aa7d720a18d9b90cd377e21e270802e3f407effc774cf5ef9cb5",
+      "name": "review-assignments",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/assignments.json"
+    },
+    {
+      "checksum": "c1b803fc6cd3d4e96cab01b077cf88853fcae0245323e8d6ceda7daa7e1d45b2",
+      "name": "review-calibration-results",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/calibration-results.json"
+    },
+    {
+      "checksum": "22eb668ec22c04852a26ea27b56978c93164e7c43c57fba0d51f59bdcd95ac31",
+      "name": "review-calibrations",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/calibrations.json"
+    },
+    {
+      "checksum": "1e8b13a2727f5c2c965687e672301a80f4e2a3932d36695b307c6b434f98dc39",
+      "name": "review-execution",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/execution.json"
+    },
+    {
+      "checksum": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "name": "review-findings",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/findings.json"
+    },
+    {
+      "checksum": "e1b807c4c805042d764e69951bdbaf0e4fe63804816f0d1210a3397211889830",
+      "name": "review-index",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index.json"
+    },
+    {
+      "checksum": "972e53378c1550f90f1abe42a2bf3eaafcd57dc86ca821a1cc0f54ffa4f39e1a",
+      "name": "review-index-shard-0001",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0001.json"
+    },
+    {
+      "checksum": "7ba61990096a02d79c3b18a8e3cda533ea91544880cd4bfaabc562d64e030cdd",
+      "name": "review-index-shard-0002",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0002.json"
+    },
+    {
+      "checksum": "a60fb2be73f4ae4d2094f94a154937bf2b6fffbd673bb33235a15d1e3783fb0e",
+      "name": "review-index-shard-0003",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0003.json"
+    },
+    {
+      "checksum": "21c037ee02e8cfaab94c44f90037600c845dba89c58080dab0badb235f87b90f",
+      "name": "review-index-shard-0004",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0004.json"
+    },
+    {
+      "checksum": "a18de110e032d82d4225117533bb5197a0d2e40f80820d43e09bbe4abbbd9025",
+      "name": "review-index-shard-0005",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0005.json"
+    },
+    {
+      "checksum": "31cebec41c6f0e72150ef507258ca36b78a2aa64a339c2c54bf93a66647ed73c",
+      "name": "review-index-shard-0006",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0006.json"
+    },
+    {
+      "checksum": "7aaef83304dcde6a41ee73fa4c9adf4338fd2d6e87f46a084747241f8b88d376",
+      "name": "review-index-shard-0007",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0007.json"
+    },
+    {
+      "checksum": "207ba75c4c0217205f5201c8fc388b898fdbe9b18ebf6bfa1903627adf79a7e0",
+      "name": "review-index-shard-0008",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0008.json"
+    },
+    {
+      "checksum": "dfa3b32822dc6c4f14644474e0118220c013524c2723f8dd03145babf3d732db",
+      "name": "review-index-shard-0009",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0009.json"
+    },
+    {
+      "checksum": "991f3e6b41df4494b2d312850bc0063d3c72ca660bd0cb5960e9694ff79a1c78",
+      "name": "review-index-shard-0010",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-index-shard-0010.json"
+    },
+    {
+      "checksum": "029e29ebee0ad07a522367d47056e87af36862c295f3682da7d75c3100ded26c",
+      "name": "review-protocol",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/protocol.json"
+    },
+    {
+      "checksum": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "name": "review-resolutions",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/resolutions.json"
+    },
+    {
+      "checksum": "029a9a0f21235711a25dcd1d728f36cefe731acfe40375ab39d24323d92d7dd8",
+      "name": "review-results",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/results.json"
+    },
+    {
+      "checksum": "713cebf0c9139666950f1aab0707c66081b0486943cbbb0f0ee7ff946d558c60",
+      "name": "review-results-shard-0001",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0001.json"
+    },
+    {
+      "checksum": "f3cf7600a89babc19ada07e5627ee56757cfe28b850e048ec7e9d8c2d36b4905",
+      "name": "review-results-shard-0002",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0002.json"
+    },
+    {
+      "checksum": "fd33d6c0b3e238487a31b0f194fd0d3764f8f0bf065d3fc6baa7741f68f26b93",
+      "name": "review-results-shard-0003",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0003.json"
+    },
+    {
+      "checksum": "86240b79d9b8329cb63586d179fbd5e24c44a98383b96e355311b4b27076273a",
+      "name": "review-results-shard-0004",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0004.json"
+    },
+    {
+      "checksum": "5b6a1080a0ac49e297baaf5cad002cedc9edf4ce057cfe2fe57469ec931c97af",
+      "name": "review-results-shard-0005",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0005.json"
+    },
+    {
+      "checksum": "99e648e242294ed66052e59a989e4f1a23db74eea238ee67d2549be085fd231b",
+      "name": "review-results-shard-0006",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0006.json"
+    },
+    {
+      "checksum": "63055941541a248b7e08322172b2905e22d53a70cac6ac72bf77c7ef3279eb58",
+      "name": "review-results-shard-0007",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0007.json"
+    },
+    {
+      "checksum": "9fd770f89a94d195ecf47b0aa78ce90dc6f008edb7a1aebfcca754ae7e6f269d",
+      "name": "review-results-shard-0008",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0008.json"
+    },
+    {
+      "checksum": "44901dd212f98674c2924eb91a0d2c4529f3c94f1aa67fc56e005901d18d896f",
+      "name": "review-results-shard-0009",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0009.json"
+    },
+    {
+      "checksum": "e08ae66aa1a64c9d68e4a538a09b0abc51ed786c61754e6a31fab545bebbdf85",
+      "name": "review-results-shard-0010",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0010.json"
+    },
+    {
+      "checksum": "6c38de9ba1afae49a178db955a7591beb3799aeff6e84ddc7f6eb60d405f977c",
+      "name": "review-results-shard-0011",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0011.json"
+    },
+    {
+      "checksum": "205a06270a3fd11d946dce3586fb39fbcc650784c9ad76aaf96d512f224819dd",
+      "name": "review-results-shard-0012",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0012.json"
+    },
+    {
+      "checksum": "320f38d017135fe528c0947df9ab213cbf41dfcfe15faf5b329b3d97eab2027c",
+      "name": "review-results-shard-0013",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0013.json"
+    },
+    {
+      "checksum": "9946b871e64908e990196ab4d3917266d457e51e0432e315a75047d0fcd6fc81",
+      "name": "review-results-shard-0014",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0014.json"
+    },
+    {
+      "checksum": "592eb0e9b80ba3849fdbcd4434111bc946cb618d2db5330c75463d7f1504202e",
+      "name": "review-results-shard-0015",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0015.json"
+    },
+    {
+      "checksum": "dceb204fb68d4866f8507dc99c47690e7be3b641abfdd7624977bd5ec344175d",
+      "name": "review-results-shard-0016",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0016.json"
+    },
+    {
+      "checksum": "2c8b1af5ad4f35334c843060bd832b656c4115830e89629c4779501ebe9a92ed",
+      "name": "review-results-shard-0017",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0017.json"
+    },
+    {
+      "checksum": "350732dcb2df50c53047c9ac447e0de2101bceb0866de13b8cccf6af5831c55e",
+      "name": "review-results-shard-0018",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0018.json"
+    },
+    {
+      "checksum": "40568bd403a79abce4a588d8002926baa79edca0ec3816b75964d781ac329c6a",
+      "name": "review-results-shard-0019",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/review-results-shard-0019.json"
+    },
+    {
+      "checksum": "6379c8405198687117770174e53f6d6f4f017ccfb207e04b3d345625b83ac965",
+      "name": "review-reuse-index",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/reuse-index.json"
+    },
+    {
+      "checksum": "03d41953e3aab4e772093dd261172dbf664ed7f1b3169b11b31fab11a4cb7f1b",
+      "name": "review-rubric",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/rubric.json"
+    },
+    {
+      "checksum": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+      "name": "review-verifications",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/verifications.json"
+    },
+    {
+      "checksum": "acc2349072ce00f487ed2b22a610b2022d6cc64aec4b1775381bfd60c42e13c9",
+      "name": "runtime-catalog",
+      "path": "src/aos4/generated/corpus/runtime.json"
+    },
+    {
+      "checksum": "f609335aeb18d09e6662967c3b8dfcefe81a0b266e6a5090ab78a8b925e4565d",
+      "name": "source-inventory",
+      "path": "data/aos4/certifications/aos4-corpus-2026-12-08-machine-r1/source-inventory.json"
+    },
+    {
+      "checksum": "bc83364ce2c9aad8d495e25f7a05a727b03ab1cba5e84af6e45d2e37fff0df65",
+      "name": "source-observation-classifications",
+      "path": "data/aos4/reviews/source-observation-classifications-2026-10-16.json"
+    }
+  ],
+  "inventoryChecksum": "f609335aeb18d09e6662967c3b8dfcefe81a0b266e6a5090ab78a8b925e4565d",
+  "ledgerChecksum": "0f8c59073ea7d76969761c94cdb0850dc72aced0fc7889c561eabefc670c6b8e",
+  "ledgerChecksumKind": "input-bindings/v1",
+  "protocol": {
+    "checksum": "c1c873a69c9f4e0a39d20d10c2707899abba02ca510eded4c196136c0eb0942a",
+    "protocolVersion": "aos4-review/v1",
+    "rubricVersion": "aos4-rubric/v2"
+  },
+  "revision": "aos4-corpus-2026-12-08",
+  "schemaVersion": 1,
+  "sourceObservedAt": "2026-12-08T18:22:22.466Z",
+  "sourceOldestObservedAt": "2026-12-08T18:22:11.514Z",
+  "status": "pass"
+}

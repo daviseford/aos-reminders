@@ -148242,6 +148242,50 @@
       "canonicalId": "publication:cb5c779c-8420-5526-9017-2e9e2013ac97",
       "kind": "publication",
       "name": "Endless Spells Update"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-faction-pack:option:prayers-to-the-old-ones:ability:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:9d43c931-b32c-574d-a56a-5466733b96a9",
+      "kind": "ability",
+      "name": "Bite of Chotec"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-faction-pack:option:prayers-to-the-old-ones",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:7cbffff8-314f-548e-a17f-ebb4bb506de6",
+      "kind": "content-group",
+      "name": "Prayers to the Old Ones"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-faction-pack:type:sn:prayerlore",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:7079148d-de67-5f37-9004-3677a90dc23b",
+      "kind": "content-group",
+      "name": "Prayer Lore"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "official:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "publication:bd2a3334-eb4a-5a62-b852-a7b3890a0e71",
+      "kind": "publication",
+      "name": "Warhammer Community: Enact the Great Plan with new Seraphon army rules"
     }
   ],
   "schemaVersion": 1

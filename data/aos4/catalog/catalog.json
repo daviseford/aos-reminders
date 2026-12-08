@@ -121797,6 +121797,48 @@
       ]
     },
     {
+      "abilityKind": "active",
+      "actor": "army",
+      "cost": {
+        "kind": "prayer",
+        "value": 4
+      },
+      "id": "ability:9d43c931-b32c-574d-a56a-5466733b96a9",
+      "keywords": [
+        "PRAYER",
+        "UNLIMITED"
+      ],
+      "kind": "ability",
+      "name": "Bite of Chotec",
+      "revision": "11bd220f41afc59bdd2509e79493c273e2759865bea9484044f56fbf7adf1e0a",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Aoption%3Aprayers-to-the-old-ones%3Aability%3A1",
+          "transformation": "normalized reminder ability"
+        }
+      ],
+      "text": {
+        "declare": "Pick a friendly SERAPHON PRIEST to chant this prayer, pick a visible friendly SERAPHON unit wholly within 12\" of them to be the target, then make a chanting roll of D6.",
+        "effect": "If the chanting roll was 8+, you can pick another eligible unit to be a second target. Until the start of your next hero phase, the targets’ melee weapons have Crit (2 Hits)."
+      },
+      "timings": [
+        {
+          "kind": "active",
+          "perspective": "your",
+          "raw": "Your Hero Phase",
+          "window": {
+            "kind": "turn-phase",
+            "phase": "hero"
+          }
+        }
+      ]
+    },
+    {
       "abilityKind": "passive",
       "actor": "army",
       "id": "ability:9d54f498-399f-5df8-803f-59a3aae08269",
@@ -251232,6 +251274,23 @@
       ]
     },
     {
+      "groupType": "prayer-lore",
+      "id": "content-group:7079148d-de67-5f37-9004-3677a90dc23b",
+      "kind": "content-group",
+      "name": "Prayer Lore",
+      "revision": "b98d3de478c4f684b6d9f171e5e78f95d6987812ee86ab1b24a60458e7f5045f",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Atype%3Asn%3Aprayerlore"
+        }
+      ]
+    },
+    {
       "groupType": "battle-formation",
       "id": "content-group:7092b4d2-c007-573d-9faf-e77a644b3f76",
       "kind": "content-group",
@@ -252941,6 +253000,23 @@
       "sourceRefs": [
         {
           "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Ffactions%2Fblades-of-khorne%2F%23faction-group%3AFangs-of-the-Blood-God"
+        }
+      ]
+    },
+    {
+      "groupType": "prayer-lore",
+      "id": "content-group:7cbffff8-314f-548e-a17f-ebb4bb506de6",
+      "kind": "content-group",
+      "name": "Prayers to the Old Ones",
+      "revision": "077b879dbb08771b4f1edace326aecb84e3897121188eb7cb60cd54525fd6e92",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Aoption%3Aprayers-to-the-old-ones"
         }
       ]
     },
@@ -268920,7 +268996,9 @@
         }
       ],
       "unavailableRules": [
-        "New November 2026 Battletome: Seraphon warscrolls, battle formations, heroic traits, artefacts of power and lores",
+        "New November 2026 Battletome: Seraphon warscrolls, battle formations, heroic traits, artefacts of power and lores, except the Bite of Chotec prayer",
+        "Prayers to the Old Ones is incomplete: only Bite of Chotec is included",
+        "Games Workshop says Skink Starseer, Skink Starpriest and Skink Oracle on Troglodon are now Priests, but their older Wizard rules are still shown",
         "Options and warscroll rules shown are from the previous battletome, and some may no longer be legal"
       ]
     },
@@ -274941,6 +275019,23 @@
       "sourceRefs": [
         {
           "sourceRecordId": "source-record:wahapedia:Source.csv%3A000000016"
+        }
+      ]
+    },
+    {
+      "id": "publication:bd2a3334-eb4a-5a62-b852-a7b3890a0e71",
+      "kind": "publication",
+      "name": "Warhammer Community: Enact the Great Plan with new Seraphon army rules",
+      "publisher": "games-workshop",
+      "revision": "e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Acard%3Aaos_seraarmyrules-nov23-biteofchotec-tiitvgefrh.jpg"
         }
       ]
     },
@@ -472382,6 +472477,17 @@
       "to": "ability:6af77d48-e746-5acc-a9e0-d21719a3151b"
     },
     {
+      "from": "faction:2ed6da96-b5ea-5a74-a417-fe41ab0c49a8",
+      "id": "relationship:4ad19271eaf964dea028b6d472d72afc",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:7cbffff8-314f-548e-a17f-ebb4bb506de6"
+    },
+    {
       "from": "warscroll:ef9e9570-aca5-5ddb-8e2b-c071345d56ff",
       "id": "relationship:4ad8a72c79ef45d2cc0bfadfa56be277",
       "kind": "includes",
@@ -490864,6 +490970,17 @@
       "to": "weapon:a6c4f7fa-3af7-5e2c-90b4-ad17c7005e19"
     },
     {
+      "from": "content-group:7079148d-de67-5f37-9004-3677a90dc23b",
+      "id": "relationship:688b52a350428499cc61f46eafba8c1c",
+      "kind": "includes",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:7cbffff8-314f-548e-a17f-ebb4bb506de6"
+    },
+    {
       "from": "content-group:6977b4fe-434d-5e15-bfbf-2cb3492e3f24",
       "id": "relationship:688ec3c0fe6dba1900da47cb9b3cc964",
       "kind": "includes",
@@ -497684,6 +497801,17 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "weapon:4c15606c-5412-5990-91c6-b29359570c58"
+    },
+    {
+      "from": "content-group:7cbffff8-314f-548e-a17f-ebb4bb506de6",
+      "id": "relationship:7331f1af55a9983b621794181b9205b9",
+      "kind": "includes",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "ability:9d43c931-b32c-574d-a56a-5466733b96a9"
     },
     {
       "from": "warscroll:84305f0a-33bb-5552-b564-da2f20993387",
@@ -585262,6 +585390,7 @@
         "publication:b9423b26-7039-5c1c-ae04-2ce5458c7efc",
         "publication:ba77a53c-3415-52fb-91f2-14c4319a6242",
         "publication:bcd60a0a-c746-5589-a0c5-6499792133b4",
+        "publication:bd2a3334-eb4a-5a62-b852-a7b3890a0e71",
         "publication:c1a934df-d4f5-51ce-8e0f-245d70c6c6b1",
         "publication:c2334755-2c6a-56d6-a61b-f612267acceb",
         "publication:c2c389b6-dfd0-55cb-9683-60379444902a",
@@ -585615,6 +585744,7 @@
         "publication:ba77a53c-3415-52fb-91f2-14c4319a6242",
         "publication:bafe058c-fbd6-5df6-88c0-5506c6e5feab",
         "publication:bcd60a0a-c746-5589-a0c5-6499792133b4",
+        "publication:bd2a3334-eb4a-5a62-b852-a7b3890a0e71",
         "publication:bd669761-ef64-5193-b3ed-ea010ed62baf",
         "publication:c1a934df-d4f5-51ce-8e0f-245d70c6c6b1",
         "publication:c2022dea-8d54-55ba-97f9-215dcdf7b4dd",
@@ -585774,6 +585904,7 @@
         "publication:ba77a53c-3415-52fb-91f2-14c4319a6242",
         "publication:bc9513a2-cf12-5f29-9018-6063ddb1e529",
         "publication:bcd60a0a-c746-5589-a0c5-6499792133b4",
+        "publication:bd2a3334-eb4a-5a62-b852-a7b3890a0e71",
         "publication:c1a934df-d4f5-51ce-8e0f-245d70c6c6b1",
         "publication:c2334755-2c6a-56d6-a61b-f612267acceb",
         "publication:c2c389b6-dfd0-55cb-9683-60379444902a",
@@ -588922,6 +589053,21 @@
       "retrievedAt": "2026-11-24T18:06:09.698Z",
       "sourceUrl": "https://wahapedia.ru/aos4/factions/blades-of-khorne/",
       "title": "Wahapedia AoS 4 warscroll: blades of khorne"
+    },
+    {
+      "authority": {
+        "kind": "official"
+      },
+      "checksum": "e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+      "edition": "4",
+      "id": "artifact:sha256:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+      "language": "en",
+      "mediaType": "text/html",
+      "publicationDate": "2026-11-23",
+      "publisher": "games-workshop",
+      "retrievedAt": "2026-12-08T17:51:32.787Z",
+      "sourceUrl": "https://www.warhammer-community.com/en-gb/articles/kdqixspm/enact-the-great-plan-with-new-seraphon-army-rules/",
+      "title": "Warhammer Community: Enact the Great Plan with new Seraphon army rules"
     },
     {
       "authority": {
@@ -605972,6 +606118,62 @@
       "recordChecksum": "aa33b99b96ea931bb3e7f58ac160db3f8b82d28fd93623ac8651e70348b15536",
       "rulesContextIds": [
         "rules-context:90000000-0000-4000-8000-000000000002"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+      "id": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Acard%3Aaos_seraarmyrules-nov23-biteofchotec-tiitvgefrh.jpg",
+      "locator": {
+        "kind": "section",
+        "section": "card:aos_seraarmyrules-nov23-biteofchotec-tiitvgefrh.jpg"
+      },
+      "recordChecksum": "a5289be7c64715d8b348bd5a22e69951eabee8b5ae19ee2f126b948225b5d6fd",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+      "id": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Aoption%3Aprayers-to-the-old-ones",
+      "locator": {
+        "kind": "section",
+        "section": "option:prayers-to-the-old-ones"
+      },
+      "recordChecksum": "077b879dbb08771b4f1edace326aecb84e3897121188eb7cb60cd54525fd6e92",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+      "id": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Aoption%3Aprayers-to-the-old-ones%3Aability%3A1",
+      "locator": {
+        "kind": "section",
+        "section": "option:prayers-to-the-old-ones"
+      },
+      "recordChecksum": "11bd220f41afc59bdd2509e79493c273e2759865bea9484044f56fbf7adf1e0a",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8",
+      "id": "source-record:games-workshop:e323ffe1d9d6828f3f36c675d99195e6467ab4126a376174def9c715a0f4f9e8%3Atype%3Asn%3Aprayerlore",
+      "locator": {
+        "kind": "section",
+        "section": "type:sn:prayerlore"
+      },
+      "recordChecksum": "b98d3de478c4f684b6d9f171e5e78f95d6987812ee86ab1b24a60458e7f5045f",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
       ]
     },
     {
