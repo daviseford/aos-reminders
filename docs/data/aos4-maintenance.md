@@ -46,8 +46,8 @@ The strict report currently records:
   their catalogues in corpus 2026-11-17 (#1757)
 - 18,897 May 2026 bulk warscroll/faction-rule records explicitly superseded and excluded
 - 1,707 extracted GW battle-profile facts (1,594 effective): 1,047 applied to runtime, 4 reviewed
-  profile-only gaps (the four White Dwarf Legends rows whose rules only BSData carried, and three
-  new November 2026 Seraphon units; ledger `data/aos4/reviews/profile-only-deviations.json`), 543
+  profile-only gaps (the four White Dwarf Legends rows whose rules only BSData carried;
+  ledger `data/aos4/reviews/profile-only-deviations.json`), 543
   structured references and 113 superseded (the October 2026 Battle Profiles - Khazalite Holds rows
   the November 2026 core document reprints, and the 55 core Seraphon rows Battle Profiles -
   Seraphon replaces). Corpus 2026-11-19 also reads an enhancement table printed on the same page as unit
