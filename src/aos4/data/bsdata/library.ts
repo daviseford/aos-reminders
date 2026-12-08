@@ -28,11 +28,17 @@ const slug = (value: string): string =>
     .replace(/^-+|-+$/g, '')
     .toLowerCase()
 
-/** Strip BSData text markup (`**bold**`, `^^smallcaps^^`) and normalize whitespace. */
+/**
+ * Strip BSData text markup and normalize whitespace and hyphens. Small caps mark a rules keyword,
+ * which the official cards print in capitals.
+ */
 const plainText = (value: string): string =>
   value
     .replace(/\*\*/g, '')
+    .replace(/\*([^*\n]+)\*/g, '$1')
+    .replace(/\^\^([^^]*)\^\^/g, (_, keyword: string) => keyword.toUpperCase())
     .replace(/\^\^/g, '')
+    .replace(/[\u2010\u2011]/g, '-')
     .replace(/\r\n?/g, '\n')
     .replace(/[^\S\n]+/g, ' ')
     .replace(/ *\n */g, '\n')
@@ -226,6 +232,10 @@ const extractUnit = (
             : [],
         sourceRecordId: recordId(`weapon:${line}`),
       }
+      // A unit of mixed models repeats one weapon line per model; the warscroll prints it once.
+      const printed = (weapon: object) =>
+        JSON.stringify({ ...weapon, line: undefined, sourceRecordId: undefined, recordChecksum: undefined })
+      if (weapons.some(weapon => printed(weapon) === printed(withoutChecksum))) return
       weapons.push({ ...withoutChecksum, recordChecksum: checksum(withoutChecksum) })
       return
     }
@@ -265,6 +275,37 @@ const extractUnit = (
     sourceRecordId: recordId(''),
   }
   return { ...withoutChecksum, factChecksum: checksum(withoutChecksum) }
+}
+
+/**
+ * The same warscroll under a second official row (`Terradon Riders (2 models)`): the catalogue
+ * carries one entry for both sizes, so the variant restates its facts under its own section.
+ */
+export const bsDataOfficialVariant = (
+  fact: BsDataWarscrollFact,
+  artifactChecksum: string,
+  officialName: string
+): BsDataWarscrollFact => {
+  const section = `unit:${slug(officialName)}`
+  const recordId = (suffix = '') => sourceRecordId('bsdata', `${artifactChecksum}:${section}${suffix}`)
+  const rebind = <T extends { line: number; recordChecksum: string }>(record: T, kind: string): T => {
+    const rebound: object = {
+      ...record,
+      sourceRecordId: recordId(`:${kind}:${record.line}`),
+      recordChecksum: undefined,
+    }
+    return { ...rebound, recordChecksum: checksum(rebound) } as T
+  }
+  const variant = {
+    ...fact,
+    name: officialName,
+    section,
+    abilities: fact.abilities.map(ability => rebind(ability, 'ability')),
+    weapons: fact.weapons.map(weapon => rebind(weapon, 'weapon')),
+    sourceRecordId: recordId(),
+    factChecksum: undefined,
+  }
+  return { ...variant, factChecksum: checksum(variant) }
 }
 
 export interface BsDataFactionOptionSpec {

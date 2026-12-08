@@ -62,7 +62,11 @@ describe('the provisional-verification watch', () => {
     // second watch: `main` gaining the Khazalite Holds catalogue. That watch fired when BSData
     // merged the branch to `main` (487e2d9f, 2026-11-07) and retired with the corpus 2026-11-10
     // re-pin from `main` (#1757); the Wahapedia faction-page watch remains.
-    expect(checkedIn.watches.map(watch => watch.id)).toEqual(['wahapedia-khazalite-holds-faction'])
+    expect(checkedIn.watches.map(watch => watch.id)).toEqual([
+      'wahapedia-khazalite-holds-faction',
+      // #2126: the new battletome ships from a pinned community catalogue until Wahapedia prints it.
+      'wahapedia-seraphon-battletome',
+    ])
     checkedIn.watches.forEach(watch => {
       expect(['wahapedia.ru', 'raw.githubusercontent.com']).toContain(new URL(watch.url).hostname)
     })

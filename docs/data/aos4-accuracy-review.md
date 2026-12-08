@@ -12,10 +12,35 @@ full automated gate.
 
 ## Current campaign
 
-The current revision is `aos4-corpus-2026-12-08` (issue #2123): the Seraphon prayer Bite of Chotec,
+The current revision is `aos4-corpus-2026-12-08b` (issue #2126): Battletome: Seraphon rules from three
+`opengameproject/aos-data` files at one approved commit, on top of `aos4-corpus-2026-12-08`. The
+manifest `accepted-2026-12-08b.json` holds 252 artifacts; `aos4-maintenance.md` has every disposition.
+Its automated review is complete. It proves the app matches the pinned files, not that the community
+transcription matches the printed battletome:
+
+| Measure | Result |
+| --- | ---: |
+| Accepted artifacts independently inventoried | 252/252 |
+| Explicit non-material discovery entries | 11 |
+| Final official/secondary reconciliation discrepancies | 417/417 |
+| Live audit source records | 21,551/21,551 |
+| Ignored-record dispositions (superseded + explicit) | 21,940/21,940 |
+| Live review pairs | 45,620/45,620 |
+| Independent outcomes | 91,240 pass; 0 finding; 0 cannot-verify |
+
+The source inventory binds fresh observations taken for this intake on 2026-12-08, from 21:46Z to
+21:49Z: `discover-official` (169 sources, 8 explicitly non-material), the named article (1 source), the
+three pinned files through `data:aos4:inventory:observe-bsdata` (3 sources) and Wahapedia (90 sources,
+0 inaccessible). Every accepted artifact matched. The certification is
+`aos4-corpus-2026-12-08b-machine-r1` (campaign 2026-12-08T22:00:39Z, evaluated 22:07:45Z). Reuse of
+`aos4-corpus-2026-12-08-machine-r1` was offered and none applied, so every pair was reviewed fresh.
+
+### `aos4-corpus-2026-12-08` (superseded)
+
+This revision was `aos4-corpus-2026-12-08` (issue #2123): the Seraphon prayer Bite of Chotec,
 from the Warhammer Community article of 23 November 2026, on top of `aos4-corpus-2026-12-07`. The
 manifest `accepted-2026-12-08.json` holds 249 artifacts; `aos4-maintenance.md` has every disposition.
-Its automated review is complete:
+Its automated review was complete:
 
 | Measure | Result |
 | --- | ---: |

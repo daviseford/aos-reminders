@@ -241,7 +241,9 @@ export interface CorpusCommunityWarscrollUnit {
   context?: 'seasonal' | 'legends'
   /**
    * The official unit name when the catalogue spells the unit differently (BSData's "Vulkyn
-   * Flameseekers (Scourge of Aqshy)" is the official "Scourge of Aqshy Vulkyn Flameseekers").
+   * Flameseekers (Scourge of Aqshy)" is the official "Scourge of Aqshy Vulkyn Flameseekers"). On a
+   * standard unit it names a second official row the same catalogue entry covers, such as `Terradon
+   * Riders (2 models)` (#2126).
    */
   officialName?: string
 }
@@ -293,6 +295,13 @@ export interface CorpusCommunityFactionOption {
    * heading for its kind; the catalogue's own lore title only locates the container.
    */
   armyOfRenown?: string
+  /** The official roster-option name when the catalogue names the option differently (#2126). */
+  officialName?: string
+  /**
+   * The group a higher-tier source already supplies, which this option joins (#2126). An ability the
+   * group already carries keeps the higher-tier record; a lore whose copy prints different rules fails.
+   */
+  joinsSourceRecordId?: SourceRecordId
 }
 
 /**
@@ -2101,7 +2110,10 @@ export const buildAos4Corpus = (
         ...[
           ...source.units.map(unit => unit.section),
           ...(source.factionOptions ?? [])
-            .filter(option => option.optionType !== 'battle-trait' && !option.armyOfRenown)
+            .filter(
+              option =>
+                option.optionType !== 'battle-trait' && !option.armyOfRenown && !option.joinsSourceRecordId
+            )
             .map(option => option.section),
           ...(source.regimentsOfRenown ?? []).map(regiment => regiment.section),
         ].map(section =>
@@ -2110,11 +2122,14 @@ export const buildAos4Corpus = (
             'provisional community transcription'
           )
         ),
-        // A battle-trait option (or an Army of Renown lore) has no subtype or single-card wrapper
+        // A battle-trait option (or an Army of Renown lore, or an option joining a group) has no subtype or single-card wrapper
         // carrying its fact-level record, so the publication cites the per-ability records the
         // dataset actually holds — never one the review ignores, which generation does not consume.
         ...(source.factionOptions ?? [])
-          .filter(option => option.optionType === 'battle-trait' || option.armyOfRenown)
+          .filter(
+            option =>
+              option.optionType === 'battle-trait' || option.armyOfRenown || option.joinsSourceRecordId
+          )
           .flatMap(option =>
             dataset.factionAbilities
               .filter(

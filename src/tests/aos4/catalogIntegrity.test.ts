@@ -99,9 +99,9 @@ const certifiedRuntime = JSON.parse(
   sourceRecords: Array<{ id: string }>
 }
 
-const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-08.json')
+const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-08b.json')
 const identityRegistry = readJson<IdentityRegistry>('identities', 'corpus.json')
-const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-08-summary.json')
+const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-08b-summary.json')
 const officialBattleProfiles = readJson<OfficialBattleProfileReport>(
   'catalog',
   'official-battle-profiles.json'
@@ -124,7 +124,7 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
     // corpus 2026-11-24 (#1757): one net new entity from the re-pinned Wahapedia pages.
     // corpus 2026-12-07 (#1757): 45 new entities from the three official Seraphon documents, and the
     // Endless Spells Update adds 14 and removes the 8 abilities its cards no longer print.
-    expect(AOS4_CATALOG.entities).toHaveLength(12_353)
+    expect(AOS4_CATALOG.entities).toHaveLength(12_390)
     expect(AOS4_SOURCE_RECORD_INDEXES.size).toBe(AOS4_CATALOG.entities.length)
     // Every kind, not only the 5,121 abilities a reminder cites: an ability-keyed table could not
     // back the provenance guarantee for the other 6,429.
@@ -165,7 +165,8 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
   })
 
   // corpus 2026-11-24 (#1757): 12,297 -> 12,298 entities. corpus 2026-12-07 (#1757): 12,349. corpus 2026-12-08 (#2123): 12,353.
-  it('reports no missing provenance for any of the 12,353 entities', () => {
+  // corpus 2026-12-08b (#2126): 12,390.
+  it('reports no missing provenance for any of the 12,390 entities', () => {
     const provenance = validateCatalog(AOS4_FULL_CATALOG).filter(
       issue => issue.code === 'missing-entity-provenance'
     )
@@ -177,7 +178,7 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
         ...AOS4_FULL_CATALOG,
         entities: AOS4_FULL_CATALOG.entities.map(entity => ({ ...entity, sourceRefs: [] })),
       }).filter(issue => issue.code === 'missing-entity-provenance')
-    ).toHaveLength(12_353)
+    ).toHaveLength(12_390)
   })
 })
 
@@ -223,20 +224,22 @@ describe('AoS 4 catalog generation integrity', () => {
         // profile-only units, two regiments and the Claws of Tepok Spearhead. The Endless Spells
         // Update adds its 42 pages and replaces the universal manifestation cards (3 abilities net).
         // corpus 2026-12-08 (#2123): one official article card adds Bite of Chotec and its lore (4 records).
+        // corpus 2026-12-08b (#2126): three pinned community catalogues carry Battletome: Seraphon; the 32
+        // datasheets they replace move 384 rows to superseded.
         warscrolls: 1381,
         battleProfiles: 1062,
-        abilities: 5541,
-        weapons: 2377,
-        sourceArtifacts: 249,
-        sourceRecords: 21497,
-        ignoredSourceRecords: 21556,
+        abilities: 5571,
+        weapons: 2375,
+        sourceArtifacts: 252,
+        sourceRecords: 21551,
+        ignoredSourceRecords: 21940,
       },
       integrity: {
-        consumedSourceRecords: 21491,
+        consumedSourceRecords: 21545,
         issues: [],
         supersededSourceRecords: {
-          count: 21550,
-          checksum: '0340e4962a82438b9e63b2e21a59af0e3341164bd4efa4dcc7917a9e89c681a3',
+          count: 21934,
+          checksum: '0c538f1d54ed3665031248a44291cb6c649c4d8697750678833aba8fa3dc6515',
         },
       },
     })
@@ -348,7 +351,7 @@ describe('AoS 4 catalog generation integrity', () => {
     // corpus 2026-11-19 (#1757): + two Wahapedia Khazalite Holds pages and the Khazalite Holds supplement.
     // corpus 2026-12-07 (#1757): + the three official Seraphon documents and the Endless Spells Update.
     // corpus 2026-12-08 (#2123): + one Warhammer Community article.
-    expect(acceptedManifest.artifacts).toHaveLength(249)
+    expect(acceptedManifest.artifacts).toHaveLength(252)
     expect(
       acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'wahapedia-export/1')
     ).toHaveLength(13)
@@ -367,9 +370,11 @@ describe('AoS 4 catalog generation integrity', () => {
     // Ossiarch Bonereapers re-pin, issue #2037).
     // Corpus 2026-11-17 (#1757): BSData/age-of-sigmar-4th was taken down (Games Workshop DMCA notice,
     // 2026-11-12), so the accepted corpus pins no BSData catalogue at all.
-    expect(acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'bsdata-cat/1')).toEqual(
-      []
-    )
+    // Corpus 2026-12-08b (#2126): the owner approved three opengameproject/aos-data files at one commit, for
+    // Battletome: Seraphon only, below Wahapedia.
+    expect(
+      acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'bsdata-cat/1')
+    ).toHaveLength(3)
     const htmlArtifacts = acceptedManifest.artifacts.filter(
       artifact => artifact.adapterVersion === 'wahapedia-html/1'
     )
@@ -410,7 +415,9 @@ describe('AoS 4 catalog generation integrity', () => {
     // Khazalite Holds BSData catalogues, each titled provisional; corpus 2026-10-29 (#1757) adds two
     // Cities of Sigmar Legends catalogues.
     // Corpus 2026-11-17 (#1757) removes all eight after the BSData takedown.
-    expect(AOS4_FULL_CATALOG.sourceArtifacts.filter(artifact => artifact.publisher === 'other')).toEqual([])
+    expect(AOS4_FULL_CATALOG.sourceArtifacts.filter(artifact => artifact.publisher === 'other')).toHaveLength(
+      3
+    )
     expect(AOS4_GENERATION_AUDIT).toMatchObject({
       attribution: 'Powered by Wahapedia',
       acknowledgedDiagnostics: [],
@@ -463,8 +470,9 @@ describe('AoS 4 catalog generation integrity', () => {
       // corpus 2026-11-25 (#1757): 36 applied core Seraphon unit rows leave (three of them, Saurus Oldblood
       // and both Hunters of Huanchi variants, have no supplement row and keep Wahapedia values); Battle
       // Profiles - Seraphon applies 33 units and two regiments, and three new units are profile-only.
-      appliedToRuntime: 1044,
-      profileOnly: 7,
+      // corpus 2026-12-08b (#2126): those three units now have rules.
+      appliedToRuntime: 1047,
+      profileOnly: 4,
       structuredReference: 543,
     })
     expect(officialBattleProfiles.records).toHaveLength(1707)
@@ -474,7 +482,7 @@ describe('AoS 4 catalog generation integrity', () => {
     })
     expect(
       officialBattleProfiles.records.filter(record => record.disposition === 'profile-only')
-    ).toHaveLength(7)
+    ).toHaveLength(4)
   })
 
   it('does not allow superseded bulk rule rows into the live catalog', () => {

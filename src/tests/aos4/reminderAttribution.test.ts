@@ -142,7 +142,7 @@ describe('reminder source attribution (#1836)', () => {
       ['faction', 'Seraphon'],
       ['warscroll', 'Lord Kroak'],
     ])
-    const spell = reminders.find(reminder => reminder.name === 'CELESTIAL DELIVERANCE')
+    const spell = reminders.find(reminder => reminder.name === 'Might of the Old Ones')
     expect(spell).toBeDefined()
     expect(sourceLabels(spell!)).toEqual(['Lord Kroak'])
   })

@@ -562,3 +562,94 @@ describe('BSData Army of Renown root for a faction with no faction page (#1757)'
     expect(() => merge()).toThrow(/needs a reviewed, known source faction/)
   })
 })
+
+describe('BSData option joining a group a higher-tier source supplies (#2126)', () => {
+  const JOINED = 'source-record:games-workshop:gifts' as never
+  const entry = (
+    name: string
+  ) => `<selectionEntry type="upgrade" name="${name}" id="e-${name}" hidden="false">
+    <profiles><profile name="${name}" typeName="Ability (Passive)" id="p-${name}" hidden="false"><characteristics>
+      <characteristic name="Effect">The ${name} effect.</characteristic><characteristic name="Keywords"/>
+    </characteristics></profile></profiles></selectionEntry>`
+  const { facts } = extractBsDataFactionOptions(
+    encode(`<catalogue library="true" name="Test" type="catalogue"><sharedSelectionEntryGroups>
+      <selectionEntryGroup name="Gifts" id="g" hidden="false"><selectionEntries>${entry('First')}${entry('Second')}</selectionEntries></selectionEntryGroup>
+    </sharedSelectionEntryGroups></catalogue>`),
+    CHECKSUM,
+    [{ name: 'Gifts', optionType: 'prayer-lore', groupName: 'Gifts' }]
+  )
+  const join = (officialText: string) =>
+    mergeBsDataFactionOptions(
+      {
+        factions: [{ id: 'SER', name: 'Seraphon', link: '', meta: {} }],
+        factionAbilityTypes: [{ factionId: 'SER', id: 'type', name: 'Prayer Lore', meta: {} }],
+        factionAbilitySubtypes: [
+          { factionId: 'SER', id: 'gifts', typeId: 'type', name: 'Gifts', meta: { sourceRecordId: JOINED } },
+        ],
+        factionAbilities: [
+          {
+            id: 'official',
+            factionId: 'SER',
+            typeId: 'type',
+            subtypeId: 'gifts',
+            line: '1',
+            name: 'First',
+            conditionHtml: 'Passive',
+            descriptionHtml: officialText,
+            keywordsHtml: '',
+            pointsType: '',
+            points: '',
+            meta: {},
+          },
+        ],
+      } as unknown as WahapediaDataset,
+      {
+        schemaVersion: 1,
+        pages: 0,
+        matchedOfficialUnitFacts: 0,
+        unmatchedOfficialUnitFacts: [],
+        discrepancies: [],
+      },
+      [
+        {
+          artifact: { checksum: CHECKSUM, finalUrl: 'https://example.invalid/Lores.cat' } as never,
+          repository: 'opengameproject/aos-data',
+          facts,
+          officialSourceRecordIds: ['source-record:games-workshop:row' as never],
+          faction: 'Seraphon',
+          officialNamesBySection: { [facts[0].section]: 'Gifts of the Official Name' },
+          joinsBySection: { [facts[0].section]: JOINED },
+        },
+      ],
+      [
+        {
+          kind: 'roster-option',
+          key: 'row',
+          page: 2,
+          row: 1,
+          faction: 'Seraphon',
+          context: 'standard',
+          optionType: 'Prayer Lore',
+          name: 'Gifts of the Official Name',
+          points: 0,
+          notes: [],
+          sourceRecordId: 'source-record:games-workshop:row' as never,
+          factChecksum: 'row',
+        },
+      ]
+    ).dataset
+
+  it('adds only what the group lacks and keeps the higher-tier copy', () => {
+    const merged = join('Effect: The First effect.')
+    expect(merged.factionAbilitySubtypes).toHaveLength(1)
+    expect(merged.factionAbilities.map(ability => [ability.name, ability.subtypeId])).toEqual([
+      ['First', 'gifts'],
+      ['Second', 'gifts'],
+    ])
+    expect(merged.factionAbilities[0]).toMatchObject({ id: 'official' })
+  })
+
+  it('fails closed when the two copies print different rules', () => {
+    expect(() => join('Something else.')).toThrow(/differs from the higher-tier copy/)
+  })
+})

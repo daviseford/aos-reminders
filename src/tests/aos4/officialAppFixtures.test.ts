@@ -175,7 +175,10 @@ describe('official app list resolution', () => {
     const { preview } = resolveFixture('ser-001-current-format')
 
     expect(preview.proposedDocument?.allowsHistorical).toBeUndefined()
-    expect(preview.diagnostics).toEqual([])
+    // corpus 2026-12-08b (#2126): the list names a lore the November 2026 battletome dropped.
+    expect(preview.diagnostics.map(diagnostic => diagnostic.message)).toEqual([
+      `Couldn't find a spell-lore named "Lore of Primal Jungles", so it was not imported.`,
+    ])
   })
 
   /**

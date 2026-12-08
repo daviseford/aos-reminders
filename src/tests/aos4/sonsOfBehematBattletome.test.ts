@@ -327,10 +327,16 @@ describe('Sons of Behemat battletome on the re-pinned Wahapedia pages (issue #19
     // adds two Cities of Sigmar Legends catalogues at main. Neither is a Sons of Behemat catalogue.
     // The exact set: any other community catalogue fails here (#1757 review C6).
     // Corpus 2026-11-17 (#1757) removes every BSData catalogue after the takedown, so none remains.
+    // Corpus 2026-12-08b (#2126) adds three Seraphon files from one pinned aos-data commit.
     expect(
       AOS4_FULL_CATALOG.sourceArtifacts
         .filter(artifact => artifact.authority.kind === 'community')
         .map(artifact => artifact.sourceUrl)
-    ).toEqual([])
+    ).toEqual(
+      ['Seraphon%20-%20Library.cat', 'Seraphon.cat', 'Lores.cat'].map(
+        file =>
+          `https://raw.githubusercontent.com/opengameproject/aos-data/3a8843cce23540eb79f9323b93c46b870e9ee84a/${file}`
+      )
+    )
   })
 })
