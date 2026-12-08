@@ -6,6 +6,7 @@ import type {
   GamesWorkshopRosterOptionFact,
   GamesWorkshopUnitProfileFact,
 } from '../gamesWorkshop'
+import { GAMES_WORKSHOP_ARTICLE_ADAPTER_VERSION } from '../gamesWorkshop/article'
 import type { ArtifactManifestEntry } from '../manifest'
 import type {
   WahapediaDataset,
@@ -277,7 +278,12 @@ export const mergeBsDataFactionOptions = (
       officialSourceRecordIds?: SourceRecordId[],
       rulesContextKinds: NonNullable<WahapediaRecordMeta['rulesContextKinds']> = ['standard']
     ): WahapediaRecordMeta => ({
-      file: publisher === 'games-workshop' ? 'GamesWorkshopRules.pdf' : 'BSDataCatalogue.cat',
+      file:
+        source.artifact.adapterVersion === GAMES_WORKSHOP_ARTICLE_ADAPTER_VERSION
+          ? 'GamesWorkshopArticle.html'
+          : publisher === 'games-workshop'
+            ? 'GamesWorkshopRules.pdf'
+            : 'BSDataCatalogue.cat',
       row: 0,
       artifactId: sourceArtifactId,
       sourceRecordId: recordSourceId,

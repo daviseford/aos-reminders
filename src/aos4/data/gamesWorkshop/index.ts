@@ -1,3 +1,4 @@
+export * from './article'
 export * from './battleProfiles'
 export * from './downloadCatalog'
 export * from './extractFacts'

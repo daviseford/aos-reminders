@@ -21,6 +21,8 @@ import {
   extractGamesWorkshopBattleProfileSupplement,
   extractGamesWorkshopBattleProfiles,
   extractGamesWorkshopPdfText,
+  GAMES_WORKSHOP_ARTICLE_ADAPTER_VERSION,
+  readGamesWorkshopArticle,
   extractGamesWorkshopSpearheads,
   mergeOfficialSpearheads,
   type OfficialSpearheadSourceInput,
@@ -344,7 +346,15 @@ const verifyAcceptedArtifacts = async (manifest: ArtifactManifest, cache: Artifa
   }
 }
 
-const validateOfficialDocuments = (manifest: ArtifactManifest, review: CorpusReview): void => {
+const OFFICIAL_MEDIA_TYPE_BY_ADAPTER: Record<string, string> = {
+  'games-workshop-pdf/1': 'application/pdf',
+  [GAMES_WORKSHOP_ARTICLE_ADAPTER_VERSION]: 'text/html',
+}
+
+const isArticle = (document: CorpusReview['officialDocuments'][number]): boolean =>
+  document.artifact.adapterVersion === GAMES_WORKSHOP_ARTICLE_ADAPTER_VERSION
+
+export const validateOfficialDocuments = (manifest: ArtifactManifest, review: CorpusReview): void => {
   const acceptedByChecksum = new Map(manifest.artifacts.map(artifact => [artifact.checksum, artifact]))
   const acceptedRulesContextIds = new Set([
     review.rulesContext.id,
@@ -359,7 +369,9 @@ const validateOfficialDocuments = (manifest: ArtifactManifest, review: CorpusRev
       accepted.finalUrl !== reviewed.finalUrl ||
       accepted.redirectChain.join('|') !== reviewed.redirectChain.join('|') ||
       accepted.retrievedAt !== reviewed.retrievedAt ||
-      accepted.adapterVersion !== 'games-workshop-pdf/1' ||
+      !Object.hasOwn(OFFICIAL_MEDIA_TYPE_BY_ADAPTER, accepted.adapterVersion) ||
+      accepted.adapterVersion !== reviewed.adapterVersion ||
+      accepted.mediaType !== OFFICIAL_MEDIA_TYPE_BY_ADAPTER[accepted.adapterVersion] ||
       accepted.mediaType !== reviewed.mediaType ||
       accepted.byteLength !== reviewed.byteLength ||
       accepted.checksum !== reviewed.checksum ||
@@ -367,6 +379,15 @@ const validateOfficialDocuments = (manifest: ArtifactManifest, review: CorpusRev
       accepted.lastModified !== reviewed.lastModified
     ) {
       throw new Error(`Official document ${document.title} is not pinned in the accepted manifest`)
+    }
+    // An article previews single cards: it is never a points document or a page-read PDF.
+    if (
+      isArticle(document)
+        ? document.documentKind !== 'reference' ||
+          document.sourceRecords.some(record => record.page !== undefined || !record.section)
+        : document.sourceRecords.some(record => record.page === undefined)
+    ) {
+      throw new Error(`Official document ${document.title} has source records of the wrong kind`)
     }
     if (
       !Array.isArray(document.rulesContextIds) ||
@@ -380,7 +401,8 @@ const validateOfficialDocuments = (manifest: ArtifactManifest, review: CorpusRev
   const reviewedChecksums = new Set(review.officialDocuments.map(document => document.artifact.checksum))
   const unreviewed = manifest.artifacts.filter(
     artifact =>
-      artifact.adapterVersion === 'games-workshop-pdf/1' && !reviewedChecksums.has(artifact.checksum)
+      Object.hasOwn(OFFICIAL_MEDIA_TYPE_BY_ADAPTER, artifact.adapterVersion) &&
+      !reviewedChecksums.has(artifact.checksum)
   )
   if (unreviewed.length) {
     throw new Error(
@@ -1003,7 +1025,9 @@ export const extractOfficialFactionOptionSources = (
     const document = review.officialDocuments.find(
       candidate => candidate.artifact.checksum === source.artifactChecksum
     )
-    const record = document?.sourceRecords.find(candidate => candidate.page === source.page)
+    const record = document?.sourceRecords.find(
+      candidate => (candidate.page ?? candidate.section) === source.page
+    )
     const text = record ? pageTextBySourceRecordId.get(record.id) : undefined
     if (!document || !record || text === undefined) {
       throw new Error(
@@ -1014,6 +1038,31 @@ export const extractOfficialFactionOptionSources = (
     const checksumOf = (value: unknown) => createHash('sha256').update(JSON.stringify(value)).digest('hex')
     const facts = source.options.map(option => {
       const abilities = option.abilities.map((ability, index) => {
+        // An article card must be exactly the reviewed ability, line for line and in order. The only other
+        // line allowed is one flavour sentence under the title: a label, title or timing there is rejected.
+        if (isArticle(document)) {
+          const cost = ability.costValue === undefined ? '' : ` (${ability.costValue})`
+          const lines = text
+            .split('\n')
+            .filter((line, position) => position !== 3 || !/^[^:]+[.!?]$/.test(line))
+          const expected = [
+            option.name.toUpperCase(),
+            ability.timing,
+            `${ability.name.toUpperCase()}${cost}`,
+            ...(ability.declare ? [`Declare: ${ability.declare}`] : []),
+            `Effect: ${ability.effect}`,
+            ...(ability.keywords.length ? [`KEYWORDS: ${ability.keywords.join(', ').toUpperCase()}`] : []),
+          ]
+          const mismatch = Array.from({ length: Math.max(lines.length, expected.length) }).findIndex(
+            (_, position) => lines[position] !== expected[position]
+          )
+          if (mismatch >= 0) {
+            throw new Error(
+              `Official option ${option.name} ability ${ability.name} does not match its ${document.title} card: ` +
+                `expected ${expected[mismatch] ?? 'no more lines'}, printed ${lines[mismatch] ?? 'no more lines'}`
+            )
+          }
+        }
         ;[ability.name, ability.timing, ability.declare, ability.effect, ...ability.keywords].forEach(
           value => {
             if (value && !page.includes(squashText(value))) {
@@ -1226,6 +1275,27 @@ const extractOfficialSpearheadSources = async (
   return inputs
 }
 
+/** The reviewed cards of an accepted article, each still exactly the transcript the review pinned. */
+export const officialArticleCardText = (
+  document: CorpusReview['officialDocuments'][number],
+  bytes: Uint8Array
+): Map<string, string> => {
+  const article = readGamesWorkshopArticle(bytes, document.artifact.finalUrl)
+  return new Map(
+    document.sourceRecords.map(record => {
+      const card = article.cards.find(candidate => candidate.section === record.section)
+      if (
+        !card ||
+        card.recordChecksum !== record.recordChecksum ||
+        record.id !== sourceRecordId('games-workshop', `${document.artifact.checksum}:${card.section}`)
+      ) {
+        throw new Error(`Official evidence record ${record.id} no longer matches ${document.title}`)
+      }
+      return [record.id, card.text]
+    })
+  )
+}
+
 const validateOfficialEvidence = async (
   review: CorpusReview,
   cache: ArtifactCache
@@ -1235,6 +1305,10 @@ const validateOfficialEvidence = async (
     const bytes = await cache.get(document.artifact.checksum)
     if (!bytes) {
       throw new Error(`Official artifact ${document.artifact.checksum} is missing from the cache`)
+    }
+    if (isArticle(document)) {
+      officialArticleCardText(document, bytes).forEach((text, id) => pageTextBySourceRecordId.set(id, text))
+      continue
     }
     const extraction = await extractGamesWorkshopPdfText(
       {

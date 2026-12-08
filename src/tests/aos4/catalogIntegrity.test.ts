@@ -99,9 +99,9 @@ const certifiedRuntime = JSON.parse(
   sourceRecords: Array<{ id: string }>
 }
 
-const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-07.json')
+const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-08.json')
 const identityRegistry = readJson<IdentityRegistry>('identities', 'corpus.json')
-const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-07-summary.json')
+const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-08-summary.json')
 const officialBattleProfiles = readJson<OfficialBattleProfileReport>(
   'catalog',
   'official-battle-profiles.json'
@@ -124,7 +124,7 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
     // corpus 2026-11-24 (#1757): one net new entity from the re-pinned Wahapedia pages.
     // corpus 2026-12-07 (#1757): 45 new entities from the three official Seraphon documents, and the
     // Endless Spells Update adds 14 and removes the 8 abilities its cards no longer print.
-    expect(AOS4_CATALOG.entities).toHaveLength(12_349)
+    expect(AOS4_CATALOG.entities).toHaveLength(12_353)
     expect(AOS4_SOURCE_RECORD_INDEXES.size).toBe(AOS4_CATALOG.entities.length)
     // Every kind, not only the 5,121 abilities a reminder cites: an ability-keyed table could not
     // back the provenance guarantee for the other 6,429.
@@ -164,8 +164,8 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
     expect(issues).toHaveLength(AOS4_CATALOG.entities.length)
   })
 
-  // corpus 2026-11-24 (#1757): 12,297 -> 12,298 entities. corpus 2026-12-07 (#1757): 12,349.
-  it('reports no missing provenance for any of the 12,349 entities', () => {
+  // corpus 2026-11-24 (#1757): 12,297 -> 12,298 entities. corpus 2026-12-07 (#1757): 12,349. corpus 2026-12-08 (#2123): 12,353.
+  it('reports no missing provenance for any of the 12,353 entities', () => {
     const provenance = validateCatalog(AOS4_FULL_CATALOG).filter(
       issue => issue.code === 'missing-entity-provenance'
     )
@@ -177,7 +177,7 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
         ...AOS4_FULL_CATALOG,
         entities: AOS4_FULL_CATALOG.entities.map(entity => ({ ...entity, sourceRefs: [] })),
       }).filter(issue => issue.code === 'missing-entity-provenance')
-    ).toHaveLength(12_349)
+    ).toHaveLength(12_353)
   })
 })
 
@@ -222,16 +222,17 @@ describe('AoS 4 catalog generation integrity', () => {
         // corpus 2026-12-07 (#1757): the three official Seraphon documents add 84 records: three
         // profile-only units, two regiments and the Claws of Tepok Spearhead. The Endless Spells
         // Update adds its 42 pages and replaces the universal manifestation cards (3 abilities net).
+        // corpus 2026-12-08 (#2123): one official article card adds Bite of Chotec and its lore (4 records).
         warscrolls: 1381,
         battleProfiles: 1062,
-        abilities: 5540,
+        abilities: 5541,
         weapons: 2377,
-        sourceArtifacts: 248,
-        sourceRecords: 21493,
+        sourceArtifacts: 249,
+        sourceRecords: 21497,
         ignoredSourceRecords: 21556,
       },
       integrity: {
-        consumedSourceRecords: 21487,
+        consumedSourceRecords: 21491,
         issues: [],
         supersededSourceRecords: {
           count: 21550,
@@ -346,7 +347,8 @@ describe('AoS 4 catalog generation integrity', () => {
     // (#1757) removes all eight BSData catalogues after the takedown.
     // corpus 2026-11-19 (#1757): + two Wahapedia Khazalite Holds pages and the Khazalite Holds supplement.
     // corpus 2026-12-07 (#1757): + the three official Seraphon documents and the Endless Spells Update.
-    expect(acceptedManifest.artifacts).toHaveLength(248)
+    // corpus 2026-12-08 (#2123): + one Warhammer Community article.
+    expect(acceptedManifest.artifacts).toHaveLength(249)
     expect(
       acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'wahapedia-export/1')
     ).toHaveLength(13)

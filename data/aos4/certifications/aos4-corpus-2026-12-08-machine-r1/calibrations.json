@@ -1,0 +1,21 @@
+[
+  {
+    "calibratedAt": "2026-12-08T18:29:50.000Z",
+    "correctCannotVerifyCases": 1,
+    "evidence": {
+      "assignmentId": "review-assignment:sha256:794c324e01dbe556f78d83f355627d662a73397a02c9cda7d62ac0eed738b226",
+      "blindResultsChecksum": "eee51032673cde95359dbe21b0e6beb865658687e0bbd6f7fa6bad9e2239fee6",
+      "comparisonResultsChecksum": "56970e0224a9a17267abebb6975cc75789ed4f8a0e152159bb5da6b1ce77f01a",
+      "controlPairKeysChecksum": "ed2bb0b145684ec434c26bddac7d37d7f0dedaf9974bff7c18241d8b803bd9ca",
+      "receiptChecksum": "a93c05ec5bf367c18798f23912d77cfa0aca1a6e580f84d8b2b5ea8b00aeec89"
+    },
+    "foundSeededBlockerMajorDefects": 1,
+    "insufficientEvidenceCases": 1,
+    "passed": true,
+    "reviewerConfigurationId": "reviewer-configuration:sha256:20630b248110757c479b246ef31a1d59f32c3b22df0d2bbd013aa90f336a38fb",
+    "rubricVersion": "aos4-rubric/v2",
+    "schemaVersion": 1,
+    "seededBlockerMajorDefects": 1,
+    "unsupportedExpectedValues": 0
+  }
+]

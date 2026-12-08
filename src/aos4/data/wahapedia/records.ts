@@ -10,6 +10,7 @@ export type WahapediaSourceFileName =
   | 'GamesWorkshopSpearhead.pdf'
   | 'GamesWorkshopBattleProfiles.pdf'
   | 'GamesWorkshopRules.pdf'
+  | 'GamesWorkshopArticle.html'
 
 export interface WahapediaExportInput {
   bytes: Uint8Array
