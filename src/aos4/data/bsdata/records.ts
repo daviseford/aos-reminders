@@ -84,6 +84,7 @@ export type BsDataFactionOptionType =
   | 'realm-shaking-rampage'
   | 'mark-of-vulcatrix'
   | 'battle-trait'
+  | 'battle-tactics-card'
 
 export interface BsDataFactionOptionFact {
   kind: 'faction-option'

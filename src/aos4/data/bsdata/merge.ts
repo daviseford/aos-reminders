@@ -224,6 +224,7 @@ const OPTION_TYPE_LABELS: Record<
   // Army-wide battle traits have no battle-profile row: the empty official option type routes the
   // merge to the source-level official anchor instead of a per-option roster-option match.
   'battle-trait': { officialOptionType: '', typeGroupName: 'Battle Traits' },
+  'battle-tactics-card': { officialOptionType: '', typeGroupName: 'Battle Tactics Cards' },
 }
 
 /** Options that are their own subtype card set: per-ability names and records are preserved. */
@@ -231,6 +232,7 @@ const OWN_SUBTYPE_OPTION_TYPES = new Set<BsDataFactionOptionType>([
   'battle-formation',
   'spell-lore',
   'prayer-lore',
+  'battle-tactics-card',
 ])
 
 const bsDataGeneratedId = (seed: string): string =>
@@ -444,6 +446,14 @@ export const mergeBsDataFactionOptions = (
           factionId = factionIdByName.get(canonical(fact.faction))
           if (!factionId) {
             throw new Error(`BSData battle traits ${fact.name} name an unknown faction ${fact.faction}`)
+          }
+        } else if (fact.optionType === 'battle-tactics-card') {
+          // Battle Profiles list no battle tactics cards, so the official card itself is the anchor.
+          factionId = source.faction ? factionIdByName.get(canonical(source.faction)) : undefined
+          if (publisher !== 'games-workshop' || !seasonal || !factionId) {
+            throw new Error(
+              `Battle tactics card ${fact.name} must be official, seasonal, and name a known faction`
+            )
           }
         } else {
           const matches = officialOptions.filter(

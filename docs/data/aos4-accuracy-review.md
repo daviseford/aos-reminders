@@ -12,10 +12,37 @@ full automated gate.
 
 ## Current campaign
 
-The current revision is `aos4-corpus-2026-12-08b` (issue #2126): Battletome: Seraphon rules from three
+The current revision is `aos4-corpus-2026-12-11` (issue #1757): the official Battle Tactics Card:
+Scorched Earth, on top of `aos4-corpus-2026-12-08b`. The manifest `accepted-2026-12-11.json` holds 253
+artifacts; `aos4-maintenance.md` has every disposition. Its automated review is complete:
+
+| Measure | Result |
+| --- | ---: |
+| Accepted artifacts independently inventoried | 253/253 |
+| Explicit non-material discovery entries | 11 |
+| Final official/secondary reconciliation discrepancies | 417/417 |
+| Live audit source records | 21,556/21,556 |
+| Ignored-record dispositions (superseded + explicit) | 21,940/21,940 |
+| Live review pairs | 45,625/45,625 |
+| Independent outcomes | 91,250 pass; 0 finding; 0 cannot-verify |
+
+The source inventory binds fresh observations taken for this intake on 2026-12-11, from 15:21Z to
+15:50Z: `discover-official` (170 sources, 8 explicitly non-material), the named article (1 source), the
+three pinned files through `data:aos4:inventory:observe-bsdata` (3 sources) and Wahapedia (90 sources,
+0 inaccessible). Every accepted artifact matched by URL. The certification is
+`aos4-corpus-2026-12-11-machine-r1` (campaign 2026-12-11T15:50:38Z, evaluated 15:51:18Z). Reuse of
+`aos4-corpus-2026-12-08b-machine-r1` was offered and none applied, so every pair was reviewed fresh.
+
+A URL match does not mean unchanged bytes. Wahapedia published again on 2026-12-09, and most of its
+pinned pages and exports now differ from the live site, including the Seraphon pages. This revision
+proves the app matches the pinned Wahapedia files, not the current ones.
+
+### `aos4-corpus-2026-12-08b` (superseded)
+
+This revision was `aos4-corpus-2026-12-08b` (issue #2126): Battletome: Seraphon rules from three
 `opengameproject/aos-data` files at one approved commit, on top of `aos4-corpus-2026-12-08`. The
 manifest `accepted-2026-12-08b.json` holds 252 artifacts; `aos4-maintenance.md` has every disposition.
-Its automated review is complete. It proves the app matches the pinned files, not that the community
+Its automated review was complete. It proved the app matches the pinned files, not that the community
 transcription matches the printed battletome:
 
 | Measure | Result |
