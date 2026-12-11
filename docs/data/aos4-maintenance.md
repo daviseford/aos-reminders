@@ -59,8 +59,13 @@ The strict report currently records:
   - Set Ablaze ships as an optional General's Handbook 2026-27 pick for every army, through the
     `battle-tactics-card` option type. Battle Profiles list no tactics cards, so the official card is
     the anchor; generation accepts only an official, seasonal card from a known faction
-  - Smoulder, Ignite and Incinerate stay reference evidence, like the six handbook tactics cards. The
-    card does not say whether events allow it
+  - Smoulder, Ignite and Incinerate are reviewed and left out. They are scoring conditions with no
+    ability timing, and the app turns abilities into reminders. The catalog already excludes battle
+    tactics: none of the six handbook cards ships, and the Rules Updates review left out their errata.
+    The card itself is not merely reference evidence, because its one ability ships. It does not say
+    whether events allow it
+  - owner decision of 2026-12-11: this card ships on its own. The Wahapedia publish of 2026-12-09 stays
+    a separate intake, so this revision does not claim that every source is current
   - the Wahapedia inputs keep their earlier pins. Wahapedia published again on 2026-12-09; that is a
     separate intake, and it prints this card too, so it must reuse this ability's identity
 - the 2026-12-08b Battletome: Seraphon rules (#2126), on top of 2026-12-08. No official document prints
