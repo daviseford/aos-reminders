@@ -58,9 +58,12 @@ describe('Fyreslayers armies saved before the Khazalite Holds intake (#2087)', (
     // corpus 2026-12-07 (#1757): the December 2026 Endless Spells Update offers its Sparks of Aqshy
     // artefacts to every army in this (2026-27) context; everything offered before is unchanged.
     const SPARKS_OF_AQSHY: string = 'content-group:4db6125e-f589-59cf-bd5a-4fa8dbb687b7'
-    expect(selection.availableIds).toHaveLength(99)
-    expect(selection.availableIds).toContain(SPARKS_OF_AQSHY)
-    expect(digest([...selection.availableIds].filter(id => id !== SPARKS_OF_AQSHY).sort())).toBe(
+    // corpus 2026-12-11 (#1757): and the Scorched Earth battle tactics card.
+    const SCORCHED_EARTH: string = 'content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c'
+    const added = [SPARKS_OF_AQSHY, SCORCHED_EARTH]
+    expect(selection.availableIds).toHaveLength(100)
+    expect(selection.availableIds).toEqual(expect.arrayContaining(added))
+    expect(digest([...selection.availableIds].filter(id => !added.includes(id)).sort())).toBe(
       '8ff4a369c27680ee10cac7fccb27560ee839ce2b204a1258990989c3f4cf4ee9'
     )
     const reminders = projectReminders(AOS4_CATALOG, selection)

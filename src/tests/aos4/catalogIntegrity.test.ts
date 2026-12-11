@@ -358,7 +358,7 @@ describe('AoS 4 catalog generation integrity', () => {
     ).toHaveLength(13)
     expect(
       acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'games-workshop-pdf/1')
-    ).toHaveLength(161)
+    ).toHaveLength(162)
     // Corpus 2026-10-20b (#2087) pins six Khazalite Holds catalogues from the unmerged BSData
     // `khazalite-holds` branch at 5e52e2a5, provisional until `main` or Wahapedia carries them.
     // Corpus 2026-10-26 re-pins the two catalogues that changed upstream (the library and the faction

@@ -44,15 +44,19 @@ describe('Scorched Earth battle tactics card (#1757)', () => {
   })
 
   it('stays available to an Army of Renown', () => {
-    const root = AOS4_CATALOG.relationships
-      .filter(({ from, kind }) => from === faction('Stormcast Eternals').id && kind === 'offers')
-      .map(({ to }) => AOS4_CATALOG.entities.find(({ id }) => id === to))
-      .find(
-        entity =>
-          entity?.kind === 'content-group' &&
-          entity.groupType === 'army-of-renown' &&
-          entity.rulesContextIds.includes(AOS4_DEFAULT_RULES_CONTEXT_ID)
-      )!
+    const stormcastId = faction('Stormcast Eternals').id
+    const offered = new Set(
+      AOS4_CATALOG.relationships
+        .filter(({ from, kind }) => from === stormcastId && kind === 'offers')
+        .map(({ to }) => to)
+    )
+    const root = AOS4_CATALOG.entities.find(
+      entity =>
+        offered.has(entity.id) &&
+        entity.kind === 'content-group' &&
+        entity.groupType === 'army-of-renown' &&
+        entity.rulesContextIds.includes(AOS4_DEFAULT_RULES_CONTEXT_ID)
+    )!
     expect(option(seasonal('Stormcast Eternals', root.id))).toMatchObject({ available: true })
     expect(reminders(seasonal('Stormcast Eternals', root.id, CARD))).toHaveLength(1)
   })
