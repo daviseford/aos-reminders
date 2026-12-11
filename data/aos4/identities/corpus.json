@@ -149897,6 +149897,50 @@
       "canonicalId": "weapon:8f8657d1-7aa9-5daa-9da6-995548499fc8",
       "kind": "weapon",
       "name": "Snapping Beak"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-faction-pack:option:battle-tactics-card-scorched-earth:ability:1",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "ability:80f0d778-1eaf-5c9f-bdd6-286c96642c7a",
+      "kind": "ability",
+      "name": "SET ABLAZE"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-faction-pack:option:battle-tactics-card-scorched-earth",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c",
+      "kind": "content-group",
+      "name": "Scorched Earth"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "games-workshop-faction-pack:type:ens:battletacticscards",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "content-group:2b6a0b81-35a7-5756-82f6-a8572547cccb",
+      "kind": "content-group",
+      "name": "Battle Tactics Cards"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "official:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+          "publisher": "games-workshop"
+        }
+      ],
+      "canonicalId": "publication:45b36dd5-3928-56f2-9ef0-0612a559f527",
+      "kind": "publication",
+      "name": "Battle Tactics Card: Scorched Earth"
     }
   ],
   "schemaVersion": 1

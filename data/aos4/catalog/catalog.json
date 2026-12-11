@@ -101132,6 +101132,44 @@
       ]
     },
     {
+      "abilityKind": "active",
+      "actor": "army",
+      "id": "ability:80f0d778-1eaf-5c9f-bdd6-286c96642c7a",
+      "keywords": [],
+      "kind": "ability",
+      "name": "SET ABLAZE",
+      "revision": "8625912bddc2905ebb0c81aecf4013530a35b2e64ea5975f2f246dbb6113b9de",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Aoption%3Abattle-tactics-card-scorched-earth%3Aability%3A1",
+          "transformation": "normalized reminder ability"
+        }
+      ],
+      "text": {
+        "declare": "Pick up to 3 friendly units that have not used an ATTACK ability this turn. No more than 1 of those units can have been set up this turn. For each unit picked, pick 1 non-FACTION TERRAIN terrain feature or objective which that unit is contesting to be a target.",
+        "effect": "For the rest of the battle, you have set the target ablaze."
+      },
+      "timings": [
+        {
+          "kind": "active",
+          "perspective": "your",
+          "raw": "Once Per Turn (Army), End of Your Turn",
+          "usage": {
+            "limit": 1,
+            "period": "turn",
+            "scope": "army"
+          },
+          "window": {
+            "kind": "turn-phase",
+            "phase": "end-of-turn"
+          }
+        }
+      ]
+    },
+    {
       "abilityKind": "passive",
       "actor": "army",
       "id": "ability:80f8fe3e-1905-5e4d-bd71-be090d0786a6",
@@ -244401,6 +244439,21 @@
       ]
     },
     {
+      "groupType": "battle-tactics-cards",
+      "id": "content-group:2b6a0b81-35a7-5756-82f6-a8572547cccb",
+      "kind": "content-group",
+      "name": "Battle Tactics Cards",
+      "revision": "ec484473e674a771517f29c11c48808c07282298e3b37cd931a85585693b68bc",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Atype%3Aens%3Abattletacticscards"
+        }
+      ]
+    },
+    {
       "groupType": "great-endrinworks",
       "id": "content-group:2b7bf8dd-a93a-52ac-9800-2caa2a1731eb",
       "kind": "content-group",
@@ -245145,6 +245198,21 @@
         {
           "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Ffactions%2Fbeasts-of-chaos%2Fwarscrolls.html%23Hargax-s-Pit-Beasts%23availability%3AST",
           "transformation": "normalized faction availability"
+        }
+      ]
+    },
+    {
+      "groupType": "battle-tactics-cards",
+      "id": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c",
+      "kind": "content-group",
+      "name": "Scorched Earth",
+      "revision": "8d506e4d3f3c6e67d43045f62d3de3f18f7e2fd0b19d64cf7e25bbf6de472a22",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Aoption%3Abattle-tactics-card-scorched-earth"
         }
       ]
     },
@@ -272762,6 +272830,24 @@
         },
         {
           "sourceRecordId": "source-record:games-workshop:1cb0c7efde39ae35c19fb9d82083f7625ab14e5c5be5ecb329cd3db7fc3609af%3Apage%3A4"
+        }
+      ]
+    },
+    {
+      "id": "publication:45b36dd5-3928-56f2-9ef0-0612a559f527",
+      "kind": "publication",
+      "name": "Battle Tactics Card: Scorched Earth",
+      "publisher": "games-workshop",
+      "revision": "887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Apage%3A1"
+        },
+        {
+          "sourceRecordId": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Apage%3A2"
         }
       ]
     },
@@ -429475,6 +429561,15 @@
       "to": "ability:791e1876-873b-5a1c-92eb-476bb7e741c1"
     },
     {
+      "from": "faction:bd4c3ac6-6450-52a1-a82f-c987cfa361f0",
+      "id": "relationship:043e8a126a82846653d1c97b4b872527",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "warscroll:b7552680-41d3-57fa-bf93-a9474e29bbb9",
       "id": "relationship:0441d2b8c3cefeb7437f2e556c9cb4fb",
       "kind": "includes",
@@ -429972,6 +430067,15 @@
         "rules-context:90000000-0000-4000-8000-000000000005"
       ],
       "to": "ability:ea537ca1-f4b1-53a4-b705-a5b11754ea38"
+    },
+    {
+      "from": "faction:a5f0c597-152e-59a2-8505-22bae7656788",
+      "id": "relationship:0527c69396b1c877bdcd7c36ae55eb31",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:4a58b610-0ee2-5f6c-b681-0861d992062a",
@@ -441872,6 +441976,15 @@
       "to": "weapon:b42a6168-0a5a-52a9-b319-e4f965a3fb25"
     },
     {
+      "from": "faction:4df09a85-c7ef-5cba-89db-5ff0f4a0b8ed",
+      "id": "relationship:17b68194fe4740419ef5010ff92bd347",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "content-group:28c71de6-5e89-5e14-b70b-43fa61dc793a",
       "id": "relationship:17b9ff4cc822caa91956cd64e23f03ea",
       "kind": "includes",
@@ -445318,6 +445431,15 @@
       "to": "weapon:052d6b2f-adcc-5e69-b2ed-6209625e04ee"
     },
     {
+      "from": "faction:8658a21b-51d6-5dca-b06c-b3796c00aee6",
+      "id": "relationship:1cc8505031f6bb2bec021f02fadeb7a9",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "content-group:de3234c5-4a04-5eb4-9f05-a7e3c2e53b99",
       "id": "relationship:1ccd1168d6a0a58ef85a43563a589aa9",
       "kind": "includes",
@@ -446552,6 +446674,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "content-group:2f1966fe-7360-5a14-baa8-1e4dc8ff1f8f"
+    },
+    {
+      "from": "faction:6e6eb059-7938-5cef-b6db-9b694bad9e15",
+      "id": "relationship:1e7abcefdfcd6f631cfe53d912215818",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:d8f0c521-3475-5fe4-9908-781af5292d7e",
@@ -449248,6 +449379,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "battle-profile:57813f2b-22e8-5606-b2f7-e1d74f2fad94"
+    },
+    {
+      "from": "faction:685674e4-5dc7-5a42-a92e-d0719ca2a58d",
+      "id": "relationship:23144bb0361f93ee79b9e8f8df441c61",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "warscroll:24cd4631-f6ed-544d-97d7-e5aa40290fdd",
@@ -455321,6 +455461,15 @@
       "to": "ability:8972495e-c1fc-5125-bd9e-7c16387b0507"
     },
     {
+      "from": "faction:151c54f6-a281-5cea-b5ff-3dacd3afec43",
+      "id": "relationship:2d5554977a4458c4fb22803a6bcf4240",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "content-group:a24988d4-e93d-5aeb-aafc-49711e836f0a",
       "id": "relationship:2d652b9c9213a26491f9f2309bf47c9a",
       "kind": "excludes",
@@ -456186,6 +456335,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "warscroll:fddeacdf-20b7-59f2-bc6a-57e50492612b"
+    },
+    {
+      "from": "faction:d9758824-d17d-5c67-b153-1efc58d7670c",
+      "id": "relationship:2ebdeeb7e871c9ffec813407e7b01d17",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:8a3f926b-ee56-5ee0-9ffa-c341728bd15d",
@@ -458324,6 +458482,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "content-group:54ac14e4-b495-5fd6-ae01-08b4b7d8384b"
+    },
+    {
+      "from": "faction:26c5ea0d-7e4c-5440-b7c5-ffb2bae39c42",
+      "id": "relationship:3211534aeadf0f3ab54cbb259bd9078a",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "warscroll:0f6e0366-7efb-5542-9d58-196c675a5243",
@@ -461749,6 +461916,15 @@
         "rules-context:90000000-0000-4000-8000-000000000002"
       ],
       "to": "warscroll:ae249e16-84f1-541b-9adf-456487f4d17a"
+    },
+    {
+      "from": "faction:16248666-7b1f-549c-9d76-14ff340da6b8",
+      "id": "relationship:3783a0a12ccd82355f8ad7064f10b8e9",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "faction:2ed6da96-b5ea-5a74-a417-fe41ab0c49a8",
@@ -474673,6 +474849,15 @@
         "rules-context:90000000-0000-4000-8000-000000000004"
       ],
       "to": "weapon:64bc95f8-22dc-5dfe-b4ef-3c0518890318"
+    },
+    {
+      "from": "faction:1ad30c95-35a2-5373-b003-b91d6c4e350c",
+      "id": "relationship:4b877be0e08bc137c0757625d7ab26ca",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "faction:16248666-7b1f-549c-9d76-14ff340da6b8",
@@ -488332,6 +488517,15 @@
       "to": "ability:ab110f00-1ceb-5f8c-a246-0418f5b3a9cf"
     },
     {
+      "from": "faction:a87fbd85-38ce-5199-97ad-ff8bf3262471",
+      "id": "relationship:6143dcce61fe6e962668e910425044c4",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "warscroll:caeccacf-48e1-5cff-9871-a95482cad569",
       "id": "relationship:61485a22bdce0f57d78c72584a3bb00e",
       "kind": "includes",
@@ -490660,6 +490854,15 @@
         "rules-context:90000000-0000-4000-8000-000000000005"
       ],
       "to": "ability:fc18abdf-25c6-55f6-bf9c-5db0d18307a2"
+    },
+    {
+      "from": "faction:1c32f94e-f417-567d-885f-e256c60a634d",
+      "id": "relationship:64cf7dacce9d71922d12b46db4ed5d0c",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:bd0bfcd6-8b18-520f-b13a-d96c0c8c1b63",
@@ -500074,6 +500277,15 @@
       "to": "ability:10260f3f-9ec0-5205-aedc-1c14cfd301de"
     },
     {
+      "from": "faction:a7ea09c4-af98-5c10-b517-cb1509879206",
+      "id": "relationship:740db0287c464c85b0333bb46bd5d2b3",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "warscroll:ba12bab5-fbc8-5a28-87a6-0349a0f92244",
       "id": "relationship:741156768d7dd5fa99d7c1eaa3ead861",
       "kind": "includes",
@@ -500684,6 +500896,15 @@
         "rules-context:90000000-0000-4000-8000-000000000004"
       ],
       "to": "battle-profile:dd75787d-b26a-5b92-891f-93e39bb71435"
+    },
+    {
+      "from": "faction:0ead1bfe-c793-522f-88c7-fcb6989cadb8",
+      "id": "relationship:7526277e2f43cc8005211851d003a01e",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "faction:1c32f94e-f417-567d-885f-e256c60a634d",
@@ -502109,6 +502330,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "content-group:935f3975-9558-5715-9f68-055d47d8afda"
+    },
+    {
+      "from": "faction:b6a863d4-7e16-5748-a7ab-d47627ef3e1e",
+      "id": "relationship:7787c9c59a5c41d81076065b598a0bb4",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "faction:bd4c3ac6-6450-52a1-a82f-c987cfa361f0",
@@ -514766,6 +514996,15 @@
       "to": "ability:21644575-409f-5935-a711-e91a1dc83cd8"
     },
     {
+      "from": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c",
+      "id": "relationship:8c2a5ab4b682bc0870d17c2bb7af53be",
+      "kind": "includes",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "ability:80f0d778-1eaf-5c9f-bdd6-286c96642c7a"
+    },
+    {
       "from": "warscroll:d40dba9d-f74a-5d94-b432-21c70dd217d1",
       "id": "relationship:8c2d3e95be596cb855a578bba6e4be64",
       "kind": "includes",
@@ -516879,6 +517118,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "weapon:c0c57d41-da74-5877-a708-28363d9c06a1"
+    },
+    {
+      "from": "faction:2ed6da96-b5ea-5a74-a417-fe41ab0c49a8",
+      "id": "relationship:8fc03a709cb1de39cb2b250531de14bb",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "warscroll:583ee6fc-59a9-5b1d-84f0-1c4628c47554",
@@ -526371,6 +526619,15 @@
       "to": "warscroll:71bf7ab0-7fd8-5ae6-baf1-46b59138e6cf"
     },
     {
+      "from": "faction:5b9d7142-ce11-515b-a1bd-37bddfad592a",
+      "id": "relationship:9ef5ac5192cab145160078f1516e36ba",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "warscroll:500fc144-2bc4-5736-bec6-27be5a9691d8",
       "id": "relationship:9ef69f35dd4d6af6318e711bd265137f",
       "kind": "includes",
@@ -532529,6 +532786,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "weapon:370cd585-9ba4-5aaf-a803-2e244ba2b5e6"
+    },
+    {
+      "from": "content-group:2b6a0b81-35a7-5756-82f6-a8572547cccb",
+      "id": "relationship:a848bc049f7daf06c5f7b7d1c47f4df2",
+      "kind": "includes",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:0fe92311-3f04-5ddc-8468-7632bb781b07",
@@ -542431,6 +542697,15 @@
       "to": "ability:bc9f17c1-d5f7-50c5-9eac-8addf17b2c7a"
     },
     {
+      "from": "faction:7ac1f55f-9fc1-5473-8514-ba8de2589cb0",
+      "id": "relationship:b73c5cfaee6cffd0e97cd740cf13df1f",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "warscroll:9b1cff4c-d37e-5bc6-9109-bf8bd6cb65fe",
       "id": "relationship:b7485fdd95a1b50fe92cd82729b70c4a",
       "kind": "includes",
@@ -546915,6 +547190,15 @@
       "to": "content-group:bbecc95e-3c0a-5f94-afbd-594b77797eb1"
     },
     {
+      "from": "faction:dfec0a1a-2f9c-5247-8755-a4a378b53cd6",
+      "id": "relationship:be5def748048006c6978a2890abb7035",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "content-group:f9ec1625-2cbf-5f93-ad09-5f0dd744a841",
       "id": "relationship:be6210390ae01ee465a2b80f9363bf92",
       "kind": "includes",
@@ -548611,6 +548895,15 @@
         "rules-context:90000000-0000-4000-8000-000000000004"
       ],
       "to": "weapon:5fccd6a6-cbe7-599e-b454-8190894349c8"
+    },
+    {
+      "from": "faction:89f27eab-fd1d-5b80-9ac4-bd784f07b9e2",
+      "id": "relationship:c11c886903b5410d625014014bb31110",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:4ea32486-0fbe-536a-bcb7-2e5ba9edcbb3",
@@ -553096,6 +553389,15 @@
       "to": "warscroll:c05ecf4c-1cd1-5c8b-b3f1-0a2b2692ed80"
     },
     {
+      "from": "faction:33167839-7fb5-5074-8e3e-d0d012a00398",
+      "id": "relationship:c80dc13a5e49bcb651633dbb2ad4d3f9",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "warscroll:7fa084ec-8784-56ec-9a34-6c3829de5e5e",
       "id": "relationship:c80e7992b72523d1225e1555289cafd8",
       "kind": "includes",
@@ -557242,6 +557544,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "ability:c82ca23c-106e-536c-ae91-27801d8b3b4a"
+    },
+    {
+      "from": "faction:9d9f8a78-e619-5b8c-a4b9-51274734c50b",
+      "id": "relationship:cee5c61e6622329f4eac1b0849000c4c",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:0d0c6f07-0ffe-5d77-855f-3ce9b36e45c5",
@@ -561989,6 +562300,15 @@
       "to": "weapon:9e515b85-2d1f-524c-aff7-e712463604e0"
     },
     {
+      "from": "faction:1a7ec2eb-9a00-5589-963a-53a986197fb9",
+      "id": "relationship:d6ed886a7e22662870f6f892be00b51c",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "warscroll:c97e9389-a6cd-56c9-9eef-c634ff6f6ffa",
       "id": "relationship:d6f193aa8bc7c20ba28fcb2262327fb4",
       "kind": "includes",
@@ -563135,6 +563455,15 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "ability:c667f1f9-27e1-5857-a621-8edf24a6b269"
+    },
+    {
+      "from": "faction:898f1d47-6f98-59f2-b5b7-e6865b2dfb79",
+      "id": "relationship:d8e7e69bdb48e58db6fabe50d2f3af79",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
     },
     {
       "from": "content-group:7a5a172a-c9f0-57e6-a3b4-f773da2f4243",
@@ -582010,6 +582339,15 @@
       "to": "ability:8ee79d8d-db87-552f-a1fa-2146162cc70d"
     },
     {
+      "from": "faction:336daaf4-fa12-57ff-9ddc-b99a6a0382f7",
+      "id": "relationship:f7b598a962cb40fea9eaf4bc7db82d8f",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "faction:1c32f94e-f417-567d-885f-e256c60a634d",
       "id": "relationship:f7b8177d032f7c7082574e12bcb7c97d",
       "kind": "offers",
@@ -585975,6 +586313,15 @@
       "to": "weapon:4ba25a1f-ded6-5c73-b45b-2c5f414cac73"
     },
     {
+      "from": "faction:c079fb1a-6436-5673-b96d-50d6eec79ac3",
+      "id": "relationship:fe1fb0d46082e4812ecd022fa25ab281",
+      "kind": "offers",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "content-group:30b5afe3-4e04-5e5f-9076-7794e9171c3c"
+    },
+    {
       "from": "content-group:83b27220-22ea-5c2b-b402-c72a2e9d3430",
       "id": "relationship:fe205e82913c1316dd80c788b29489e2",
       "kind": "includes",
@@ -587738,6 +588085,7 @@
         "publication:3fe1b135-d11f-5dff-bc0a-f8658d51bdf7",
         "publication:40a34d54-ad04-5b08-a63b-65f917516305",
         "publication:44b474e9-86e2-508b-af3d-2951d987d8fc",
+        "publication:45b36dd5-3928-56f2-9ef0-0612a559f527",
         "publication:470c9a10-7793-54ad-8fa9-1dd382947e76",
         "publication:47279643-e150-53a1-9865-4b5f9bdae5ce",
         "publication:487f2afe-0a84-5764-90e0-8c8fe4ac5acb",
@@ -589760,6 +590108,22 @@
       "retrievedAt": "2026-10-29T09:57:01.494Z",
       "sourceUrl": "https://assets.warhammer-community.com/eng_28-10_aos_scourge_of_aqshy_fyreslayers-gfqfrbwpjf-yfycxbqyny.pdf",
       "title": "Scourge of Aqshy - Fyreslayers"
+    },
+    {
+      "authority": {
+        "kind": "official"
+      },
+      "checksum": "887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "edition": "4",
+      "id": "artifact:sha256:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "language": "en",
+      "mediaType": "application/pdf",
+      "publicationDate": "2026-12-10",
+      "publisher": "games-workshop",
+      "retrievedAt": "2026-12-11T15:19:38.467Z",
+      "sourceUrl": "https://assets.warhammer-community.com/eng_10-12_aos_christmas_countdown_2026_scorched_earth_battle_tactics_card-v8fm1rkyaa-gu609sbyv4.pdf",
+      "title": "Battle Tactics Card: Scorched Earth",
+      "version": "2026"
     },
     {
       "authority": {
@@ -606784,6 +607148,66 @@
         "page": 3
       },
       "recordChecksum": "58bd7f08af516b399e1d237e39afa98ab539f26b46253eebcce232396345ea8a",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "id": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Aoption%3Abattle-tactics-card-scorched-earth",
+      "locator": {
+        "kind": "section",
+        "section": "option:battle-tactics-card-scorched-earth"
+      },
+      "recordChecksum": "8d506e4d3f3c6e67d43045f62d3de3f18f7e2fd0b19d64cf7e25bbf6de472a22",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "id": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Aoption%3Abattle-tactics-card-scorched-earth%3Aability%3A1",
+      "locator": {
+        "kind": "section",
+        "section": "option:battle-tactics-card-scorched-earth"
+      },
+      "recordChecksum": "8625912bddc2905ebb0c81aecf4013530a35b2e64ea5975f2f246dbb6113b9de",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "id": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Apage%3A1",
+      "locator": {
+        "kind": "page",
+        "page": 1
+      },
+      "recordChecksum": "752c3f6c93cd1e33cb8c524ab56b04e3d276d644a99534da086f1cbf233f6101",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "id": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Apage%3A2",
+      "locator": {
+        "kind": "page",
+        "page": 2
+      },
+      "recordChecksum": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ]
+    },
+    {
+      "artifactId": "artifact:sha256:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4",
+      "id": "source-record:games-workshop:887ba01ec6209359380d74d3c10158bdcb2d60d3d2bd72e853a3d85d147835c4%3Atype%3Aens%3Abattletacticscards",
+      "locator": {
+        "kind": "section",
+        "section": "type:ens:battletacticscards"
+      },
+      "recordChecksum": "ec484473e674a771517f29c11c48808c07282298e3b37cd931a85585693b68bc",
       "rulesContextIds": [
         "rules-context:90000000-0000-4000-8000-000000000006"
       ]

@@ -521,7 +521,13 @@ export interface CorpusOfficialFactionOptionSource {
   officialSourceRecordIds: SourceRecordId[]
   options: Array<{
     name: string
-    optionType: 'prayer-lore' | 'spell-lore' | 'mark-of-vulcatrix' | 'heroic-trait' | 'artefact-of-power'
+    optionType:
+      | 'prayer-lore'
+      | 'spell-lore'
+      | 'mark-of-vulcatrix'
+      | 'heroic-trait'
+      | 'artefact-of-power'
+      | 'battle-tactics-card'
     groupName: string
     section: string
     createsType?: boolean
