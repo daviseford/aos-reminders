@@ -58,8 +58,12 @@ The strict report currently records:
   source artifact changes. The owner supplied a private 27-page phone scan of the printed Battletome:
   Seraphon (November 2026, English; PDF sha256 `b45fd836…`, printed pages 64-90). It is not committed,
   uploaded or cited as a download: it stays in the ignored `.cache/aos4/` tree, and the review cites it
-  by checksum and page. Every rule on the scanned pages was read from the page images and compared with
-  the accepted catalog; all of them match except the heroic traits
+  by checksum and page. The rules on the scanned pages were read from the page images and compared with
+  the accepted catalog. Every readable rule matches except the heroic traits. Glare hides three spans,
+  which stay unverified until clearer photos are available: part of Venomites (Sunblood Pack, page
+  75), the start of Stegadon Charge's timing (page 87) and the opening of Gauntlet of Serpents (page
+  89). Their readable words match, and the catalog keeps its current text for them. Pages outside
+  64-90 were not scanned
   - owner-directed precedence for this intake only: the printed book controls every collision with
     other sources. Page 66 (PDF page 3) lists the Celestial Disciplines as Chosen Hunter, Arcane
     Receptivity and Being of the Stars. Battle Profiles - Seraphon (`c813ecc4`, page 2, unchanged on

@@ -178,8 +178,8 @@ occurrence, Legends, Spearhead, General's Handbook 2026-27 (`Scourge of Aqshy`).
   selectable with official points, no rules text), 1,059 battle
   profiles, 5,562 abilities, 2,368 weapons, 1,658 content groups, and 21,522 live source records. Checked in under
   `src/aos4/generated/corpus/`.
-- **A beta certification** binding that corpus to a complete machine review — 90,506 results across
-  45,253 source/generated pairs, zero live findings, zero `cannot-verify` outcomes. Verifiable
+- **A beta certification** binding that corpus to a complete machine review — 90,504 results across
+  45,252 source/generated pairs, zero live findings, zero `cannot-verify` outcomes. Verifiable
   offline via `yarn data:aos4:verify:beta`.
 - **An official battle-profile ledger** dispositioning all 1,424 extracted Games Workshop facts; 37
   unit rows are reviewed profile-only gaps (`data/aos4/reviews/profile-only-deviations.json`).
