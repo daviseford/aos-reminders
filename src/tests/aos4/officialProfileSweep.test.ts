@@ -335,10 +335,13 @@ describe('official-profile sweep', () => {
     // corpus 2026-12-11b (#1757): the Wahapedia battletome page replaces it. The page prints neither
     // Reptilian Cunning nor Beastmaster; both keep their shipped rules from the current export (owner
     // decision 2026-12-11), and the two "Warhost" formation names match through reviewed discrepancies.
+    // corpus 2026-12-12: owner-directed print precedence. Printed Battletome: Seraphon page 66 does not
+    // list Reptilian Cunning or Beastmaster, so both leave the runtime and stay unmatched here, named by
+    // the Seraphon unavailable-rules notice.
     expect(result).toMatchObject({
       rosterOptionRecords: 581,
       comparedRosterOptions: 543,
-      matchedByName: 525,
+      matchedByName: 523,
       matchedByReviewedDiscrepancy: 6,
     })
     const byName = (left: { name?: string }, right: { name?: string }) =>
@@ -369,6 +372,15 @@ describe('official-profile sweep', () => {
       ]
         // corpus 2026-11-19 (#1757): the 13 Khazalite Holds battletome picks now match the Wahapedia page.
         .map(name => ({ code: 'unmatched-roster-option', name, context: 'legends', page: 75 }))
+        // corpus 2026-12-12: Battle Profiles - Seraphon page 2 options the printed battletome omits.
+        .concat(
+          ['Beastmaster', 'Reptilian Cunning'].map(name => ({
+            code: 'unmatched-roster-option',
+            name,
+            context: 'standard',
+            page: 2,
+          }))
+        )
         .sort(byName)
     )
   })

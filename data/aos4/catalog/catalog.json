@@ -51088,39 +51088,6 @@
     },
     {
       "abilityKind": "passive",
-      "actor": "army",
-      "id": "ability:41e407cd-cdae-5456-b9d6-244382be9840",
-      "keywords": [],
-      "kind": "ability",
-      "name": "BEASTMASTER",
-      "revision": "b1bab170b2b19ed1a608bb6b2525bd106557bd9ce3819a0377335ba7dacef4fa",
-      "rulesContextIds": [
-        "rules-context:90000000-0000-4000-8000-000000000001",
-        "rules-context:90000000-0000-4000-8000-000000000005",
-        "rules-context:90000000-0000-4000-8000-000000000006"
-      ],
-      "sourceRefs": [
-        {
-          "sourceRecordId": "source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A4",
-          "transformation": "normalized reminder ability"
-        }
-      ],
-      "text": {
-        "effect": "Add 2\" to the Move characteristic of friendly SERAPHON CAVALRY and SERAPHON MONSTER units for the rest of the phase if they are wholly within 12\" of this unit at the start of the move."
-      },
-      "timings": [
-        {
-          "kind": "passive",
-          "perspective": "neutral",
-          "raw": "Passive",
-          "window": {
-            "kind": "always"
-          }
-        }
-      ]
-    },
-    {
-      "abilityKind": "passive",
       "actor": "unit",
       "id": "ability:4205b040-5765-5b5f-a026-c8a0d64b7709",
       "keywords": [],
@@ -144294,6 +144261,40 @@
     {
       "abilityKind": "active",
       "actor": "army",
+      "id": "ability:b5963024-69b2-5d72-be56-da16fc0ad912",
+      "keywords": [],
+      "kind": "ability",
+      "name": "CHOSEN HUNTER",
+      "revision": "017410a060493b6b729867600f9a5dbc6fd820edcdd61a97338d51dbc0cc5754",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "sourceRefs": [
+        {
+          "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Ffactions%2Fseraphon%2F%23faction-ability%3ACelestial-Disciplines%3Aability%3A1",
+          "transformation": "normalized reminder ability"
+        }
+      ],
+      "text": {
+        "declare": "Pick an enemy unit with a Health characteristic that equals or exceeds this unit’s Health characteristic to be the target.",
+        "effect": "For the rest of the battle:\nWhile the target has not been destroyed, add 2\" to the Move characteristic of friendly SERAPHON INFANTRY units while they are wholly within 12\" of this unit.\nIf the target has been destroyed, this unit can be picked as an additional target of friendly ASTERISM abilities.\nDesigner’s Note: This is in addition to any other targets you can pick. For example, if you have witnessed 3 or more asterisms, this unit could be picked as a third target."
+      },
+      "timings": [
+        {
+          "kind": "active",
+          "perspective": "neutral",
+          "raw": "Deployment Phase",
+          "window": {
+            "kind": "deployment"
+          }
+        }
+      ]
+    },
+    {
+      "abilityKind": "active",
+      "actor": "army",
       "cost": {
         "kind": "spell",
         "value": 7
@@ -160126,39 +160127,6 @@
           "window": {
             "kind": "turn-phase",
             "phase": "hero"
-          }
-        }
-      ]
-    },
-    {
-      "abilityKind": "passive",
-      "actor": "army",
-      "id": "ability:ca707a07-7e76-5ebb-8761-fc1a641e7113",
-      "keywords": [],
-      "kind": "ability",
-      "name": "REPTILIAN CUNNING",
-      "revision": "547cedd3c08bc778e72a6d5dbc26b359402e876152356bb6b4dfb1a319a95b76",
-      "rulesContextIds": [
-        "rules-context:90000000-0000-4000-8000-000000000001",
-        "rules-context:90000000-0000-4000-8000-000000000005",
-        "rules-context:90000000-0000-4000-8000-000000000006"
-      ],
-      "sourceRefs": [
-        {
-          "sourceRecordId": "source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A3",
-          "transformation": "normalized reminder ability"
-        }
-      ],
-      "text": {
-        "effect": "If this unit charged this turn, if a friendly unit wholly within 12\" of this unit uses the ‘All-out Attack’ command in the combat phase, no command points are spent."
-      },
-      "timings": [
-        {
-          "kind": "passive",
-          "perspective": "neutral",
-          "raw": "Passive",
-          "window": {
-            "kind": "always"
           }
         }
       ]
@@ -270040,8 +270008,7 @@
         }
       ],
       "unavailableRules": [
-        "The heroic trait Chosen Hunter is not included because the official Battle Profiles do not list it",
-        "Reptilian Cunning and Beastmaster are listed in the official Battle Profiles but not on the current battletome page, so they keep their previous rules until this is clarified",
+        "Reptilian Cunning and Beastmaster are no longer available: the printed battletome lists Chosen Hunter, Arcane Receptivity and Being of the Stars as its heroic traits, although the official Battle Profiles still name the other two",
         "Saurus Oldblood and the two older Hunters of Huanchi units are no longer available",
         "General's Handbook 2025-26 options may name abilities from the previous battletome"
       ]
@@ -490735,6 +490702,17 @@
       "to": "ability:c955343b-df6f-5837-ae67-835a0460d365"
     },
     {
+      "from": "content-group:b6d51f95-9f12-5fd7-af03-44f2b091c2a2",
+      "id": "relationship:65ed90dab268e61610ddb627519bc5f6",
+      "kind": "includes",
+      "rulesContextIds": [
+        "rules-context:90000000-0000-4000-8000-000000000001",
+        "rules-context:90000000-0000-4000-8000-000000000005",
+        "rules-context:90000000-0000-4000-8000-000000000006"
+      ],
+      "to": "ability:b5963024-69b2-5d72-be56-da16fc0ad912"
+    },
+    {
       "from": "warscroll:e02dfa6e-847a-5b7c-922b-713838c44f5f",
       "id": "relationship:65f83463af6a17c3c952aadaeabcfba8",
       "kind": "includes",
@@ -493534,17 +493512,6 @@
         "rules-context:90000000-0000-4000-8000-000000000006"
       ],
       "to": "content-group:a4e04946-d6aa-546c-b273-81cfb0fd1c14"
-    },
-    {
-      "from": "content-group:b6d51f95-9f12-5fd7-af03-44f2b091c2a2",
-      "id": "relationship:6aaae369d63a9628e9fc180a33de3f0f",
-      "kind": "includes",
-      "rulesContextIds": [
-        "rules-context:90000000-0000-4000-8000-000000000001",
-        "rules-context:90000000-0000-4000-8000-000000000005",
-        "rules-context:90000000-0000-4000-8000-000000000006"
-      ],
-      "to": "ability:41e407cd-cdae-5456-b9d6-244382be9840"
     },
     {
       "from": "warscroll:95e22134-a407-582d-9403-c2a2bdff63cf",
@@ -498536,17 +498503,6 @@
         "rules-context:90000000-0000-4000-8000-000000000005"
       ],
       "to": "ability:5fe8e2c0-9833-5eca-8e6b-9fd67fb117cd"
-    },
-    {
-      "from": "content-group:b6d51f95-9f12-5fd7-af03-44f2b091c2a2",
-      "id": "relationship:72b47bd986ac6687a15760cd0afedecf",
-      "kind": "includes",
-      "rulesContextIds": [
-        "rules-context:90000000-0000-4000-8000-000000000001",
-        "rules-context:90000000-0000-4000-8000-000000000005",
-        "rules-context:90000000-0000-4000-8000-000000000006"
-      ],
-      "to": "ability:ca707a07-7e76-5ebb-8761-fc1a641e7113"
     },
     {
       "from": "warscroll:3a1d25a6-e6fc-5796-bc16-672a492b3c97",
@@ -608404,34 +608360,6 @@
       "recordChecksum": "a151d4c0a1f44bf4cb576bd81c083ceceb8d2e8b330461f98c6e7bead52fac60",
       "rulesContextIds": [
         "rules-context:90000000-0000-4000-8000-000000000002"
-      ]
-    },
-    {
-      "artifactId": "artifact:sha256:1ef1ce88562d2d209048f34ac70ca67a88b7ddc2f075e3c76195c92e497cc072",
-      "id": "source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A3",
-      "locator": {
-        "kind": "row",
-        "row": 1714
-      },
-      "recordChecksum": "547cedd3c08bc778e72a6d5dbc26b359402e876152356bb6b4dfb1a319a95b76",
-      "rulesContextIds": [
-        "rules-context:90000000-0000-4000-8000-000000000001",
-        "rules-context:90000000-0000-4000-8000-000000000005",
-        "rules-context:90000000-0000-4000-8000-000000000006"
-      ]
-    },
-    {
-      "artifactId": "artifact:sha256:1ef1ce88562d2d209048f34ac70ca67a88b7ddc2f075e3c76195c92e497cc072",
-      "id": "source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A4",
-      "locator": {
-        "kind": "row",
-        "row": 1715
-      },
-      "recordChecksum": "b1bab170b2b19ed1a608bb6b2525bd106557bd9ce3819a0377335ba7dacef4fa",
-      "rulesContextIds": [
-        "rules-context:90000000-0000-4000-8000-000000000001",
-        "rules-context:90000000-0000-4000-8000-000000000005",
-        "rules-context:90000000-0000-4000-8000-000000000006"
       ]
     },
     {

@@ -8,7 +8,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 vi.mock('utils/analytics', () => ({ logBannerClose: vi.fn(), logBannerView: vi.fn() }))
 
 const DECEMBER_COPY =
-  'Seraphon update: the Envoys of Tepok and Starborne Warhost Armies of Renown are now available. Some heroic-trait rules still need clarification. If anything looks wrong, please let us know.'
+  'Seraphon update: heroic traits now follow the printed battletome. Chosen Hunter is now available, and Reptilian Cunning and Beastmaster have been removed. If anything looks wrong, please let us know.'
 const storageKey = (name: string) => `aos-reminders:aos4:banner:${name}`
 
 describe('AppBanner rules-update note', () => {
@@ -30,13 +30,13 @@ describe('AppBanner rules-update note', () => {
 
   const bannerText = () => container.querySelector('[role="alert"]')?.textContent?.replace(/\s+/g, ' ').trim()
 
-  it('shows the owner-approved December copy (#1757)', () => {
+  it('shows the December heroic-traits copy (#2126)', () => {
     act(() => render(<AppBanner />, container))
     expect(bannerText()).toBe(DECEMBER_COPY)
   })
 
   it('shows again to people who dismissed the previous December rules note', () => {
-    window.localStorage.setItem(storageKey('2026-12-rules-update-2'), 'hidden')
+    window.localStorage.setItem(storageKey('2026-12-rules-update-3'), 'hidden')
     act(() => render(<AppBanner />, container))
     expect(bannerText()).toBe(DECEMBER_COPY)
   })
@@ -45,7 +45,7 @@ describe('AppBanner rules-update note', () => {
     act(() => render(<AppBanner />, container))
     act(() => container.querySelector<HTMLButtonElement>('button[aria-label="Close notification"]')!.click())
     expect(container.querySelector('[role="alert"]')).toBeNull()
-    expect(window.localStorage.getItem(storageKey('2026-12-rules-update-3'))).toBe('hidden')
+    expect(window.localStorage.getItem(storageKey('2026-12-rules-update-4'))).toBe('hidden')
 
     act(() => unmountComponentAtNode(container))
     act(() => render(<AppBanner />, container))

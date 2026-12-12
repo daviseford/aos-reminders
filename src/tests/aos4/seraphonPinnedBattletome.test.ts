@@ -143,7 +143,7 @@ describe('Battletome: Seraphon from the 2026-12-09 Wahapedia pages (#1757, #2126
     expect(reminderNames()).toContain('Interpret the Great Plan')
   })
 
-  it('keeps the formation ids under the page names and withholds the trait no official list names', () => {
+  it('keeps the formation ids under the page names and offers the heroic traits the printed book lists', () => {
     const offered = AOS4_CATALOG.relationships
       .filter(
         relationship =>
@@ -172,27 +172,34 @@ describe('Battletome: Seraphon from the 2026-12-09 Wahapedia pages (#1757, #2126
       includes(traits[0].id)
         .map(entity => entity.name)
         .sort()
-    ).toEqual(['ARCANE RECEPTIVITY', 'BEASTMASTER', 'BEING OF THE STARS', 'REPTILIAN CUNNING'])
-    // The two traits the page no longer prints keep their ids and shipped text from the current export.
-    expect(
-      includes(traits[0].id)
-        .filter(entity => /^(BEASTMASTER|REPTILIAN CUNNING)$/.test(entity.name))
-        .map(entity => [
-          entity.id,
-          AOS4_FULL_CATALOG.entities
-            .find(candidate => candidate.id === entity.id)!
-            .sourceRefs.map(reference => reference.sourceRecordId),
-        ])
-        .sort()
-    ).toEqual([
-      [
-        'ability:41e407cd-cdae-5456-b9d6-244382be9840',
-        ['source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A4'],
-      ],
-      [
-        'ability:ca707a07-7e76-5ebb-8761-fc1a641e7113',
-        ['source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A3'],
-      ],
+    ).toEqual(['ARCANE RECEPTIVITY', 'BEING OF THE STARS', 'CHOSEN HUNTER'])
+    // Owner-directed print precedence (corpus 2026-12-12): printed Battletome: Seraphon page 66 lists
+    // Chosen Hunter, Arcane Receptivity and Being of the Stars. Chosen Hunter keeps the id the registry
+    // minted for the page record, with the page's Deployment Phase timing.
+    const chosen = includes(traits[0].id).find(entity => entity.name === 'CHOSEN HUNTER') as Ability
+    expect(chosen.id).toBe('ability:b5963024-69b2-5d72-be56-da16fc0ad912')
+    expect(chosen.timings.map(timing => [timing.raw, timing.window.kind])).toEqual([
+      ['Deployment Phase', 'deployment'],
+    ])
+    expect(chosen.text.effect).toContain('add 2" to the Move characteristic of friendly SERAPHON INFANTRY')
+    expect(reminderNames()).not.toContain('CHOSEN HUNTER')
+    expect(reminderNames(chosen.id)).toContain('CHOSEN HUNTER')
+  })
+
+  it('retires Reptilian Cunning and Beastmaster and reports a saved pick of either as missing', () => {
+    const retired = [
+      'ability:41e407cd-cdae-5456-b9d6-244382be9840',
+      'ability:ca707a07-7e76-5ebb-8761-fc1a641e7113',
+    ] as string[] as CanonicalId[]
+    retired.forEach(id => expect(AOS4_FULL_CATALOG.entities.some(entity => entity.id === id)).toBe(false))
+    expect(review.currentWahapediaHtml.retainedExportFactionAbilities).toBeUndefined()
+    const selection = resolveSelection(AOS4_CATALOG, {
+      explicitIds: [seraphon.id, ...retired],
+      rulesContextId: AOS4_DEFAULT_RULES_CONTEXT_ID,
+    })
+    expect(selection.diagnostics.map(diagnostic => diagnostic.code)).toEqual([
+      'missing-explicit-selection',
+      'missing-explicit-selection',
     ])
   })
 
@@ -235,9 +242,9 @@ describe('Battletome: Seraphon from the 2026-12-09 Wahapedia pages (#1757, #2126
 
   it('tells players what is missing and what is no longer available', () => {
     const notice = createAos4BuilderViewModel(AOS4_CATALOG, army()).rulesNotice!.affected.join('\n')
-    expect(notice).toContain('Chosen Hunter')
-    expect(notice).toContain('Reptilian Cunning and Beastmaster')
-    expect(notice).toContain('keep their previous rules')
+    expect(notice).toContain('Reptilian Cunning and Beastmaster are no longer available')
+    expect(notice).toContain('official Battle Profiles still name the other two')
+    expect(notice).not.toContain('Chosen Hunter is not included')
     expect(notice).not.toMatch(/full battletome|rest of the battletome/i)
     expect(notice).toContain('Saurus Oldblood')
     expect(notice).not.toContain('community transcription')

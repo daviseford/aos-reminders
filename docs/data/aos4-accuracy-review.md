@@ -12,11 +12,39 @@ full automated gate.
 
 ## Current campaign
 
-The current revision is `aos4-corpus-2026-12-11b` (issue #1757): the Wahapedia publish of 2026-12-09
+The current revision is `aos4-corpus-2026-12-12` (issue #2126): the Seraphon heroic traits from the printed
+Battletome: Seraphon, on top of `aos4-corpus-2026-12-11b`. The owner supplied a private scan of the printed
+book and ruled that it controls every collision for this intake. Page 66 lists Chosen Hunter, Arcane
+Receptivity and Being of the Stars, so Chosen Hunter ships and Reptilian Cunning and Beastmaster retire.
+Battle Profiles - Seraphon page 2 still names the other two, and that disagreement is recorded. No source
+artifact changed, so the manifest stays `accepted-2026-12-11b.json` (250 artifacts).
+`aos4-maintenance.md` has every disposition. Its automated review is complete:
+
+| Measure | Result |
+| --- | ---: |
+| Accepted artifacts independently inventoried | 250/250 |
+| Explicit non-material discovery entries | 11 |
+| Final official/secondary reconciliation discrepancies | 360/360 |
+| Live audit source records | 21,522/21,522 |
+| Ignored-record dispositions (superseded + explicit) | 21,658/21,658 |
+| Live review pairs | 45,252/45,252 |
+| Independent outcomes | 90,504 pass; 0 finding; 0 cannot-verify |
+
+The source inventory binds fresh observations taken for this intake on 2026-12-12, from 19:26Z to
+19:29Z: `discover-official` (170 sources, 8 explicitly non-material), Wahapedia (90 sources,
+0 inaccessible) and the named article (1 source). Every accepted artifact matched by URL. The
+certification is `aos4-corpus-2026-12-12-machine-r1` (campaign 2026-12-12T19:32:08Z). Reuse of
+`aos4-corpus-2026-12-11b-machine-r2` was offered and none applied, so every pair was reviewed fresh.
+The scan is owner evidence for the decision, not a certified source artifact: the review cites it by
+checksum and page, and no rule text comes from it.
+
+### `aos4-corpus-2026-12-11b` (superseded)
+
+This revision was `aos4-corpus-2026-12-11b` (issue #1757): the Wahapedia publish of 2026-12-09
 (`Last_update.csv` `d1ae5208` → `5e0dfdfb`), on top of `aos4-corpus-2026-12-11`. The manifest
 `accepted-2026-12-11b.json` holds 250 artifacts: 67 Wahapedia files re-pinned at their 2026-12-09
 bytes, and the three pinned community Seraphon catalogues removed because Wahapedia now prints the
-November 2026 battletome. `aos4-maintenance.md` has every disposition. Its automated review is
+November 2026 battletome. `aos4-maintenance.md` has every disposition. Its automated review was
 complete:
 
 | Measure | Result |
