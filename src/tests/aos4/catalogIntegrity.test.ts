@@ -101,7 +101,7 @@ const certifiedRuntime = JSON.parse(
 
 const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-11b.json')
 const identityRegistry = readJson<IdentityRegistry>('identities', 'corpus.json')
-const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-11b-summary.json')
+const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-12-summary.json')
 const officialBattleProfiles = readJson<OfficialBattleProfileReport>(
   'catalog',
   'official-battle-profiles.json'
@@ -127,7 +127,9 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
     // corpus 2026-12-11b (#1757): the 2026-12-09 Wahapedia Seraphon battletome adds the Envoys of Tepok
     // and Starborne Warhost Armies of Renown (30 entities), drops 54 previous-battletome entities, and
     // keeps Interpret the Great Plan from the page's prose; Reptilian Cunning and Beastmaster stay (12,373).
-    expect(AOS4_CATALOG.entities).toHaveLength(12_373)
+    // corpus 2026-12-12: owner-directed print precedence (printed Battletome: Seraphon page 66) adds Chosen
+    // Hunter and retires Reptilian Cunning and Beastmaster (12,372).
+    expect(AOS4_CATALOG.entities).toHaveLength(12_372)
     expect(AOS4_SOURCE_RECORD_INDEXES.size).toBe(AOS4_CATALOG.entities.length)
     // Every kind, not only the 5,121 abilities a reminder cites: an ability-keyed table could not
     // back the provenance guarantee for the other 6,429.
@@ -169,8 +171,8 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
 
   // corpus 2026-11-24 (#1757): 12,297 -> 12,298 entities. corpus 2026-12-07 (#1757): 12,349. corpus 2026-12-08 (#2123): 12,353.
   // corpus 2026-12-08b (#2126): 12,390. corpus 2026-12-11 (#1757): 12,394.
-  // corpus 2026-12-11b (#1757): 12,373.
-  it('reports no missing provenance for any of the 12,373 entities', () => {
+  // corpus 2026-12-11b (#1757): 12,373. Corpus 2026-12-12: 12,372.
+  it('reports no missing provenance for any of the 12,372 entities', () => {
     const provenance = validateCatalog(AOS4_FULL_CATALOG).filter(
       issue => issue.code === 'missing-entity-provenance'
     )
@@ -182,7 +184,7 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
         ...AOS4_FULL_CATALOG,
         entities: AOS4_FULL_CATALOG.entities.map(entity => ({ ...entity, sourceRefs: [] })),
       }).filter(issue => issue.code === 'missing-entity-provenance')
-    ).toHaveLength(12_373)
+    ).toHaveLength(12_372)
   })
 })
 
@@ -237,18 +239,18 @@ describe('AoS 4 catalog generation integrity', () => {
         // kept Seraphon export rows (Reptilian Cunning, Beastmaster) 2 more.
         warscrolls: 1378,
         battleProfiles: 1059,
-        abilities: 5563,
+        abilities: 5562,
         weapons: 2368,
         sourceArtifacts: 250,
-        sourceRecords: 21524,
-        ignoredSourceRecords: 21657,
+        sourceRecords: 21522,
+        ignoredSourceRecords: 21658,
       },
       integrity: {
-        consumedSourceRecords: 21516,
+        consumedSourceRecords: 21515,
         issues: [],
         supersededSourceRecords: {
-          count: 21649,
-          checksum: 'feef143562f3cb81b506cc071f62325d4fbd2cc8dbb75eeef0ffbe5475cc0187',
+          count: 21651,
+          checksum: '3a2ebb3da9739a7f840c198c841291960840a4eba56083a96432de53ebeb883a',
         },
       },
     })
@@ -263,12 +265,12 @@ describe('AoS 4 catalog generation integrity', () => {
     const sourceBlocked: string[] = []
     // corpus 2026-12-11b (#1757): two more, each a duplicate or withheld card on a current page: the
     // General's Handbook 2026-27 reprint of the official Scorched Earth card, and the Seraphon Chosen
-    // Hunter trait no official list names (#2126 rule).
+    // Hunter trait no official list names (#2126 rule). Corpus 2026-12-12 ships Chosen Hunter under the
+    // owner-directed print precedence (printed Battletome: Seraphon page 66), so only the card remains.
     const withheld = [
       'source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2026-27%2F%23rules-ability%3AScorched-Earth%3Aability%3A1',
-      'source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Ffactions%2Fseraphon%2F%23faction-ability%3ACelestial-Disciplines%3Aability%3A1',
     ]
-    expect(report.integrity.dispositions).toHaveLength(8)
+    expect(report.integrity.dispositions).toHaveLength(7)
     report.integrity.dispositions.forEach(disposition => {
       expect(disposition.status).toBe('ignored')
       if (withheld.includes(disposition.sourceRecordId)) {
@@ -510,18 +512,10 @@ describe('AoS 4 catalog generation integrity', () => {
   })
 
   it('does not allow superseded bulk rule rows into the live catalog', () => {
-    // corpus 2026-12-11b (#1757): the two reviewed Seraphon export rows the page no longer prints are
-    // the only faction-ability rows kept (Reptilian Cunning, Beastmaster; owner decision 2026-12-11).
-    const retainedRows = [
-      'source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A3',
-      'source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A4',
-    ]
-    const allowedBulkFiles = new Set([
-      'Factions.csv',
-      'Faction_abilities.csv',
-      'Last_update.csv',
-      'Source.csv',
-    ])
+    // corpus 2026-12-11b (#1757) kept two Seraphon export rows (Reptilian Cunning, Beastmaster); corpus
+    // 2026-12-12 supersedes them under the owner-directed print precedence, so no faction-ability row is live.
+    const retainedRows: string[] = []
+    const allowedBulkFiles = new Set(['Factions.csv', 'Last_update.csv', 'Source.csv'])
     expect(
       AOS4_FULL_CATALOG.sourceRecords
         .filter(record => record.id.startsWith('source-record:wahapedia:Faction_abilities.csv'))

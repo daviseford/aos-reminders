@@ -172,11 +172,11 @@ occurrence, Legends, Spearhead, General's Handbook 2026-27 (`Scourge of Aqshy`).
 
 ## Evidence on Hand
 
-- **The accepted corpus** `aos4-corpus-2026-12-11b`: 29 decoded source factions (28 playable armies,
+- **The accepted corpus** `aos4-corpus-2026-12-12`: 29 decoded source factions (28 playable armies,
   Khazalite Holds with its battletome rules from the Wahapedia Khazalite Holds pages, plus the
   Endless Spells container), 1,378 warscrolls (4 of them profile-only: White Dwarf Legends units,
   selectable with official points, no rules text), 1,059 battle
-  profiles, 5,563 abilities, 2,368 weapons, 1,658 content groups, and 21,524 live source records. Checked in under
+  profiles, 5,562 abilities, 2,368 weapons, 1,658 content groups, and 21,522 live source records. Checked in under
   `src/aos4/generated/corpus/`.
 - **A beta certification** binding that corpus to a complete machine review — 90,506 results across
   45,253 source/generated pairs, zero live findings, zero `cannot-verify` outcomes. Verifiable
