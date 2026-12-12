@@ -1768,7 +1768,22 @@ export const loadAcceptedCorpusSourceData = async (
           }
           return [entry.sourceRecordId, entry.retainedInclusions!.map(value => value.name)]
         })
-    )
+    ),
+    (review.currentWahapediaHtml?.retainedExportFactionAbilities ?? []).map(entry => {
+      const official = new Set<string>(
+        review.officialDocuments.flatMap(document => document.sourceRecords.map(record => record.id))
+      )
+      if (
+        !entry.reason.trim() ||
+        !entry.officialSourceRecordIds.length ||
+        entry.officialSourceRecordIds.some(id => !official.has(id))
+      ) {
+        throw new Error(
+          `Retained export faction ability ${entry.sourceRecordId} needs a reason and official evidence`
+        )
+      }
+      return entry
+    })
   )
   // A faction known first from its official Spearhead pack must exist before community sources
   // that supply its matched-play rules can resolve it (#1757).

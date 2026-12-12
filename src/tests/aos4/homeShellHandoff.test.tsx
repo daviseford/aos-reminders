@@ -420,7 +420,7 @@ describe('the handoff from the Home shell to the catalog-bound half', () => {
 
   it('shows no Army of Renown row before or after, for a faction that has none', async () => {
     const { armyOfRenownRow, landTheCatalog, renderHome, storage } = fixture
-    storage.setItem(AOS4_ARMY_STORAGE_KEY, storedArmy(rowNamed('Seraphon').id, 'Seraphon'))
+    storage.setItem(AOS4_ARMY_STORAGE_KEY, storedArmy(rowNamed('Beasts of Chaos').id, 'Beasts of Chaos'))
 
     await renderHome()
     expect(armyOfRenownRow()).toBeNull()
@@ -571,14 +571,14 @@ describe('the handoff from the Home shell to the catalog-bound half', () => {
     expect(armyOfRenownRow()!.querySelector('[class*="singleValue"]')?.textContent).toBe(armyOfRenown)
     expect(storedDocument()?.explicitSelectionIds.length).toBeGreaterThan(1)
 
-    await pick('Faction', 'Seraphon')
-    expect(selectedFactionName()).toBe('Seraphon')
-    // Seraphon has none, so the row goes with the faction rather than lingering empty.
+    await pick('Faction', 'Beasts of Chaos')
+    expect(selectedFactionName()).toBe('Beasts of Chaos')
+    // Beasts of Chaos has none, so the row goes with the faction rather than lingering empty.
     expect(armyOfRenownRow()).toBeNull()
-    expect(storedDocument()?.explicitSelectionIds).toEqual([rowNamed('Seraphon').id])
+    expect(storedDocument()?.explicitSelectionIds).toEqual([rowNamed('Beasts of Chaos').id])
 
     await togglePlayMode()
-    expect(container.querySelector('h2')?.textContent).toBe('Seraphon')
+    expect(container.querySelector('h2')?.textContent).toBe('Beasts of Chaos')
   })
 
   /*

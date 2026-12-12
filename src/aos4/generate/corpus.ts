@@ -630,6 +630,18 @@ export interface CorpusReview {
      * 2026-11-19, #1757): each binds to the reviewed dataset faction id the corpus already uses.
      */
     factionsWithoutExport?: Array<{ name: string; factionId: string; reason: string }>
+    /**
+     * Current-export faction-ability rows kept although their faction page replaces the export: the
+     * page no longer prints them but the official Battle Profiles still list them (Seraphon Reptilian
+     * Cunning and Beastmaster, owner decision 2026-12-11, #1757). Each joins one group of the page.
+     */
+    retainedExportFactionAbilities?: Array<{
+      sourceRecordId: string
+      pageUrl: string
+      groupExternalId: string
+      officialSourceRecordIds: string[]
+      reason: string
+    }>
     reconciliation?: {
       checksum: string
       expectedPages: number

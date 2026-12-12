@@ -177,6 +177,17 @@ describe('official naming-discrepancy ledger', () => {
           recordedAt: '2026-11-19',
         })
       ),
+      // corpus 2026-12-11b (#1757): the Wahapedia battletome page prints two formations as "Warhost".
+      ...['Shadowstrike', 'Thunderquake'].map(formation =>
+        expect.objectContaining({
+          faction: 'Seraphon',
+          context: 'standard',
+          officialName: `${formation} Starhost`,
+          runtimeName: `${formation} Warhost`,
+          reason: expect.stringContaining('#1851'),
+          recordedAt: '2026-12-11',
+        })
+      ),
     ])
   })
 
@@ -321,11 +332,14 @@ describe('official-profile sweep', () => {
     // prints 19 roster options; the new battletome picks no accepted source prints stay unmatched,
     // named by the Seraphon unavailable-rules notice (owner decision 2026-11-26).
     // corpus 2026-12-08b (#2126): the pinned community catalogue prints all five of those picks.
+    // corpus 2026-12-11b (#1757): the Wahapedia battletome page replaces it. The page prints neither
+    // Reptilian Cunning nor Beastmaster; both keep their shipped rules from the current export (owner
+    // decision 2026-12-11), and the two "Warhost" formation names match through reviewed discrepancies.
     expect(result).toMatchObject({
       rosterOptionRecords: 581,
       comparedRosterOptions: 543,
-      matchedByName: 527,
-      matchedByReviewedDiscrepancy: 4,
+      matchedByName: 525,
+      matchedByReviewedDiscrepancy: 6,
     })
     const byName = (left: { name?: string }, right: { name?: string }) =>
       (left.name ?? '').localeCompare(right.name ?? '')

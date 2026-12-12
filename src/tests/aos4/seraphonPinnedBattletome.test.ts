@@ -1,23 +1,25 @@
 import { readFileSync } from 'node:fs'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
-import { ACCEPTED_REVIEW_PATH } from '../../aos4/data/acceptedRevision'
+import { ACCEPTED_MANIFEST_PATH, ACCEPTED_REVIEW_PATH } from '../../aos4/data/acceptedRevision'
 import type { Ability, CanonicalId, ContentGroup, Faction, Warscroll } from '../../aos4/domain'
-import { AOS4_CATALOG, AOS4_DEFAULT_RULES_CONTEXT_ID, loadAos4SourceData } from '../../aos4/generated'
+import { AOS4_CATALOG, AOS4_DEFAULT_RULES_CONTEXT_ID } from '../../aos4/generated'
 import { createAos4ArmyDocument } from '../../aos4/state'
-import {
-  createAos4BuilderViewModel,
-  createAos4ReminderSourceLinkResolver,
-  createAos4ReminderViewModel,
-} from '../../aos4/view'
+import { createAos4BuilderViewModel, createAos4ReminderViewModel } from '../../aos4/view'
+import { resolveSelection } from '../../aos4/select'
 import { AOS4_FULL_CATALOG } from '../support/aos4FullCatalog'
 
-/** Corpus 2026-12-08b (#2126): Battletome: Seraphon from one approved, pinned community catalogue. */
+/**
+ * Corpus 2026-12-08b (#2126) shipped Battletome: Seraphon from one approved, pinned community
+ * catalogue. Corpus 2026-12-11b (#1757) meets that source's verification condition: the 2026-12-09
+ * Wahapedia Seraphon pages print the battletome, so they replace it, and every id a saved army holds
+ * for a rule the pages still print stays the same.
+ */
 const review = JSON.parse(readFileSync(path.join(process.cwd(), ACCEPTED_REVIEW_PATH), 'utf8'))
+const manifest = JSON.parse(readFileSync(path.join(process.cwd(), ACCEPTED_MANIFEST_PATH), 'utf8'))
 const current = AOS4_CATALOG.rulesContexts.find(
   context => context.mode === 'standard' && context.status === 'current'
 )!.id
-const historical = AOS4_CATALOG.rulesContexts.find(context => context.status === 'historical')!.id
 const byId = new Map(AOS4_CATALOG.entities.map(entity => [entity.id, entity]))
 const seraphon = AOS4_CATALOG.entities.find(
   (entity): entity is Faction => entity.kind === 'faction' && entity.name === 'Seraphon'
@@ -45,46 +47,64 @@ const reminderNames = (...ids: CanonicalId[]) =>
   createAos4ReminderViewModel(AOS4_CATALOG, army(...ids)).map(reminder => reminder.name)
 
 const PRAYERS = 'content-group:7cbffff8-314f-548e-a17f-ebb4bb506de6' as CanonicalId
-const OLD_SPEED_OF_HUANCHI = 'SPEED OF HUANCHI'
+/** The previous battletome's Speed of Huanchi spell, historical until this corpus. */
+const OLD_SPEED_OF_HUANCHI = 'ability:0078df14-c3f5-53c5-a93f-3fc40aa84392' as CanonicalId
+const SERAPHON_PAGES =
+  /^source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia\.ru%2Faos4%2Ffactions%2Fseraphon%2F/
 
-describe('Battletome: Seraphon from the pinned community catalogue (#2126)', () => {
-  it('accepts exactly one community repository, commit and faction', () => {
-    const sources = review.communityWarscrollSources as Array<Record<string, string>>
-    expect(new Set(sources.map(source => `${source.repository}@${source.commit}:${source.faction}`))).toEqual(
-      new Set(['opengameproject/aos-data@3a8843cce23540eb79f9323b93c46b870e9ee84a:Seraphon'])
-    )
-    expect(sources).toHaveLength(3)
+describe('Battletome: Seraphon from the 2026-12-09 Wahapedia pages (#1757, #2126)', () => {
+  it('retires the pinned community catalogue the pages replace', () => {
+    expect(review.communityWarscrollSources).toEqual([])
+    expect(
+      (manifest.artifacts as Array<{ requestUrl: string }>).filter(artifact =>
+        artifact.requestUrl.includes('opengameproject/aos-data')
+      )
+    ).toEqual([])
+    expect(
+      AOS4_FULL_CATALOG.entities.filter(entity =>
+        entity.sourceRefs.some(reference => reference.sourceRecordId.startsWith('source-record:bsdata:'))
+      )
+    ).toEqual([])
   })
 
-  it('ships all three prayers, with Bite of Chotec still official', async () => {
+  it('ships all three prayers from the faction page, keeping their ids', () => {
     const prayers = includes(PRAYERS) as Ability[]
-    expect(prayers.map(prayer => [prayer.name, prayer.cost, prayer.keywords]).sort()).toEqual([
-      ['Bite of Chotec', { kind: 'prayer', value: 4 }, ['PRAYER', 'UNLIMITED']],
-      ['Speed of Huanchi', { kind: 'prayer', value: 4 }, ['PRAYER']],
-      ['Teachings of Tepok', { kind: 'prayer', value: 3 }, ['PRAYER']],
+    expect(prayers.map(prayer => [prayer.id, prayer.name, prayer.cost, prayer.keywords]).sort()).toEqual([
+      [
+        'ability:688f08cd-8eaa-5c3b-a462-4d6d20689fdb',
+        'TEACHINGS OF TEPOK',
+        { kind: 'prayer', value: 3 },
+        ['PRAYER'],
+      ],
+      [
+        'ability:69456d52-47ba-59ca-a147-436983b95822',
+        'SPEED OF HUANCHI',
+        { kind: 'prayer', value: 4 },
+        ['PRAYER'],
+      ],
+      [
+        'ability:9d43c931-b32c-574d-a56a-5466733b96a9',
+        'BITE OF CHOTEC',
+        { kind: 'prayer', value: 4 },
+        ['PRAYER', 'UNLIMITED'],
+      ],
     ])
     const text = (name: string) => JSON.stringify(prayers.find(prayer => prayer.name === name)!.text)
-    expect(text('Speed of Huanchi')).toContain('visible friendly SKINK unit')
-    expect(text('Speed of Huanchi')).toContain('If the chanting roll was 7+, the target can move 8')
-    expect(text('Teachings of Tepok')).toContain('ignore the effect of Charge (+1 Damage)')
-
-    const links = createAos4ReminderSourceLinkResolver(await loadAos4SourceData())
-    const reminders = createAos4ReminderViewModel(AOS4_CATALOG, army(PRAYERS))
-    const official = (name: string) =>
-      links(reminders.find(reminder => reminder.name === name)!).some(link =>
-        link.href?.includes('/articles/kdqixspm/')
-      )
-    expect(official('Bite of Chotec')).toBe(true)
-    expect(official('Speed of Huanchi')).toBe(false)
+    expect(text('SPEED OF HUANCHI')).toContain('visible friendly SKINK unit')
+    expect(text('SPEED OF HUANCHI')).toContain('If the chanting roll was 7+, the target can move 8')
+    expect(text('TEACHINGS OF TEPOK')).toContain('ignore the effect of Charge (+1 Damage)')
+    prayers.forEach(prayer =>
+      expect(
+        AOS4_FULL_CATALOG.entities
+          .find(entity => entity.id === prayer.id)!
+          .sourceRefs.every(reference => SERAPHON_PAGES.test(reference.sourceRecordId))
+      ).toBe(true)
+    )
   })
 
   it('never reuses the old Speed of Huanchi spell for the new prayer', () => {
-    const old = AOS4_CATALOG.entities.find(
-      (entity): entity is Ability => entity.kind === 'ability' && entity.name === OLD_SPEED_OF_HUANCHI
-    )!
-    expect(old.rulesContextIds).toEqual([historical])
-    expect(old.keywords).toContain('SPELL')
-    expect(includes(PRAYERS).map(entity => entity.id)).not.toContain(old.id)
+    expect(byId.has(OLD_SPEED_OF_HUANCHI as never)).toBe(false)
+    expect(includes(PRAYERS).map(entity => entity.id)).not.toContain(OLD_SPEED_OF_HUANCHI)
   })
 
   it.each([
@@ -101,13 +121,29 @@ describe('Battletome: Seraphon from the pinned community catalogue (#2126)', () 
   it('replaces the whole asterism framework at once', () => {
     const names = reminderNames()
     expect(names).toEqual(
-      expect.arrayContaining(['Will of the Old Ones', 'Heed the Stars', 'Coils of Sotek', 'Eye of Tepok'])
+      expect.arrayContaining(['WILL OF THE OLD ONES', 'HEED THE STARS', 'COILS OF SOTEK', 'EYE OF TEPOK'])
     )
     expect(names).not.toContain('THE GREAT PLAN')
     expect(names).not.toContain('FURTHER THE GREAT PLAN')
   })
 
-  it('keeps official option names and withholds the trait no official list names', () => {
+  it('keeps Interpret the Great Plan, read from the page prose, under its id', () => {
+    const plan = byId.get('ability:ef3a437b-6013-50ab-ac67-63e1488eb0c8' as CanonicalId) as Ability
+    expect(plan.name).toBe('Interpret the Great Plan')
+    expect(JSON.stringify(plan.text)).toContain('Protect the Realmshaper')
+    expect(JSON.stringify(plan.text)).not.toMatch(/following abilities|not an ability/)
+    expect(
+      AOS4_CATALOG.relationships.some(
+        relationship =>
+          relationship.kind === 'includes' &&
+          relationship.from === ('content-group:5d3b9d48-5503-5b37-bbc4-562de65e0c84' as CanonicalId) &&
+          relationship.to === plan.id
+      )
+    ).toBe(true)
+    expect(reminderNames()).toContain('Interpret the Great Plan')
+  })
+
+  it('keeps the formation ids under the page names and withholds the trait no official list names', () => {
     const offered = AOS4_CATALOG.relationships
       .filter(
         relationship =>
@@ -115,37 +151,72 @@ describe('Battletome: Seraphon from the pinned community catalogue (#2126)', () 
           relationship.from === seraphon.id &&
           relationship.rulesContextIds?.includes(current)
       )
-      .map(relationship => byId.get(relationship.to)!.name)
-    const formations = offered.filter(name => /(Warhost|Starhost)$/.test(name)).sort()
-    expect(formations).toEqual([
-      'Brightfang Warhost',
-      'Shadowstrike Starhost',
-      'Swiftfeather Warhost',
-      'Thunderquake Starhost',
-    ])
-    expect(offered.filter(name => name === 'Celestial Disciplines')).toHaveLength(1)
-    const traits = AOS4_CATALOG.entities.find(
-      (entity): entity is ContentGroup =>
-        entity.kind === 'content-group' && entity.name === 'Celestial Disciplines'
-    )!
+      .map(relationship => byId.get(relationship.to)!)
+    // Battle Profiles - Seraphon names two of these "Starhost"; the naming-discrepancy ledger and the
+    // import label aliases carry that difference.
     expect(
-      includes(traits.id)
-        .map(entity => entity.name.toUpperCase())
+      offered
+        .filter(entity => /(Warhost|Starhost)$/.test(entity.name) && entity.kind === 'content-group')
+        .filter(entity => (entity as ContentGroup).groupType === 'battle-formation')
+        .map(entity => [entity.name, entity.id])
+        .sort()
+    ).toEqual([
+      ['Brightfang Warhost', 'content-group:f559f712-1dcc-5f59-9385-32aa8639ad36'],
+      ['Shadowstrike Warhost', 'content-group:8e7b7de7-ef5a-5d5c-8c65-b5440af9a8f4'],
+      ['Swiftfeather Warhost', 'content-group:6164477c-8d84-55f0-a7ec-ba51d6278e84'],
+      ['Thunderquake Warhost', 'content-group:3fbd19bd-e04c-551f-a7f2-ca135fa89f96'],
+    ])
+    const traits = offered.filter(entity => entity.name === 'Celestial Disciplines')
+    expect(traits).toHaveLength(1)
+    expect(
+      includes(traits[0].id)
+        .map(entity => entity.name)
         .sort()
     ).toEqual(['ARCANE RECEPTIVITY', 'BEASTMASTER', 'BEING OF THE STARS', 'REPTILIAN CUNNING'])
+    // The two traits the page no longer prints keep their ids and shipped text from the current export.
+    expect(
+      includes(traits[0].id)
+        .filter(entity => /^(BEASTMASTER|REPTILIAN CUNNING)$/.test(entity.name))
+        .map(entity => [
+          entity.id,
+          AOS4_FULL_CATALOG.entities
+            .find(candidate => candidate.id === entity.id)!
+            .sourceRefs.map(reference => reference.sourceRecordId),
+        ])
+        .sort()
+    ).toEqual([
+      [
+        'ability:41e407cd-cdae-5456-b9d6-244382be9840',
+        ['source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A4'],
+      ],
+      [
+        'ability:ca707a07-7e76-5ebb-8761-fc1a641e7113',
+        ['source-record:wahapedia:Faction_abilities.csv%3ASN%3A000000721%3A000002402%3A3'],
+      ],
+    ])
   })
 
-  it('keeps saved picks: same-named options follow the new rules, dropped ones stay readable', () => {
+  it('keeps saved picks: same-named options follow the new rules, dropped ones report as missing', () => {
     const shadowstrike = 'content-group:8e7b7de7-ef5a-5d5c-8c65-b5440af9a8f4' as CanonicalId
-    expect(reminderNames(shadowstrike)).toContain('Stealthy Stalkers')
+    expect(reminderNames(shadowstrike)).toContain('STEALTHY STALKERS')
     expect(reminderNames(shadowstrike)).not.toContain('NIMBLE AND QUICK')
-    const eternal = AOS4_CATALOG.entities.find(
-      entity => entity.kind === 'content-group' && entity.name === 'Eternal Starhost'
-    )!
-    expect(eternal.rulesContextIds).toEqual([historical])
     // Ids a saved army may hold from the previous corpus.
     expect(unit('Lord Kroak').id).toBe('warscroll:c80edd91-a5d8-5a8c-a88f-dd36fe17d16a')
     expect(unit('Hunters of Huanchi').id).toBe('warscroll:c25199ad-54c5-5778-8a87-431746d1d725')
+    // Saurus Oldblood and the Eternal Starhost: no accepted source prints them any more.
+    const dropped = [
+      'warscroll:4c4eb41c-0995-5f0c-847d-17ea9a9a75fc',
+      'content-group:2ead6601-2606-5244-9f6a-cb80882d6eec',
+    ] as string[] as CanonicalId[]
+    const selection = resolveSelection(AOS4_CATALOG, {
+      explicitIds: [seraphon.id, ...dropped],
+      rulesContextId: AOS4_DEFAULT_RULES_CONTEXT_ID,
+    })
+    expect(selection.diagnostics.map(diagnostic => diagnostic.code)).toEqual([
+      'missing-explicit-selection',
+      'missing-explicit-selection',
+    ])
+    expect(reminderNames(...dropped).length).toBeGreaterThan(0)
   })
 
   it('reads both official sizes of a rider unit from the one catalogue entry', () => {
@@ -162,21 +233,13 @@ describe('Battletome: Seraphon from the pinned community catalogue (#2126)', () 
     })
   })
 
-  it('leaves seasonal, Spearhead and Legends Seraphon content on its own sources', () => {
-    const communityBacked = AOS4_FULL_CATALOG.entities.filter(
-      entity =>
-        entity.kind !== 'publication' &&
-        entity.sourceRefs.some(reference => reference.sourceRecordId.startsWith('source-record:bsdata:'))
-    )
-    expect(communityBacked.length).toBeGreaterThan(0)
-    communityBacked.forEach(entity => expect(entity.rulesContextIds).toContain(current))
-  })
-
-  it('tells players what is provisional and what is missing', () => {
+  it('tells players what is missing and what is no longer available', () => {
     const notice = createAos4BuilderViewModel(AOS4_CATALOG, army()).rulesNotice!.affected.join('\n')
-    expect(notice).toContain('community transcription')
-    expect(notice).toContain('Armies of Renown')
     expect(notice).toContain('Chosen Hunter')
-    expect(notice).not.toContain('only Bite of Chotec')
+    expect(notice).toContain('Reptilian Cunning and Beastmaster')
+    expect(notice).toContain('keep their previous rules')
+    expect(notice).not.toMatch(/full battletome|rest of the battletome/i)
+    expect(notice).toContain('Saurus Oldblood')
+    expect(notice).not.toContain('community transcription')
   })
 })

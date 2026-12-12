@@ -1039,29 +1039,80 @@ export const parseWahapediaFactionHtml = (input: WahapediaHtmlInput): WahapediaH
       // preamble; a reworded introducer would surface as a new prose record and fail the reviewed counts.
       if (!name || !text || /\buse (?:the )?[^.:]*\babilit(?:y|ies)\s*[.:]?$/i.test(text)) return
       prose += 1
-      const value = {
-        line: prose,
-        name,
-        descriptionHtml: repairMojibake(body.innerHTML.trim()),
-        conditionHtml: '',
-        keywordsHtml: '',
-        abilityType: '',
-        abilityPhase: '',
-        isReaction: false,
-        pointsType: '',
-        points: '',
-        prose: true as const,
-      }
-      groupsWithAbilities.add(group)
-      const externalId = `${group.externalId}:prose:${prose}`
-      abilities.push({
-        ...value,
-        externalId,
-        groupExternalId: group.externalId,
-        context: group.context,
-        meta: recordMeta(input, `faction-ability:${externalId}`, value),
-      })
+      pushProse(group, prose, name, body)
     })
+  }
+
+  const pushProse = (group: WahapediaHtmlFactionGroupRecord, line: number, name: string, body: Element) => {
+    const value = {
+      line,
+      name,
+      descriptionHtml: repairMojibake(body.innerHTML.trim()),
+      conditionHtml: '',
+      keywordsHtml: '',
+      abilityType: '',
+      abilityPhase: '',
+      isReaction: false,
+      pointsType: '',
+      points: '',
+      prose: true as const,
+    }
+    groupsWithAbilities.add(group)
+    const externalId = `${group.externalId}:prose:${line}`
+    abilities.push({
+      ...value,
+      externalId,
+      groupExternalId: group.externalId,
+      context: group.context,
+      meta: recordMeta(input, `faction-ability:${externalId}`, value),
+    })
+  }
+
+  // A battletome root's own Battle Traits heading is an `h2` whose army-composition rules print as
+  // `.hi_custom` prose, ending at the first ability card (Seraphon, Interpret the Great Plan, December
+  // 2026). The page closes the block with its own introducer for the cards that follow
+  // ("… armies can use the following abilities. Note that …"); that sentence is the cards', not the rule's.
+  const addRootProseBattleTraits = (heading: Element, group: WahapediaHtmlFactionGroupRecord) => {
+    const following = (element: Element) =>
+      heading.compareDocumentPosition(element) & document.defaultView!.Node.DOCUMENT_POSITION_FOLLOWING
+    const boundaries = Array.from(document.querySelectorAll('h2, h3, .hi_custom, table'))
+      .filter(element => !element.matches('table') || element.querySelector('.abHeader'))
+      .filter(following)
+    const end = boundaries.find(element => !element.matches('.hi_custom'))
+    let prose = 0
+    boundaries
+      .filter(element => element.matches('.hi_custom'))
+      .filter(
+        title =>
+          !end || title.compareDocumentPosition(end) & document.defaultView!.Node.DOCUMENT_POSITION_FOLLOWING
+      )
+      .forEach(title => {
+        const range = document.createRange()
+        range.setStartAfter(title)
+        const next = boundaries.find(
+          element =>
+            element !== title &&
+            title.compareDocumentPosition(element) & document.defaultView!.Node.DOCUMENT_POSITION_FOLLOWING
+        )
+        if (next) range.setEndBefore(next)
+        else range.setEndAfter(document.body.lastChild ?? title)
+        const body = document.createElement('div')
+        body.append(range.cloneContents())
+        body.querySelectorAll('a[name], .ShowFluff').forEach(element => element.remove())
+        const segments = body.innerHTML.split(/<br\s*\/?>/i)
+        const textOf = (segment: string) => segment.replace(/<[^>]+>/g, '').trim()
+        const last = segments.findLastIndex(segment => textOf(segment))
+        if (last >= 0 && /\barmies can use the following abilit/i.test(textOf(segments[last]))) {
+          body.innerHTML = segments
+            .slice(0, last)
+            .join('<br>')
+            .replace(/(?:<br\s*\/?>\s*)+$/i, '')
+        }
+        const name = normalizedText(title)
+        if (!name || !normalizedText(body)) return
+        prose += 1
+        pushProse(group, prose, name, body)
+      })
   }
 
   for (const node of Array.from(document.querySelectorAll('h1, h2, h3, .abHeader:not(.abKeywordsBody)'))) {
@@ -1100,6 +1151,7 @@ export const parseWahapediaFactionHtml = (input: WahapediaHtmlInput): WahapediaH
       typeGroup = addGroup(node)
       subgroup = undefined
       skipSubgroup = false
+      if (typeGroup && /^Battle Traits$/i.test(text)) addRootProseBattleTraits(node, typeGroup)
       continue
     }
     if (!inFactionRules || excludedSection) continue

@@ -8,7 +8,12 @@ import {
   createAos4ReminderViewModel,
 } from '../../aos4/view'
 
-/** Corpus 2026-12-08 (#2123): the one Prayers to the Old Ones prayer an official article prints. */
+/**
+ * Corpus 2026-12-08 (#2123): the one Prayers to the Old Ones prayer an official article prints.
+ * corpus 2026-12-11b (#1757): the 2026-12-09 Wahapedia Seraphon page prints the whole lore with the
+ * same Bite of Chotec text, so the page record is now the source (same ids); the article stays pinned
+ * as evidence.
+ */
 const LORE = 'content-group:7cbffff8-314f-548e-a17f-ebb4bb506de6' as CanonicalId
 const PRAYER = 'ability:9d43c931-b32c-574d-a56a-5466733b96a9' as CanonicalId
 const faction = (name: string) =>
@@ -37,25 +42,25 @@ describe('Seraphon Prayers to the Old Ones (#2123)', () => {
     )
     expect(included.map(relationship => relationship.to)).toContain(PRAYER)
     expect(AOS4_CATALOG.entities.find(entity => entity.id === PRAYER)).toMatchObject({
-      name: 'Bite of Chotec',
+      name: 'BITE OF CHOTEC',
       cost: { kind: 'prayer', value: 4 },
       keywords: ['PRAYER', 'UNLIMITED'],
       timings: [{ perspective: 'your', window: { kind: 'turn-phase', phase: 'hero' } }],
     })
   })
 
-  it('adds one reminder, only when picked, that links the official article', async () => {
+  it('adds one reminder, only when picked, that links its source page', async () => {
     const prayers = (...ids: CanonicalId[]) =>
       createAos4ReminderViewModel(AOS4_CATALOG, army('Seraphon', ...ids)).filter(reminder =>
-        JSON.stringify(reminder).includes('Bite of Chotec')
+        JSON.stringify(reminder).includes('BITE OF CHOTEC')
       )
     expect(prayers()).toEqual([])
     const [prayer, ...rest] = prayers(LORE)
     expect(rest).toEqual([])
     expect(createAos4ReminderSourceLinkResolver(await loadAos4SourceData())(prayer)).toEqual([
       expect.objectContaining({
-        official: true,
-        href: 'https://www.warhammer-community.com/en-gb/articles/kdqixspm/enact-the-great-plan-with-new-seraphon-army-rules/',
+        official: false,
+        href: 'https://wahapedia.ru/aos4/factions/seraphon/',
       }),
     ])
   })

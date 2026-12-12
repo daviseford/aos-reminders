@@ -32,6 +32,22 @@
       "runtimeName": "Blood Blesssings of Khorne",
       "reason": "The November 2026 Battle Profiles (9665dfb2…) names the Blades of Khorne prayer lore 'Blood Blessings of Khorne' (page 27) row while the accepted Wahapedia record is 'Blood Blesssings of Khorne' (a triple-s spelling on the faction page). The row was first extracted in corpus 2026-11-19, when the extractor began reading enhancement tables printed beside unit tables; a real GW-vs-Wahapedia wording difference preserved per issue #1851, not a runtime gap (#1757).",
       "recordedAt": "2026-11-19"
+    },
+    {
+      "faction": "Seraphon",
+      "context": "standard",
+      "officialName": "Shadowstrike Starhost",
+      "runtimeName": "Shadowstrike Warhost",
+      "reason": "The Battle Profiles - Seraphon document (c813ecc4…, page 2, ‘Battletome: Seraphon’) names the battle formation ‘Shadowstrike Starhost’ while the 2026-12-09 Wahapedia Seraphon page, now the accepted source for the battletome, prints ‘Shadowstrike Warhost’. The formation keeps its existing canonical id; a real GW-vs-Wahapedia wording difference preserved per issue #1851, not a runtime gap. Official-app rosters resolve through the import label alias (#1757).",
+      "recordedAt": "2026-12-11"
+    },
+    {
+      "faction": "Seraphon",
+      "context": "standard",
+      "officialName": "Thunderquake Starhost",
+      "runtimeName": "Thunderquake Warhost",
+      "reason": "The Battle Profiles - Seraphon document (c813ecc4…, page 2, ‘Battletome: Seraphon’) names the battle formation ‘Thunderquake Starhost’ while the 2026-12-09 Wahapedia Seraphon page, now the accepted source for the battletome, prints ‘Thunderquake Warhost’. The formation keeps its existing canonical id; a real GW-vs-Wahapedia wording difference preserved per issue #1851, not a runtime gap. Official-app rosters resolve through the import label alias (#1757).",
+      "recordedAt": "2026-12-11"
     }
   ]
 }

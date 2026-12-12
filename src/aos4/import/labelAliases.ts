@@ -158,6 +158,22 @@ export const IMPORT_LABEL_ALIASES: ImportLabelAlias[] = [
       'season because the 2026-27 Scourge of Aqshy lore of the correct name is a different lore ' +
       'and must keep its verbatim match. Remove once the upstream spelling is corrected.',
   },
+  {
+    from: 'Shadowstrike Starhost',
+    to: 'Shadowstrike Warhost',
+    reason:
+      'Provider divergence (#1757): Battle Profiles - Seraphon (page 2) and the official app name ' +
+      'the battle formation "Shadowstrike Starhost", while the accepted Wahapedia battletome page ' +
+      'prints "Shadowstrike Warhost". Same formation, same canonical identity.',
+  },
+  {
+    from: 'Thunderquake Starhost',
+    to: 'Thunderquake Warhost',
+    reason:
+      'Provider divergence (#1757): Battle Profiles - Seraphon (page 2) and the official app name ' +
+      'the battle formation "Thunderquake Starhost", while the accepted Wahapedia battletome page ' +
+      'prints "Thunderquake Warhost". Same formation, same canonical identity.',
+  },
 ]
 
 const aliasIndex = new Map(

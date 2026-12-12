@@ -253,6 +253,31 @@ describe('official universal manifestation cards (#1757)', () => {
     )
   })
 
+  it('supersedes a faction page reprint of the universal artefacts, and fails closed when its cards differ', () => {
+    const reprint = (cardName: string) =>
+      ({
+        ...dataset,
+        factions: [...dataset.factions, { id: 'SE', name: 'Seraphon', meta: meta('seraphon') }],
+        factionAbilitySubtypes: [
+          { id: 'S1', factionId: 'SE', typeId: 'T1', name: 'Sparks of Aqshy', meta: meta('sparks') },
+        ],
+        factionAbilities: [
+          ...dataset.factionAbilities,
+          { factionId: 'SE', subtypeId: 'S1', name: cardName, meta: meta('tinderbox') },
+        ],
+      }) as unknown as WahapediaDataset
+    const merged = mergeOfficialUniversalCards(reprint('TINDERBOX CHARGE'), [{ entry, extraction }])
+    expect(merged.factionAbilitySubtypes.map(row => row.factionId)).toEqual(['EnS'])
+    expect(merged.factionAbilities.filter(row => row.factionId === 'SE')).toEqual([])
+    expect(merged.supersededMetas?.map(value => value.sourceRecordId)).toEqual([
+      'source-record:wahapedia:sparks',
+      'source-record:wahapedia:tinderbox',
+    ])
+    expect(() => mergeOfficialUniversalCards(reprint('RAGE RUNES'), [{ entry, extraction }])).toThrow(
+      /SE reprints Sparks of Aqshy \(Hero only\) with cards that differ/
+    )
+  })
+
   it('fails closed on a changed extraction', () => {
     expect(() =>
       mergeOfficialUniversalCards(dataset, [{ entry: { ...entry, checksum: '0'.repeat(64) }, extraction }])

@@ -44,6 +44,9 @@ const BATTLETOME_ARMIES_OF_RENOWN: Array<{ faction: string; name: string; legend
   // Battletome: Sons of Behemat (September 2026), classified with the 2026-09-25 page re-pin (#1999).
   { faction: 'Sons of Behemat', name: 'Matriarch’s Mob' },
   { faction: 'Sons of Behemat', name: 'Stomper Tribe' },
+  // Battletome: Seraphon (November 2026), classified with the 2026-12-11b page re-pin (#1757).
+  { faction: 'Seraphon', name: 'Envoys of Tepok' },
+  { faction: 'Seraphon', name: 'Starborne Warhost' },
   { faction: 'Blades of Khorne', name: 'Gorechosen Champions' },
   { faction: 'Blades of Khorne', name: 'The Baleful Lords' },
   { faction: 'Cities of Sigmar', name: 'Allies of the Free Cities' },
@@ -315,9 +318,10 @@ describe('Armies of Renown as a top-level replacing choice', () => {
   })
 
   it('keeps a faction without an Army of Renown untouched', () => {
-    const seraphon = factionByName('Seraphon')
+    // corpus 2026-12-11b (#1757): Seraphon gained two Armies of Renown, so Beasts of Chaos stands in.
+    const beastsOfChaos = factionByName('Beasts of Chaos')
     const selection = resolveSelection(AOS4_CATALOG, {
-      explicitIds: [seraphon.id],
+      explicitIds: [beastsOfChaos.id],
       rulesContextId: standard.id,
     })
     expect(selection.diagnostics).toEqual([])

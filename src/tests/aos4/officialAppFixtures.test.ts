@@ -135,7 +135,9 @@ describe('official app list resolution', () => {
     // corpus 2026-11-17 retires Fyrd of Fyrepeak and Throngankor Alliance (#1757); corpus 2026-11-19
     // (#1757) restores both, adds Valankrom’s War Throng and the Khazalite Holds Saga Axeband Spearhead.
     // corpus 2026-11-25 (#1757) adds the official Claws of Tepok Spearhead.
-    expect(index.containerIds.size).toBe(130)
+    // corpus 2026-12-11b (#1757) adds the Seraphon Envoys of Tepok and Starborne Warhost.
+    expect(containerNames).toEqual(expect.arrayContaining(['Envoys of Tepok', 'Starborne Warhost']))
+    expect(index.containerIds.size).toBe(132)
   })
 
   it('resolves an Army of Renown and the lores nested under it', () => {
