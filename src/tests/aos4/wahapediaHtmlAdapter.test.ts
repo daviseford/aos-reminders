@@ -788,6 +788,44 @@ describe('Wahapedia warscroll HTML decoding', () => {
     )
   })
 
+  it('reads a battletome root Battle Traits rule printed as prose, without the cards’ introducer (#1757)', () => {
+    const faction = input(`
+      <html><body>
+        <h1 class="page_header"><span class="page_header_span">Seraphon</span></h1>
+        <a name="Faction-Rules"></a><h2>Faction Rules</h2><hr>
+        <a name="Battle-Traits"></a><h2 class="outline_header3">Battle Traits</h2>
+        <p class="desc_indent">Seraphon armies can use the following abilities:</p>
+        <div class="Columns2"><div class="BreakInsideAvoid"><div class="hi_custom">Interpret the Great Plan</div>
+          During army composition, you must pick 3 stages.<br><br><b>Destroy the Malefactor:</b> An enemy
+          HERO has been destroyed.<br><br></div><b>Restore the Astromatrix:</b> A unit is near each corner.<br>
+          Seraphon armies can use the following abilities. Note that ‘Interpret the Great Plan’ is not an ability.
+        </div><br>
+        <div class="Columns2"><table><tr><td class="abHeader">Once Per Battle, Deployment Phase</td></tr></table>
+          <div class="abBody"><b>WILL OF THE OLD ONES:</b><b>Effect:</b> Pick 1 asterism.</div></div>
+        <a name="Heroic-Traits"></a><h2>Heroic Traits</h2>
+        <div class="hi_custom">Not a battle trait</div>Elsewhere.
+      </body></html>
+    `)
+    faction.artifact.requestUrl = 'https://wahapedia.ru/aos4/factions/seraphon/'
+    faction.artifact.finalUrl = faction.artifact.requestUrl
+
+    const result = parseWahapediaFactionHtml(faction)
+    expect(result.diagnostics).toEqual([])
+    expect(
+      result.page?.abilities.map(record => [record.externalId, record.name, record.conditionHtml])
+    ).toEqual([
+      ['Battle-Traits:prose:1', 'Interpret the Great Plan', ''],
+      ['Battle-Traits:ability:1', 'WILL OF THE OLD ONES', 'Once Per Battle, Deployment Phase'],
+    ])
+    const plan = result.page!.abilities[0]
+    expect(plan.prose).toBe(true)
+    expect(plan.descriptionHtml).toContain('Destroy the Malefactor')
+    expect(plan.descriptionHtml).toContain('Restore the Astromatrix')
+    expect(plan.descriptionHtml).not.toMatch(
+      /following abilities|not an ability|WILL OF THE OLD ONES|Interpret the/
+    )
+  })
+
   it('decodes universal rules without retaining example-only ability cards', () => {
     const ability = (timing: string, name: string) => `
       <table><tr><td class="abHeader">${timing}</td></tr></table>

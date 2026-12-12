@@ -230,6 +230,41 @@ export const mergeOfficialUniversalCards = (
     })
 
     extraction.artefactGroups.forEach(group => {
+      // Wahapedia reprints the universal artefacts on every faction page (2026-12-09). The official
+      // cards win, so each faction copy is superseded rather than offered a second time (#1757).
+      const base = canonical(group.name.replace(/\s*\([^)]*\)\s*$/, ''))
+      const cards = group.artefacts.map(artefact => canonical(artefact.name)).sort()
+      const reprints = next.factionAbilitySubtypes.filter(
+        subtype => subtype.factionId !== entry.factionId && canonical(subtype.name) === base
+      )
+      const reprintedCards = next.factionAbilities.filter(ability =>
+        reprints.some(subtype => ability.factionId === subtype.factionId && ability.subtypeId === subtype.id)
+      )
+      reprints.forEach(subtype => {
+        const printed = reprintedCards
+          .filter(ability => ability.factionId === subtype.factionId && ability.subtypeId === subtype.id)
+          .map(ability => canonical(ability.name))
+          .sort()
+        if (printed.join('|') !== cards.join('|')) {
+          throw new Error(
+            `${subtype.factionId} reprints ${group.name} with cards that differ from the official group`
+          )
+        }
+      })
+      next = {
+        ...next,
+        factionAbilitySubtypes: next.factionAbilitySubtypes.filter(subtype => !reprints.includes(subtype)),
+        factionAbilities: next.factionAbilities.filter(ability => !reprintedCards.includes(ability)),
+        supersededMetas: Array.from(
+          new Map(
+            [
+              ...(next.supersededMetas ?? []),
+              ...reprints.map(subtype => subtype.meta),
+              ...reprintedCards.map(ability => ability.meta),
+            ].map(value => [value.sourceRecordId, value])
+          ).values()
+        ),
+      }
       // Universal artefacts belong to the seasonal battlepack only (owner decision 2026-12-07, #1757).
       const kinds: WahapediaRecordMeta['rulesContextKinds'] = ['seasonal']
       const typeSection = `${group.section}/type`

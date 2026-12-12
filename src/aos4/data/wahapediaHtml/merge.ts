@@ -298,7 +298,16 @@ export const mergeCurrentWahapediaWarscrollPages = (
    * offering, keyed by the kept source record id (Gotrek Gurnisson's Fyreslayers offer, which a
    * reviewed context override confines to the 2025-26 past season, #1757).
    */
-  retainedRegimentInclusions: ReadonlyMap<string, readonly string[]> = new Map()
+  retainedRegimentInclusions: ReadonlyMap<string, readonly string[]> = new Map(),
+  /**
+   * Current-export faction-ability rows a reviewed exception keeps although their faction page
+   * replaces the export, each joining one group of that page (#1757).
+   */
+  retainedExportFactionAbilities: ReadonlyArray<{
+    sourceRecordId: string
+    pageUrl: string
+    groupExternalId: string
+  }> = []
 ): WahapediaHtmlMergeResult => {
   const usedRetainedInclusions = new Set<string>()
   const duplicateReviewUrls = rulesPageReviews
@@ -890,6 +899,43 @@ export const mergeCurrentWahapediaWarscrollPages = (
       })
     })
 
+  const retainedExportIds = new Set<string>()
+  retainedExportFactionAbilities.forEach(entry => {
+    const record = dataset.factionAbilities.find(
+      candidate => candidate.meta.sourceRecordId === entry.sourceRecordId
+    )
+    const page = factionPages.find(candidate => candidate.sourceUrl === entry.pageUrl)
+    const group = page?.groups.find(candidate => candidate.externalId === entry.groupExternalId)
+    if (!record || !replacedFactionIds.has(record.factionId) || !page || !group) {
+      throw new Error(
+        `Retained export faction ability ${entry.sourceRecordId} needs a replaced export row and the group ` +
+          `${entry.groupExternalId} on ${entry.pageUrl}`
+      )
+    }
+    const groupId = `html-${createHash('sha256').update(`${page.sourceUrl}#${group.externalId}`).digest('hex').slice(0, 16)}`
+    const parent = page.groups.find(candidate => candidate.externalId === group.parentExternalId)
+    const parentId = parent
+      ? `html-${createHash('sha256').update(`${page.sourceUrl}#${parent.externalId}`).digest('hex').slice(0, 16)}`
+      : groupId
+    const siblings = htmlFactionAbilities.filter(ability =>
+      parent ? ability.subtypeId === groupId : ability.typeId === groupId && !ability.subtypeId
+    )
+    if (siblings.some(ability => canonical(ability.name) === canonical(record.name))) {
+      throw new Error(
+        `Retained export faction ability ${record.name} is printed again by ${entry.pageUrl}; drop the exception`
+      )
+    }
+    retainedExportIds.add(entry.sourceRecordId)
+    htmlFactionAbilities.push({
+      ...record,
+      typeId: parentId,
+      typeName: (parent ?? group).name,
+      subtypeId: parent ? groupId : '',
+      subtypeName: parent ? group.name : '',
+      line: String(Math.max(0, ...siblings.map(ability => Number(ability.line))) + 1),
+    })
+  })
+
   const generalRulesPages: NonNullable<WahapediaDataset['generalRulesPages']> = []
   const generalRuleGroups: NonNullable<WahapediaDataset['generalRuleGroups']> = []
   const generalRuleAbilities: NonNullable<WahapediaDataset['generalRuleAbilities']> = []
@@ -992,7 +1038,10 @@ export const mergeCurrentWahapediaWarscrollPages = (
       .filter(record => replacedFactionIds.has(record.factionId))
       .map(record => record.meta),
     ...dataset.factionAbilities
-      .filter(record => replacedFactionIds.has(record.factionId))
+      .filter(
+        record =>
+          replacedFactionIds.has(record.factionId) && !retainedExportIds.has(record.meta.sourceRecordId)
+      )
       .map(record => record.meta),
   ]
 

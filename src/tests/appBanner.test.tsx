@@ -8,7 +8,7 @@ import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 vi.mock('utils/analytics', () => ({ logBannerClose: vi.fn(), logBannerView: vi.fn() }))
 
 const DECEMBER_COPY =
-  'December’s Scorched Earth battle tactics card is now available for 2026-27 games. Some of the newest Seraphon rules are still to come. If anything looks wrong, please let us know.'
+  'Seraphon update: the Envoys of Tepok and Starborne Warhost Armies of Renown are now available. Some heroic-trait rules still need clarification. If anything looks wrong, please let us know.'
 const storageKey = (name: string) => `aos-reminders:aos4:banner:${name}`
 
 describe('AppBanner rules-update note', () => {
@@ -36,7 +36,7 @@ describe('AppBanner rules-update note', () => {
   })
 
   it('shows again to people who dismissed the previous December rules note', () => {
-    window.localStorage.setItem(storageKey('2026-12-rules-update-1'), 'hidden')
+    window.localStorage.setItem(storageKey('2026-12-rules-update-2'), 'hidden')
     act(() => render(<AppBanner />, container))
     expect(bannerText()).toBe(DECEMBER_COPY)
   })
@@ -45,7 +45,7 @@ describe('AppBanner rules-update note', () => {
     act(() => render(<AppBanner />, container))
     act(() => container.querySelector<HTMLButtonElement>('button[aria-label="Close notification"]')!.click())
     expect(container.querySelector('[role="alert"]')).toBeNull()
-    expect(window.localStorage.getItem(storageKey('2026-12-rules-update-2'))).toBe('hidden')
+    expect(window.localStorage.getItem(storageKey('2026-12-rules-update-3'))).toBe('hidden')
 
     act(() => unmountComponentAtNode(container))
     act(() => render(<AppBanner />, container))

@@ -63,7 +63,8 @@ const rowNamed = (name: string) => {
 const FLESH_EATER_COURTS = rowNamed('Flesh-eater Courts')
 // Armies of Renown in matched play only, now that Legions of Nagash reaches Flesh-eater Courts everywhere.
 const SYLVANETH = rowNamed('Sylvaneth')
-const SERAPHON = rowNamed('Seraphon')
+// corpus 2026-12-11b (#1757): Seraphon gained Armies of Renown; Beasts of Chaos has none.
+const BEASTS_OF_CHAOS = rowNamed('Beasts of Chaos')
 const ENDLESS_SPELLS = rowNamed('Endless Spells')
 
 const DEFAULT_CONTEXT_INDEX = AOS4_FACTION_INDEX.rulesContextIds.indexOf(defaults.rulesContextId)
@@ -293,8 +294,8 @@ describe('the Home shell while the catalog-bound half is still loading', () => {
   })
 
   it('shows no Army of Renown row while pending for a faction that has none', async () => {
-    storage.setItem(AOS4_ARMY_STORAGE_KEY, storedArmy(SERAPHON.id, 'Seraphon'))
-    expect(SERAPHON.armiesOfRenownContextIndexes).toEqual([])
+    storage.setItem(AOS4_ARMY_STORAGE_KEY, storedArmy(BEASTS_OF_CHAOS.id, 'Beasts of Chaos'))
+    expect(BEASTS_OF_CHAOS.armiesOfRenownContextIndexes).toEqual([])
 
     await renderHome()
 

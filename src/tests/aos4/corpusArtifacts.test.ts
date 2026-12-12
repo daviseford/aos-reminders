@@ -78,8 +78,11 @@ describe('AoS 4 derived corpus artifacts', () => {
     // Endless Spells Update 49 net: 194 official records (42 pages, 152 card records) replace 145 of the
     // Wahapedia Endless Spells page's records.
     // corpus 2026-12-08 (#2123): the Bite of Chotec article card adds 4 records. Corpus 2026-12-08b (#2126): + 54 net. Corpus 2026-12-11 (#1757): + 5.
-    expect(sources.sourceRecords).toHaveLength(21550)
-    expect(sources.sourceArtifacts).toHaveLength(243)
+    // corpus 2026-12-11b (#1757): the 2026-12-09 Wahapedia Seraphon battletome replaces the community
+    // catalogues, Wahapedia reprints the Sparks of Aqshy cards (superseded) and Chosen Hunter stays withheld: - 34 net,
+    // including Interpret the Great Plan and the two kept Faction_abilities.csv rows (one more live artifact).
+    expect(sources.sourceRecords).toHaveLength(21516)
+    expect(sources.sourceArtifacts).toHaveLength(241)
   })
 
   it('keeps every core source-record index addressable in the sources artifact', () => {
@@ -234,7 +237,7 @@ describe('AoS 4 derived corpus artifacts', () => {
     /*
      * And the shape of the answer, so a regeneration that emptied the field — reserving nothing,
      * anywhere — or that flattened it back to one context's answer for all of them fails here. The
-     * three matched-play contexts (current, the 2025-26 past season, and 2026-27) agree at 25; the
+     * three matched-play contexts (current, the 2025-26 past season, and 2026-27) agree at 26; the
      * three that do not are exactly what the old flag got wrong.
      */
     expect(
@@ -244,7 +247,8 @@ describe('AoS 4 derived corpus artifacts', () => {
       // Corpus 2026-10-20 adds the Legends Legions of Nagash Army of Renown to three more factions.
       // Corpus 2026-10-26 adds Khazalite Holds' Fyrd of Fyrepeak and Throngankor. Corpus 2026-10-29
       // adds its Legends The Duardin Ascendant variant, reachable in the three overlay-led contexts.
-    ).toEqual([25, 11, 11, 11, 25, 25])
+      // corpus 2026-12-11b (#1757): Seraphon gains Envoys of Tepok and Starborne Warhost.
+    ).toEqual([26, 11, 11, 11, 26, 26])
   }, 120_000)
 
   it('reserves the Army of Renown row on the default context exactly as the builder fills it', () => {
@@ -253,7 +257,7 @@ describe('AoS 4 derived corpus artifacts', () => {
     // KTD8 reserves the slot off this list; a list nobody is in would reserve nothing at all.
     expect(
       AOS4_FACTION_INDEX.factions.filter(row => row.armiesOfRenownContextIndexes.includes(defaultIndex))
-    ).toHaveLength(25)
+    ).toHaveLength(26)
   })
 
   it('stays small enough to load ahead of the corpus', () => {

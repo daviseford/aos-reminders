@@ -1,0 +1,124 @@
+{
+  "acceptedManifest": "data/aos4/manifests/accepted-2026-12-11b.json",
+  "generatedAt": "2026-10-29T10:58:31.000Z",
+  "identities": "data/aos4/identities/corpus.json",
+  "integrity": {
+    "consumedSourceRecords": 21516,
+    "dispositions": [
+      {
+        "reason": "Withheld under the existing #2126 rule: Battle Profiles - Seraphon (c813ecc4…, page 2) lists the Celestial Disciplines heroic traits as Arcane Receptivity, Reptilian Cunning and Beastmaster, and no official list names Chosen Hunter, which the 2026-12-09 Wahapedia Seraphon page prints in their place. It stays withheld until an official source names it or the owner rules otherwise (corpus 2026-12-11b, #1757).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Ffactions%2Fseraphon%2F%23faction-ability%3ACelestial-Disciplines%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE PRAYER card (Resurrection) that the General's Handbook 2024-25 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2024-25%2F%23rules-ability%3APrayers%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE SPELL card (Mystic Shield) that the General's Handbook 2024-25 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2024-25%2F%23rules-ability%3ASpells%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE PRAYER card (Resurrection) that the General's Handbook 2025-26 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2025-26%2F%23rules-ability%3APrayers%3Aability%3A2",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE SPELL card (Mystic Shield) that the General's Handbook 2025-26 page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2025-26%2F%23rules-ability%3ASpells%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "The General’s Handbook 2026-27 page now reprints the Scorched Earth battle tactic card (SET ABLAZE) that corpus 2026-12-11 already ships from the official Battle Tactic Card (content-group:30b5afe3…, ability:80f0d778…). The official card wins; the page group stays reference evidence and its copy of the ability must not surface as a second reminder (2026-12-09 export, #1757).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fgeneral-s-handbook-2026-27%2F%23rules-ability%3AScorched-Earth%3Aability%3A1",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE PRAYER card (Resurrection) that the core rules page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fthe-core-rules%2F%23rules-ability%3APrayers%3Aability%3A2",
+        "status": "ignored"
+      },
+      {
+        "reason": "Illustrative EXAMPLE SPELL card (Mystic Shield) that the core rules page reproduces from the core rulebook to show the ability-card format; it is not a playable AoS 4 ability and must not appear as a reminder (customer report 2026-07-31).",
+        "sourceRecordId": "source-record:wahapedia:html%3Ahttps%3A%2F%2Fwahapedia.ru%2Faos4%2Fthe-rules%2Fthe-core-rules%2F%23rules-ability%3ASpells%3Aability%3A1",
+        "status": "ignored"
+      }
+    ],
+    "issues": [],
+    "supersededSourceRecords": {
+      "checksum": "feef143562f3cb81b506cc071f62325d4fbd2cc8dbb75eeef0ffbe5475cc0187",
+      "count": 21649,
+      "reason": "Current reviewed Wahapedia HTML replaces the accepted May 2026 bulk warscroll and faction-rule records. The July 2026 Ogor Mawtribes battletome content is sourced directly from the battletome-current Wahapedia pages re-pinned in the 2026-08-28b revision (issues #1812/#1828/#1850), so the index-era Ogor datasheets the earlier BSData replacement machinery dispositioned are no longer present in the source at all; the count drops by their 216 rows. Superseded rows remain dispositioned for audit but cannot enter the current runtime. Extended 2026-09-22 (issue #1999): the September 2026 Sons of Behemat battletome rewrites six legacy datasheets (King Brodd, Beast-smasher Mega-Gargant, Gatebreaker Mega-Gargant, Kraken-eater Mega-Gargant, Warstomper Mega-Gargant, Mancrusher Gargant); their prior Wahapedia rows (warscroll, abilities, weapons, keywords, bases) move to superseded, adding 92 rows, each rewrite adopting its replaced datasheet’s canonical identity. Reduced 2026-09-25 (issue #1999): Wahapedia republished the Sons of Behemat faction and warscroll collection pages with the September 2026 battletome, re-pinned in the 2026-09-25 revision, so the six rewritten datasheets are native page content and the 92 prior rows the BSData replacement superseded are no longer present in the source; the count drops by those 92 rows. Corpus 2026-10-20 re-pins the 2026-10-19 exports; the bulk rows they add (the September 2026 catch-up, Legions of Nagash, Blighted Wilds Path to Glory and re-numbered rows) are superseded by the reviewed pages on the same terms, so the count rises by 500. The 2026-10-22 18:12:05 export (corpus 2026-10-27, #1757) adds 194 decoded rows across the ten superseded tables (warscrolls 20, warscroll abilities 23 net, weapons 22 net, keywords 54 net, bases 27, organisation 8, Regiment of Renown factions 2, faction ability types 3, subtypes 9, faction abilities 26 net), which the reviewed pages supersede in the same way. The 2026-11-22 21:15:57 export (corpus 2026-11-24, #1757) adds 398 decoded rows across the superseded tables (warscrolls 36, warscroll abilities 47, weapons 30, keywords 111, bases 26, organisation 61, Regiment of Renown factions 12, faction ability types 5, subtypes 18, faction abilities 52; mostly the Khazalite Holds rows that replace the Fyreslayers rows it drops), which the reviewed pages supersede in the same way. Extended 2026-12-08 (#2126): the pinned community Seraphon library replaces 32 previous-battletome Seraphon datasheets, whose 384 Wahapedia rows move to superseded. Corpus 2026-12-11b (#1757): the 2026-12-09 Wahapedia pages print the November 2026 Seraphon battletome, so the community library retires and the 384 previous-battletome Seraphon page rows it superseded are no longer in the source; the export drops 51 decoded rows and adds 44, superseded by the reviewed pages on the same terms; and the 27 faction-page reprints of the official Sparks of Aqshy artefacts (27 groups, 81 cards) are superseded by the official Endless Spells Update cards. Two current export rows, Seraphon Reptilian Cunning and Beastmaster, are kept rather than superseded because the page no longer prints them (owner decision 2026-12-11). Net 21,934 to 21,649."
+    }
+  },
+  "products": {
+    "data/aos4/catalog/catalog.json": {
+      "byteLength": 37476471,
+      "checksum": "d8f093d63981b6cb61af8a025d020608e576908f27fccaa9d4be77272c71c129"
+    },
+    "data/aos4/catalog/official-battle-profiles.json": {
+      "byteLength": 1785989,
+      "checksum": "c35f84dac6bd883167add617304cbd28ec1488bad8c4c2d39be58ac28c34f486"
+    },
+    "data/aos4/identities/corpus.json": {
+      "byteLength": 4377746,
+      "checksum": "d3062ba33cd37e115dd2b6e1f7ea7c85b04c7c6e6d743bcc3989278791e909fa"
+    },
+    "data/aos4/reports/corpus-2026-12-11b-reconciliation.json": {
+      "byteLength": 147666,
+      "checksum": "83b6e0fb7c026d4f93bd4b8b851b4005aa5d53fb360f6b3c1a6f22fb5116e8c1"
+    },
+    "src/aos4/generated/corpus/defaults.json": {
+      "byteLength": 169,
+      "checksum": "56f2897a563b6a9e6a31e83ce8ffd9e3d361d12aa0a8890bf24d374264ffb0a6"
+    },
+    "src/aos4/generated/corpus/faction-index.json": {
+      "byteLength": 5336,
+      "checksum": "c4b8206fd406a679d0bcb89be521d966b1865cd2c7088fc197cce824fb799af9"
+    },
+    "src/aos4/generated/corpus/runtime.core.json": {
+      "byteLength": 7079144,
+      "checksum": "9ef09c5076996b0e44a00a76492581b37a2de537e6e14377210e2af844cb41e3"
+    },
+    "src/aos4/generated/corpus/runtime.json": {
+      "byteLength": 14678104,
+      "checksum": "6c8c4e2e9400b5da2a7d1422be5ba90d236af1dd3b3c43c5a68a52f0e1e4e9ed"
+    },
+    "src/aos4/generated/corpus/runtime.sources.json": {
+      "byteLength": 7598962,
+      "checksum": "ab6d87456ba578cb27d648feab23173c303600ab91d170cec8c667aafd684cd6"
+    }
+  },
+  "review": "data/aos4/reviews/corpus-2026-12-11b.json",
+  "schemaVersion": 1,
+  "sourceDiagnostics": {
+    "byCode": {
+      "duplicate-identical-record": 548,
+      "empty-association-record": 675,
+      "missing-faction": 1,
+      "missing-warscroll": 26,
+      "polluted-marker": 616
+    },
+    "reviewed": 1866
+  },
+  "status": "strict-pass",
+  "summary": {
+    "abilities": 5563,
+    "attribution": "Powered by Wahapedia",
+    "battleProfiles": 1059,
+    "contentGroups": 1658,
+    "factions": 29,
+    "ignoredSourceRecords": 21657,
+    "publications": 318,
+    "relationships": 15405,
+    "revision": "aos4-corpus-2026-12-11b",
+    "schemaVersion": 1,
+    "sourceArtifacts": 250,
+    "sourceRecords": 21524,
+    "status": "strict-pass",
+    "warscrolls": 1378,
+    "weapons": 2368
+  }
+}

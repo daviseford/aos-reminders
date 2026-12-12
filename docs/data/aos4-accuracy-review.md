@@ -12,9 +12,41 @@ full automated gate.
 
 ## Current campaign
 
-The current revision is `aos4-corpus-2026-12-11` (issue #1757): the official Battle Tactics Card:
-Scorched Earth, on top of `aos4-corpus-2026-12-08b`. The manifest `accepted-2026-12-11.json` holds 253
-artifacts; `aos4-maintenance.md` has every disposition. Its automated review is complete:
+The current revision is `aos4-corpus-2026-12-11b` (issue #1757): the Wahapedia publish of 2026-12-09
+(`Last_update.csv` `d1ae5208` → `5e0dfdfb`), on top of `aos4-corpus-2026-12-11`. The manifest
+`accepted-2026-12-11b.json` holds 250 artifacts: 67 Wahapedia files re-pinned at their 2026-12-09
+bytes, and the three pinned community Seraphon catalogues removed because Wahapedia now prints the
+November 2026 battletome. `aos4-maintenance.md` has every disposition. Its automated review is
+complete:
+
+| Measure | Result |
+| --- | ---: |
+| Accepted artifacts independently inventoried | 250/250 |
+| Explicit non-material discovery entries | 11 |
+| Final official/secondary reconciliation discrepancies | 360/360 |
+| Live audit source records | 21,524/21,524 |
+| Ignored-record dispositions (superseded + explicit) | 21,657/21,657 |
+| Live review pairs | 45,253/45,253 |
+| Independent outcomes | 90,506 pass; 0 finding; 0 cannot-verify |
+
+The source inventory binds fresh observations taken for this intake on 2026-12-11, from 22:53Z to
+22:57Z: `discover-official` (170 sources, 8 explicitly non-material), Wahapedia (90 sources,
+0 inaccessible) and the named article (1 source). Every accepted artifact matched by URL. The
+certification is `aos4-corpus-2026-12-11b-machine-r2` (campaign 2026-12-12T00:33:09Z). Reuse of
+`aos4-corpus-2026-12-11-machine-r1` was offered and none applied, so every pair was reviewed fresh. A
+`machine-r1` was prepared for a draft that dropped Reptilian Cunning and Beastmaster before the owner
+decided to keep them; it was never committed.
+
+This time the bytes were checked as well as the URLs. All 87 pinned Wahapedia files matched the live
+bytes at 22:53Z. 162 of the 163 Games Workshop files returned the pinned ETag (the CDN now marks it
+weak, `W/`, with the same hash). The one that did not is the Warhammer Community article: its page
+bytes changed (`e323ffe1` → `1357a594`), but its six card transcripts are identical, so the pinned
+copy is kept.
+
+### `aos4-corpus-2026-12-11` (superseded)
+
+The official Battle Tactics Card: Scorched Earth, on top of `aos4-corpus-2026-12-08b`. The manifest
+`accepted-2026-12-11.json` holds 253 artifacts. Its automated review was complete:
 
 | Measure | Result |
 | --- | ---: |
