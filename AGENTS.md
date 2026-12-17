@@ -32,8 +32,8 @@ This is an Age of Sigmar fourth-edition codebase:
 - manifestations are a category of unit rather than an army: the five universal manifestation lores
   and their 18 warscrolls come off the `Endless Spells` container page and are offered by all 27
   armies instead of by the container, through the review's `universalFactionContent` gate
-- the accepted corpus contains 1,381 warscrolls, 1,062 battle profiles, 5,572 abilities,
-  2,375 weapons, 1,654 content groups, and 21,556 live source records
+- the accepted corpus contains 1,378 warscrolls, 1,060 battle profiles, 5,562 abilities,
+  2,368 weapons, 1,658 content groups, and 21,501 live source records
 - the 78 Regiments of Renown are classified `regiment-of-renown` content groups (reviewed
   `regimentsOfRenown` input), offered by exactly their inclusion factions with their regiment
   abilities and member warscrolls linked (issue #1858), all from the accepted collection pages.
@@ -65,17 +65,16 @@ This is an Age of Sigmar fourth-edition codebase:
   kept historical) with today's warscrolls, battletomes, and points, and says so wherever it is
   offered (`docs/data/aos4-past-season-2025-26.md`); the browser defaults to the
   current 2026-27 seasonal context
-- strict generation consumes every live record and separately dispositions 21,934 superseded
+- strict generation consumes every live record and separately dispositions 21,651 superseded
   records (the May 2026 bulk warscroll/faction-rule rows and the seventeen index-era Ogor
   datasheets the July 2026 battletome rewrites replaced, issues #1850 and #1880) so none can leak
   into runtime; the Sons of Behemat battletome ships natively from the Wahapedia pages re-pinned
   in corpus 2026-09-25 (issue #1999)
-- all 1,312 extracted official battle-profile facts have an explicit disposition: 1,016 apply to
-  runtime, 1 remains a profile-only gap (The Emberwatch, a Legends-context Underworlds warband with
-  a reviewed deviation under the official-first intake gate, issue #1820), and 295 remain
-  structured references; the September 2026 core Battle Profiles is the single battle-profile
-  source, so nothing is superseded, and text it strikes through (33 reinforcement notes, a Favoured
-  Spawning note, the `DELETED` Stumblefoot Gargant regiment) is not extracted as live (#1757)
+- all 1,711 extracted official battle-profile facts have an explicit disposition: 1,048 apply to
+  runtime, 5 are reviewed profile-only gaps (four White Dwarf Legends units and the second Legends
+  Grombrindal, `data/aos4/reviews/profile-only-deviations.json`), 543 remain structured references,
+  and 115 from the standalone Khazalite Holds and Seraphon profiles are superseded by the core
+  December 2026 Battle Profiles; text that document strikes through is not live (#1757)
 - corpus 2026-10-01 (#2060) applies the September 2026 Rules Updates errata that still shipped in
   an earlier form, through reviewed overrides citing the exact pages, including the 12" Summon
   Shyish Reaper for the Clattering Procession and Eternal Nightmare copies and the Summon Unholy
