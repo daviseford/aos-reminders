@@ -443,8 +443,21 @@ export const mergeCurrentWahapediaWarscrollPages = (
       const facts = page.regimentOfRenown
         ? []
         : matchingFacts(page, officialUnits, isLegendsOldWarscroll(old, dataset, legendsWarscrollIds))
-      facts.forEach(fact => matchedOfficialFactChecksums.add(fact.factChecksum))
       const official = primaryFact(page, facts)
+      // One page is one unit: a second row under the same name, faction and context is another unit
+      // (the two Legends Grombrindals, #1757) and must stay visible as unmatched.
+      facts
+        .filter(
+          (fact, index) =>
+            index ===
+            facts.findIndex(
+              other =>
+                other.context === fact.context &&
+                canonical(other.faction) === canonical(fact.faction) &&
+                canonical(other.name) === canonical(fact.name)
+            )
+        )
+        .forEach(fact => matchedOfficialFactChecksums.add(fact.factChecksum))
       const contextKinds = htmlContextKinds(page, facts)
       const warscrollId =
         old?.id ?? `html-${createHash('sha256').update(page.sourceUrl).digest('hex').slice(0, 16)}`

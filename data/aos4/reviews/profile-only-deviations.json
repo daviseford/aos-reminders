@@ -10,6 +10,13 @@
     },
     {
       "faction": "Warhammer Legends",
+      "name": "Grombrindal, the White Dwarf",
+      "reason": "The December 2026 Battle Profiles (page 75, White Dwarf Issue 530) add a second Legends unit named Grombrindal, the White Dwarf: 340 points, Any Order Duardin Infantry, only in a Grombrindal's Expedition Army of Renown. No accepted source carries its warscroll or that Army of Renown, so nothing in the app can field it and it stays a recorded gap. The existing 360-point Grombrindal (The Duardin Ascendant) is a different row and is unchanged (#1757).",
+      "targetDate": "2027-03-17",
+      "recordedAt": "2026-12-17"
+    },
+    {
+      "faction": "Warhammer Legends",
       "name": "Lethisian Consecrators",
       "reason": "BSData/age-of-sigmar-4th was disabled by the Games Workshop DMCA notice of 2026-11-12 (github/dmca 2026/11/2026-11-12-warhammer.md); corpus 2026-11-17 removes every BSData input under the owner-approved disposition (#1757). No accepted source carries this unit's rules (a White Dwarf Legends warscroll), so it ships from its official battle-profile row (Battle Profiles, page 75) with its canonical id unchanged and no rules text.",
       "targetDate": "2027-02-17",

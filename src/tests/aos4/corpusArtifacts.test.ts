@@ -82,9 +82,9 @@ describe('AoS 4 derived corpus artifacts', () => {
     // catalogues, Wahapedia reprints the Sparks of Aqshy cards (superseded) and Chosen Hunter stays withheld: - 34 net,
     // including Interpret the Great Plan and the two kept Faction_abilities.csv rows (one more live artifact).
     // corpus 2026-12-12: Chosen Hunter's page record joins and the two kept export rows leave: - 1 net.
-    expect(sources.sourceRecords).toHaveLength(21515)
+    expect(sources.sourceRecords).toHaveLength(21494)
     // corpus 2026-12-12: no Faction_abilities.csv row is live any more.
-    expect(sources.sourceArtifacts).toHaveLength(240)
+    expect(sources.sourceArtifacts).toHaveLength(239)
   })
 
   it('keeps every core source-record index addressable in the sources artifact', () => {

@@ -88695,6 +88695,10 @@
         {
           "externalId": "official:bffbeb3b887fdbad1a7599e55eb534a7da50736210e69650955fba883ccd2097",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "official:df79f3cd0ef3ed0d56bae71812b41c5df0073540f8e597c532ab383661ebaf38",
+          "publisher": "games-workshop"
         }
       ],
       "canonicalId": "publication:35905626-b5d1-54f9-8337-0cb606c4d23e",
@@ -88922,6 +88926,10 @@
         },
         {
           "externalId": "official:5683f8c3ef427ac299a4874753bc0eea251f390baafc54bf763e927bfa64ec07",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "official:83710ae5451dfda57a000de8fcd2ea973d99f1cfabf1042970de2def2da9ea57",
           "publisher": "games-workshop"
         }
       ],
@@ -89484,6 +89492,10 @@
           "publisher": "games-workshop"
         },
         {
+          "externalId": "official:e144ff4fd9d374768e42f0a116cc8aeacc7a1dcdb5660b8767ab5392a4c71bf9",
+          "publisher": "games-workshop"
+        },
+        {
           "externalId": "official:e76b0d4cf245b407b66c28ef92bf99d01f09cd4c77196d883b13314874eeb66e",
           "publisher": "games-workshop"
         }
@@ -89582,6 +89594,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "official:00ad4a5db5bbe05c52231776743adfc9c1f2db75f8786c2e871df3833c8e35c2",
+          "publisher": "games-workshop"
+        },
         {
           "externalId": "official:03f602f23a103504ca24b5bf5ac3c4f7fc83be769696d55252928ae5009de315",
           "publisher": "games-workshop"
@@ -89730,6 +89746,10 @@
         {
           "externalId": "official:90c094676f9cdddd5cd956cf12c72604d01d25beba12d09c2397a466659677e2",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "official:9b5ffb5e578dbc91ae08d5ae29c0cfa65cd0e1771fc82829b6553a341669b69f",
+          "publisher": "games-workshop"
         }
       ],
       "canonicalId": "publication:80a29686-07c1-5bf6-bf2b-76565cb31726",
@@ -89752,6 +89772,10 @@
         },
         {
           "externalId": "official:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "official:9813c46e3760ffdcaa88c931da1c8aa71ff8c36c245ed9b1e7b96e1795311c5a",
           "publisher": "games-workshop"
         },
         {
@@ -90270,6 +90294,10 @@
       "aliases": [
         {
           "externalId": "official:1d84d1cf50b059c428dabf3796bf7eec5449b0bcbea0111f1d702bf78a0c2c58",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "official:2f25d4dfa42a1d44554537ad1d282899a2879a3b368b1abcdbede5fe46ad132b",
           "publisher": "games-workshop"
         }
       ],
@@ -141648,6 +141676,14 @@
         {
           "externalId": "BSData/age-of-sigmar-4th:unit:magmic-battleforge:battle-profile",
           "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls.csv:000003886:battle-profile",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/khazalite-holds/warscrolls.html#datasheet:Magmic-Battleforge/warscroll:battle-profile",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "battle-profile:ba354e24-16b9-563a-8870-253e5b06b6fc",
@@ -148745,7 +148781,7 @@
       ],
       "canonicalId": "publication:cb5c779c-8420-5526-9017-2e9e2013ac97",
       "kind": "publication",
-      "name": "Endless Spells Update"
+      "name": "Universal Manifestations and Artefacts of Power"
     },
     {
       "aliases": [

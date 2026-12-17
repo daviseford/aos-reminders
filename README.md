@@ -36,8 +36,8 @@ The release provides:
 | Capabilities | Printing, importing, cloud armies, and sharing delivered |
 | Package modernization | Underway |
 
-The beta gate binds the accepted `aos4-corpus-2026-12-12` revision to a complete automated
-review of 90,504 results across 45,252 source/generated pairs, with zero live findings and zero
+The beta gate binds the accepted `aos4-corpus-2026-12-17` revision to a complete automated
+review of 90,470 results across 45,235 source/generated pairs, with zero live findings and zero
 `cannot-verify` outcomes. Run `yarn data:aos4:verify:beta` to verify the committed evidence without
 network or cache access. Future reports and source updates reopen only the affected data through the
 candidate pipeline.

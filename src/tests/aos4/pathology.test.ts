@@ -170,7 +170,7 @@ describe('AoS 4 structured-data pathology validation', () => {
     expect(AOS4_GOLDEN_TRUTH_CASES).toContainEqual({
       id: 'golden-truth:lord-terminos-base-size',
       sourceRecordId:
-        'source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A21',
+        'source-record:games-workshop:9813c46e3760ffdcaa88c931da1c8aa71ff8c36c245ed9b1e7b96e1795311c5a%3Apage%3A21',
       locator: { kind: 'page', page: 21, section: 'Lord-Terminos' },
       field: 'baseSizes[1]',
       observedValue: '25mm [1]',

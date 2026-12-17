@@ -12,6 +12,8 @@ import type {
 export interface PdfTextItem {
   str: string
   hasEOL?: boolean
+  /** The next item continues this item's word, so no space belongs between them. */
+  joinsNext?: boolean
   x?: number
   y?: number
   width?: number
@@ -54,12 +56,14 @@ interface PdfJsTextContent {
     transform?: unknown
     width?: unknown
     height?: unknown
+    fontName?: unknown
   }>
 }
 
 interface PdfJsPage {
   getTextContent(options: { normalizeWhitespace: boolean }): Promise<PdfJsTextContent>
   getOperatorList(): Promise<{ fnArray: number[]; argsArray: unknown[] }>
+  commonObjs: { get(name: string): { differences?: Record<number, string> } }
 }
 
 interface PdfJsDocument {
@@ -174,17 +178,168 @@ export const struckTextItems = <TItem extends PdfTextItem>(
   return struck
 }
 
-export const createPdfJsDocumentLoader = (): PdfDocumentLoader => ({
+const GLYPH_CHARACTERS: Record<string, string> = {
+  zero: '0',
+  one: '1',
+  two: '2',
+  three: '3',
+  four: '4',
+  five: '5',
+  six: '6',
+  seven: '7',
+  eight: '8',
+  nine: '9',
+  exclam: '!',
+}
+
+/**
+ * The text a PDF glyph name spells (`e.sc` → `e`, `six.taboldstyle` → `6`, `R_A` → `RA`,
+ * `u002D.j` → `-`), or undefined for a name outside that convention.
+ */
+export const glyphNameText = (name: string): string | undefined => {
+  const parts = name
+    .split('.')[0]
+    .split('_')
+    .map(part => {
+      if (/^[A-Za-z]$/.test(part)) return part
+      const codePoint = part.match(/^(?:uni|u)([0-9A-F]{4})$/)?.[1]
+      return codePoint ? String.fromCodePoint(parseInt(codePoint, 16)) : GLYPH_CHARACTERS[part]
+    })
+  return parts.every(part => part !== undefined) ? parts.join('') : undefined
+}
+
+// eslint-disable-next-line no-control-regex
+const CONTROL_CHARACTER = /^[\u0000-\u001f\u007f-\u009f]$/
+
+/** One painted glyph: what pdf.js reads it as, and the text its name spells when that is a control code. */
+export interface PdfGlyph {
+  raw: string
+  named?: string
+  fontName: string
+  run: number
+}
+
+/**
+ * Restores named glyphs in pdf.js text items. pdf.js keeps some control codes in the text and turns
+ * others (tab, line feed, carriage return) into a space or nothing, so the items alone cannot tell a
+ * lost letter from a real space. The painted glyphs, in the same order, can. pdf.js leaves out runs
+ * painted off the page, so whole runs may be skipped between items; an item that matches no run in
+ * its own font throws, because a guessed keyword must never reach the review. `joined` marks an item
+ * that continues the previous item's word, which pdf.js split at the lost letter.
+ */
+export const restoreNamedGlyphs = (
+  items: Array<{ str: string; fontName: string }>,
+  glyphs: PdfGlyph[]
+): Array<{ str: string; joined: boolean }> => {
+  const isSpace = (glyph?: PdfGlyph) => glyph !== undefined && !glyph.named && !glyph.raw.trim()
+  const isLost = (glyph?: PdfGlyph) => glyph?.named !== undefined && !glyph.raw.trim()
+
+  const restoreAt = (item: { str: string; fontName: string }, start: number) => {
+    let next = start
+    let text = ''
+    // Lost letters up to the next readable glyph, with the real spaces that follow them.
+    const takeLost = () => {
+      let taken = ''
+      while (isSpace(glyphs[next]) || isLost(glyphs[next])) taken += glyphs[next++].named ?? (taken && ' ')
+      text += taken
+    }
+    for (let index = 0; index < item.str.length;) {
+      if (!item.str[index].trim()) {
+        if (isLost(glyphs[next])) takeLost()
+        else text += item.str[index]
+        index += 1
+        continue
+      }
+      takeLost()
+      const glyph = glyphs[next]
+      const raw = [glyph?.raw, glyph?.raw.normalize('NFKC')].find(
+        read => read && item.str.startsWith(read, index)
+      )
+      if (!raw || glyph.fontName !== item.fontName) return undefined
+      text += glyph.named ?? raw
+      index += raw.length
+      next += 1
+    }
+    return { text, next }
+  }
+
+  let next = 0
+  const restoredItems: Array<{ str: string; joined: boolean }> = []
+  // A lost letter that ends its run belongs to the item before it.
+  const takeTrailing = () => {
+    let end = next
+    while (end > 0 && isLost(glyphs[end]) && glyphs[end].run === glyphs[end - 1].run) end += 1
+    if (end > next && glyphs[end]?.run !== glyphs[end - 1].run && restoredItems.length) {
+      while (next < end) restoredItems[restoredItems.length - 1].str += glyphs[next++].named
+    }
+  }
+  items.forEach(item => {
+    takeTrailing()
+    for (let start = next; start <= glyphs.length;) {
+      const restored = restoreAt(item, start)
+      if (restored) {
+        const joined =
+          start > 0 &&
+          restored.next > start &&
+          [glyphs[start - 1], glyphs[start]].every(glyph => !isSpace(glyph)) &&
+          glyphs[start - 1].run === glyphs[start].run
+        next = restored.next
+        restoredItems.push({ str: restored.text, joined })
+        return
+      }
+      const run = glyphs[start]?.run
+      do start += 1
+      while (glyphs[start] && glyphs[start].run === run)
+    }
+    throw new Error(`PDF glyphs do not match the page text "${item.str.slice(0, 40)}"`)
+  })
+  takeTrailing()
+  return restoredItems
+}
+
+const pageGlyphs = async (page: PdfJsPage): Promise<PdfGlyph[]> => {
+  const { fnArray, argsArray } = await page.getOperatorList()
+  let fontName = ''
+  const saved: string[] = []
+  return fnArray.flatMap((operator, run) => {
+    const args = argsArray[run] as unknown[]
+    if (operator === OPS.save) saved.push(fontName)
+    if (operator === OPS.restore) fontName = saved.pop() ?? fontName
+    if (operator === OPS.setFont) fontName = String(args[0])
+    if (operator !== OPS.showText) return []
+    const { differences } = page.commonObjs.get(fontName)
+    return (args[0] as Array<number | { unicode: string; originalCharCode: number }>).flatMap(glyph => {
+      if (typeof glyph === 'number') return []
+      const name = CONTROL_CHARACTER.test(glyph.unicode) ? differences?.[glyph.originalCharCode] : undefined
+      return [{ raw: glyph.unicode, named: name && glyphNameText(name), fontName, run }]
+    })
+  })
+}
+
+/**
+ * `resolveNamedGlyphs` recovers text the PDF gives no Unicode mapping for. The December 2026
+ * downloads set keywords in small capitals that pdf.js reports as raw control codes, so `Hero`
+ * reads as `H` and `Ward (6+)` as `W (+)`. It is opt-in per document because older accepted PDFs
+ * carry the same codes and their reviewed page checksums cover them.
+ */
+export const createPdfJsDocumentLoader = ({
+  resolveNamedGlyphs = false,
+}: { resolveNamedGlyphs?: boolean } = {}): PdfDocumentLoader => ({
   async load(bytes) {
     // pdfjs-dist 6 runs the worker inline in Node (fake worker); `disableWorker` no longer exists,
     // and `destroy()` moved from the document to the loading task. It also rejects Node Buffers
     // outright, and the artifact cache hands out `readFile` Buffers, so copy into a plain
     // Uint8Array here — the copy also keeps pdf.js from ever touching cached bytes.
     const loadingTask = (
-      getDocument as unknown as (options: { data: Uint8Array; isEvalSupported: boolean }) => PdfJsLoadingTask
+      getDocument as unknown as (options: {
+        data: Uint8Array
+        isEvalSupported: boolean
+        fontExtraProperties: boolean
+      }) => PdfJsLoadingTask
     )({
       data: new Uint8Array(bytes),
       isEvalSupported: false,
+      fontExtraProperties: resolveNamedGlyphs,
     })
     const document = await loadingTask.promise
 
@@ -195,7 +350,14 @@ export const createPdfJsDocumentLoader = (): PdfDocumentLoader => ({
         return {
           async getTextItems() {
             const content = await page.getTextContent({ normalizeWhitespace: true })
-            return content.items.flatMap(item => {
+            const texts = content.items.map(item => ({
+              str: typeof item.str === 'string' ? item.str : '',
+              fontName: String(item.fontName),
+            }))
+            const readable = resolveNamedGlyphs
+              ? restoreNamedGlyphs(texts, await pageGlyphs(page))
+              : texts.map(({ str }) => ({ str, joined: false }))
+            return content.items.flatMap((item, index) => {
               if (typeof item.str !== 'string') return []
               const transform =
                 Array.isArray(item.transform) &&
@@ -205,7 +367,8 @@ export const createPdfJsDocumentLoader = (): PdfDocumentLoader => ({
                   : undefined
               return [
                 {
-                  str: item.str,
+                  str: readable[index].str,
+                  ...(readable[index + 1]?.joined ? { joinsNext: true } : {}),
                   hasEOL: item.hasEOL === true,
                   ...(transform ? { x: transform[4], y: transform[5] } : {}),
                   ...(typeof item.width === 'number' ? { width: item.width } : {}),
@@ -234,7 +397,7 @@ export interface PdfTextExtractionOptions {
 
 const normalizedPageText = (items: PdfTextItem[]): string =>
   items
-    .map(item => `${item.str}${item.hasEOL ? '\n' : ' '}`)
+    .map(item => `${item.str}${item.joinsNext ? '' : item.hasEOL ? '\n' : ' '}`)
     .join('')
     .replace(/\u00a0/g, ' ')
     .replace(/[^\S\n]+/g, ' ')

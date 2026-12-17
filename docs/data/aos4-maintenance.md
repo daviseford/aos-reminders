@@ -16,44 +16,64 @@ retrieved safely and decoded.
 
 ## Current accepted snapshot
 
-The accepted 2026-12-12 snapshot is defined by:
+The accepted 2026-12-17 snapshot is defined by:
 
 | Path | Purpose |
 | --- | --- |
-| `data/aos4/manifests/accepted-2026-12-11b.json` | unchanged by corpus 2026-12-12, which changes only review decisions. It is the 2026-12-11 manifest with the 67 Wahapedia files the 2026-12-09 publish moved re-pinned at their 2026-12-11 bytes (same URLs), and without the three `opengameproject/aos-data` Seraphon catalogues, which the Wahapedia Seraphon pages now replace (#1757); 250 artifacts. The 2026-12-11 manifest it copies is the 2026-12-08b manifest plus the official Battle Tactics Card: Scorched Earth Games Workshop published on 10 December 2026 (#1757); 253 artifacts. The 2026-12-08b manifest it copies is the 2026-12-08 manifest plus three `opengameproject/aos-data` files at one commit, for Battletome: Seraphon (#2126); 252 artifacts. The 2026-12-08 manifest it copies is the 2026-12-07 manifest plus the Warhammer Community article that prints the Seraphon prayer Bite of Chotec (#2123); 249 artifacts. The 2026-12-07 manifest it copies is the 2026-11-24 manifest plus the three official Seraphon documents Games Workshop published on 25 November 2026 (Battle Profiles - Seraphon, Regiments of Renown - Seraphon and Spearhead: Seraphon - Claws of Tepok), pinned beside the Starscale Warhost pack, and the Endless Spells Update Games Workshop published on 6 December 2026, pinned beside the April 2026 Universal Manifestations it reprints (#1757); 248 artifacts. The 2026-11-24 manifest it copies is the 2026-11-19 manifest with the 68 Wahapedia artifacts the 2026-11-22 21:15:57 publish moved re-pinned at their 2026-11-24 bytes (same URLs: every export and every faction root and collection except the byte-identical Fyreslayers pages; the 17 rules pages did not move) (#1757); 244 artifacts. The 2026-11-19 manifest it copies is the 2026-11-17 manifest with Games Workshop's 18 November 2026 Battle Profiles and Rules Updates in place of their 28 October predecessors (publication identity continuity), the new Battletome Supplement: Khazalite Holds, the new Wahapedia Khazalite Holds faction root and warscroll collection (published 2026-11-19 ahead of the CSV exports) and the Fyreslayers root and collection re-pinned at their 2026-11-19 bytes (#1757); 244 artifacts. The 2026-11-17 manifest it copies is the 2026-11-10 manifest without its eight BSData catalogues (`BSData/age-of-sigmar-4th` was taken down by the Games Workshop DMCA notice of 2026-11-12) and with the Wahapedia Ravaged Coast rules page re-pinned at its 2026-11-17 bytes (#1757); 241 artifacts. The 2026-11-10 manifest it copies is the 2026-11-03 manifest with the six Khazalite Holds BSData catalogues re-pinned from the `khazalite-holds` branch (`5e52e2a5`, `ea96eba3`) to BSData `main` `487e2d9f`, which merged that branch on 2026-11-07 (#1757; four new checksums, two byte-identical files at their new URLs); 249 artifacts. The 2026-11-03 manifest it copies is the 2026-10-29 manifest with the 17 Wahapedia rules pages re-pinned at their 2026-11-03 bytes (same URLs; every consumed card unchanged, #1757); 249 artifacts. The 2026-10-29 manifest it copies holds the twelve official PDFs Games Workshop re-published on 2026-10-28 (publication identity continuity), drops the five delisted official documents with no successor, and pins two BSData Cities of Sigmar Legends catalogues at `main` `6909c140` (provisional community transcriptions) |
-| `data/aos4/reviews/corpus-2026-12-12.json` | faction approval, diagnostic policies, exact exceptions, semantic overrides, dispositions, official evidence, and the past-season boundary (#2042) |
+| `data/aos4/manifests/accepted-2026-12-17.json` | the 2026-12-11b manifest with the 66 Wahapedia pages that moved and eight official documents re-pinned at their 2026-12-17 bytes, and without the April 2026 Universal Manifestations, which Games Workshop delisted (#1757); 249 artifacts. The 2026-12-11b manifest it copies, which corpus 2026-12-12 also used, is the 2026-12-11 manifest with the 67 Wahapedia files the 2026-12-09 publish moved re-pinned at their 2026-12-11 bytes (same URLs), and without the three `opengameproject/aos-data` Seraphon catalogues, which the Wahapedia Seraphon pages now replace (#1757); 250 artifacts. The 2026-12-11 manifest it copies is the 2026-12-08b manifest plus the official Battle Tactics Card: Scorched Earth Games Workshop published on 10 December 2026 (#1757); 253 artifacts. The 2026-12-08b manifest it copies is the 2026-12-08 manifest plus three `opengameproject/aos-data` files at one commit, for Battletome: Seraphon (#2126); 252 artifacts. The 2026-12-08 manifest it copies is the 2026-12-07 manifest plus the Warhammer Community article that prints the Seraphon prayer Bite of Chotec (#2123); 249 artifacts. The 2026-12-07 manifest it copies is the 2026-11-24 manifest plus the three official Seraphon documents Games Workshop published on 25 November 2026 (Battle Profiles - Seraphon, Regiments of Renown - Seraphon and Spearhead: Seraphon - Claws of Tepok), pinned beside the Starscale Warhost pack, and the Endless Spells Update Games Workshop published on 6 December 2026, pinned beside the April 2026 Universal Manifestations it reprints (#1757); 248 artifacts. The 2026-11-24 manifest it copies is the 2026-11-19 manifest with the 68 Wahapedia artifacts the 2026-11-22 21:15:57 publish moved re-pinned at their 2026-11-24 bytes (same URLs: every export and every faction root and collection except the byte-identical Fyreslayers pages; the 17 rules pages did not move) (#1757); 244 artifacts. The 2026-11-19 manifest it copies is the 2026-11-17 manifest with Games Workshop's 18 November 2026 Battle Profiles and Rules Updates in place of their 28 October predecessors (publication identity continuity), the new Battletome Supplement: Khazalite Holds, the new Wahapedia Khazalite Holds faction root and warscroll collection (published 2026-11-19 ahead of the CSV exports) and the Fyreslayers root and collection re-pinned at their 2026-11-19 bytes (#1757); 244 artifacts. The 2026-11-17 manifest it copies is the 2026-11-10 manifest without its eight BSData catalogues (`BSData/age-of-sigmar-4th` was taken down by the Games Workshop DMCA notice of 2026-11-12) and with the Wahapedia Ravaged Coast rules page re-pinned at its 2026-11-17 bytes (#1757); 241 artifacts. The 2026-11-10 manifest it copies is the 2026-11-03 manifest with the six Khazalite Holds BSData catalogues re-pinned from the `khazalite-holds` branch (`5e52e2a5`, `ea96eba3`) to BSData `main` `487e2d9f`, which merged that branch on 2026-11-07 (#1757; four new checksums, two byte-identical files at their new URLs); 249 artifacts. The 2026-11-03 manifest it copies is the 2026-10-29 manifest with the 17 Wahapedia rules pages re-pinned at their 2026-11-03 bytes (same URLs; every consumed card unchanged, #1757); 249 artifacts. The 2026-10-29 manifest it copies holds the twelve official PDFs Games Workshop re-published on 2026-10-28 (publication identity continuity), drops the five delisted official documents with no successor, and pins two BSData Cities of Sigmar Legends catalogues at `main` `6909c140` (provisional community transcriptions) |
+| `data/aos4/reviews/corpus-2026-12-17.json` | faction approval, diagnostic policies, exact exceptions, semantic overrides, dispositions, official evidence, and the past-season boundary (#2042) |
 | `data/aos4/identities/corpus.json` | deterministic source aliases to stable canonical IDs; `retired: true` keeps a rule the source no longer prints registered without ever resolving to it |
 | `data/aos4/catalog/catalog.json` | complete audit catalog with source artifacts, records, transformations, and structured facts |
 | `data/aos4/catalog/official-battle-profiles.json` | every extracted official profile fact with an explicit runtime/reference/superseded disposition |
 | `src/aos4/generated/corpus/runtime.json` | compact application projection |
 | `src/aos4/generated/corpus/defaults.json` | accepted default faction and rules context |
-| `data/aos4/reports/corpus-2026-12-12-reconciliation.json` | official-to-secondary matches, field discrepancies, and profile-only gaps |
-| `data/aos4/reports/corpus-2026-12-12-summary.json` | strict-gate counts, dispositions, and product checksums |
+| `data/aos4/reports/corpus-2026-12-17-reconciliation.json` | official-to-secondary matches, field discrepancies, and profile-only gaps |
+| `data/aos4/reports/corpus-2026-12-17-summary.json` | strict-gate counts, dispositions, and product checksums |
 
 The strict report currently records:
 
 - 29 decoded source factions: 28 playable armies (Khazalite Holds in matched play and Spearhead,
   #2087) plus the Endless Spells container
-- 1,381 warscrolls (4 profile-only, see below) and 1,062 battle profiles
-- 5,572 abilities
-- 2,375 weapons
-- 1,654 content groups
-- 253 source artifacts and 21,550 live source records
+- 1,378 warscrolls (4 profile-only, see below) and 1,060 battle profiles
+- 5,562 abilities
+- 2,368 weapons
+- 1,658 content groups
+- 249 source artifacts and 21,501 live source records
 - every live record consumed or explicitly dispositioned, with zero unresolved integrity issues
 - 6 illustrative core-rules example ability cards (Mystic Shield / Resurrection) explicitly
   ignored so they never appear as reminders (customer report 2026-07-31)
 - no BSData record: the three translated Khazalite Holds cards corpus 2026-10-20b ignored left with
   their catalogues in corpus 2026-11-17 (#1757)
 - 18,897 May 2026 bulk warscroll/faction-rule records explicitly superseded and excluded
-- 1,707 extracted GW battle-profile facts (1,594 effective): 1,047 applied to runtime, 4 reviewed
-  profile-only gaps (the four White Dwarf Legends rows whose rules only BSData carried;
-  ledger `data/aos4/reviews/profile-only-deviations.json`), 543
-  structured references and 113 superseded (the October 2026 Battle Profiles - Khazalite Holds rows
-  the November 2026 core document reprints, and the 55 core Seraphon rows Battle Profiles -
-  Seraphon replaces). Corpus 2026-11-19 also reads an enhancement table printed on the same page as unit
+- 1,711 extracted GW battle-profile facts (1,596 effective): 1,048 applied to runtime, 5 reviewed
+  profile-only gaps (the four White Dwarf Legends rows whose rules only BSData carried, and the second
+  Legends Grombrindal; ledger `data/aos4/reviews/profile-only-deviations.json`), 543
+  structured references and 115 superseded (the October 2026 Battle Profiles - Khazalite Holds and
+  November 2026 Battle Profiles - Seraphon rows the core document reprints). Corpus 2026-11-19 also reads an enhancement table printed on the same page as unit
   tables: earlier extractions silently dropped those rows (about 207 roster-option facts across
   eleven factions in the October edition, all structured references, no runtime effect). Text the
   core Battle Profiles strikes through is not extracted (corpus 2026-09-29, #1757)
+- the 16 December 2026 Games Workshop update (#1757), on top of 2026-12-12. Games Workshop re-published
+  Battle Profiles (`9665dfb2` → `9813c46e`), Rules Updates (`d78cb5c2` → `00ad4a5d`) and the faction
+  packs for Ossiarch Bonereapers, Slaves to Darkness, Sons of Behemat, Soulblight Gravelords and
+  Sylvaneth. The Endless Spells Update is renamed Universal Manifestations and Artefacts of Power with
+  the same bytes. Wahapedia moved 66 of its 87 pinned files to print the same update
+  - entities stay at 12,372 and relationships go from 15,404 to 15,405: the delisted April publication leaves, and the
+    Khazalite Holds Magmic Battleforge gains a battle profile on the id the registry already held. 24
+    ability texts, 8 timings, 1 casting value and 207 unit points change. No other id moves
+  - Twin Tides ships from Rules Updates page 52 in both the shooting and combat phases, because the
+    Wahapedia page leaves the phases out of its timing
+  - Rune of Farsight and Magmic Tunnelling now cite Faction Pack: Fyreslayers pages 2 and 12. The Rules
+    Updates no longer print those errata, and the rules are unchanged (owner decision 2026-10-20)
+  - the December Battle Profiles print two Legends units named Grombrindal, the White Dwarf. The 340
+    point row has no rules in any accepted source, so it is a ledgered gap; matching by name alone hid
+    it, and the merge now counts only one row per name
+  - two extraction fixes: a Battle Profiles page 24 cell that was dropped when a header sits lower than
+    its row, and glyphs some December PDFs name instead of encoding (opted into per document with
+    `resolveNamedGlyphs`, so earlier documents keep their reviewed checksums)
+  - not carried, as in earlier corpora: new FAQ answers, Path to Glory and Anvil of Apotheosis changes,
+    and enhancement and regiment points. The withdrawn General's Handbook 2025-26 errata keep their
+    shipped past-season text
 - the 2026-12-12 Seraphon heroic traits from the printed battletome (#2126), on top of 2026-12-11b. No
   source artifact changes. The owner supplied a private 27-page phone scan of the printed Battletome:
   Seraphon (November 2026, English; PDF sha256 `b45fd836…`, printed pages 64-90). It is not committed,

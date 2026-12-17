@@ -302,7 +302,11 @@ export const officialOverrideExcerptNeedles = (
                       : []
                   )
                 )
-              : []
+              : // A page can print its timing bars apart from the abilities they time (Faction Pack:
+                // Fyreslayers page 2, #1757).
+                field === 'timingOverrides'
+                ? ((value as { timings?: Array<{ raw?: string }> }).timings ?? []).map(timing => timing.raw)
+                : []
         ),
       ].filter((value): value is string => Boolean(value?.trim()))
     )

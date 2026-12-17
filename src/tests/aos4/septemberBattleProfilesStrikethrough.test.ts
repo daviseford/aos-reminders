@@ -47,8 +47,14 @@ describe('struck text in the September 2026 Battle Profiles (#1757)', () => {
   const profilesNamed = (name: string): BattleProfile[] =>
     battleProfiles.filter(profile => profile.name === `${name} battle profile`)
 
-  it('records no struck notes once the October 2026 re-publication removes them', () => {
-    expect(struckFacts).toEqual([])
+  it('records only the note the December 2026 Battle Profiles strike (corpus 2026-12-17)', () => {
+    expect(struckFacts.map(fact => [fact.name, fact.struckNotes])).toEqual([
+      ['Allies of the Free Cities Vulkyn Flameseekers', [REINFORCEMENT]],
+    ])
+    const [profile] = profilesNamed('Allies of the Free Cities Vulkyn Flameseekers')
+    expect(profile.notes).toEqual([
+      'This unit can only be taken in an Allies of the Free Cities Army of Renown.',
+    ])
   })
 
   it('no longer ships a reinforcement restriction the official row struck', () => {

@@ -34,10 +34,10 @@ const ledger = readJson<{ records: OfficialBattleProfileRecord[] }>(
   'official-battle-profiles.json'
 )
 
-const SEPTEMBER_RULES_UPDATES = 'd78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda'
+const SEPTEMBER_RULES_UPDATES = '00ad4a5db5bbe05c52231776743adfc9c1f2db75f8786c2e871df3833c8e35c2'
 // Games Workshop re-uploaded the September 2026 core Battle Profiles on 2026-09-25 (same title
 // and date; Khainite Shadowstalkers 100 -> 130 points); corpus 2026-09-25 re-pinned it (#1999).
-const SEPTEMBER_BATTLE_PROFILES = '9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469'
+const SEPTEMBER_BATTLE_PROFILES = '9813c46e3760ffdcaa88c931da1c8aa71ff8c36c245ed9b1e7b96e1795311c5a'
 const KHAZALITE_BATTLE_PROFILES = '557e149b1a71cff84b10276d0f46db26bb83533cb0e5a148a30cd6999ff49f29'
 
 const entityById = new Map<string, ContentEntity>(
@@ -155,15 +155,11 @@ describe('the September 2026 Games Workshop update (#1757)', () => {
     // Corpus 2026-10-26 (#2087) also applied Battle Profiles - Khazalite Holds (October 2026).
     // corpus 2026-11-19 (#1757): the 18 November core document prints Khazalite Holds itself, so every
     // Khazalite Holds pack row is superseded and the core document is the single effective source.
-    // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon (November 2026) is the effective source for
-    // every Seraphon row and the core document for every other faction.
-    const SERAPHON_BATTLE_PROFILES = 'c813ecc4a1ef4397f6fb70816b11ba793acda3f59316c5cc1ca46a4462108fc0'
+    // corpus 2026-12-17 (#1757): the December core document also prints Seraphon, so the November
+    // Battle Profiles - Seraphon supplement is superseded too.
     expect(new Set(effective.map(record => record.artifactChecksum))).toEqual(
-      new Set([SEPTEMBER_BATTLE_PROFILES, SERAPHON_BATTLE_PROFILES])
+      new Set([SEPTEMBER_BATTLE_PROFILES])
     )
-    effective
-      .filter(record => (record.fact as { faction?: string }).faction === 'Seraphon')
-      .forEach(record => expect(record.artifactChecksum, record.fact.name).toBe(SERAPHON_BATTLE_PROFILES))
     const khazalitePack = ledger.records.filter(
       record => record.artifactChecksum === KHAZALITE_BATTLE_PROFILES
     )
@@ -181,10 +177,10 @@ describe('the September 2026 Games Workshop update (#1757)', () => {
         fact: expect.objectContaining({ points: 140 }),
       }),
     ])
-    // The core document re-prices the July 2026 Ogor Mawtribes supplement units.
+    // The core document re-prices the July 2026 Ogor Mawtribes supplement units (December 2026 values).
     const ogor = (name: string) =>
       effective.find(record => record.fact.kind === 'unit' && record.fact.name === name)?.fact.points
-    expect(ogor('Maulbeast Raiders')).toBe(210)
+    expect(ogor('Maulbeast Raiders')).toBe(190)
     expect(ogor('Redd the Maw, High Slaughtermaster')).toBe(420)
   })
 })

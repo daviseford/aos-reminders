@@ -502,6 +502,21 @@ describe('current Wahapedia HTML reconciliation', () => {
     )
     expect(withOverride.reconciliation.matchedOfficialUnitFacts).toBe(1)
     expect(withOverride.reconciliation.unmatchedOfficialUnitFacts).toEqual([])
+
+    // A second unit printed under the same name is not the page's unit, so it stays a visible gap.
+    const namesake = { ...official, key: 'legends:namesake', points: 90, factChecksum: '3'.repeat(64) }
+    const withNamesake = mergeCurrentWahapediaWarscrollPages(
+      emptyDatasetWith(old),
+      [page],
+      [official, namesake],
+      [],
+      [],
+      [],
+      new Set(['000000338'])
+    )
+    expect(withNamesake.reconciliation.matchedOfficialUnitFacts).toBe(1)
+    expect(withNamesake.reconciliation.unmatchedOfficialUnitFacts).toMatchObject([{ points: 90 }])
+    expect(withNamesake.dataset.warscrolls.map(record => record.cost)).toEqual(['120'])
     const merged = withOverride.dataset.warscrolls.find(record => record.id === '000000338')
     expect(merged?.meta.rulesContextKinds).toEqual(['legends'])
   })
