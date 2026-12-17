@@ -136,8 +136,11 @@ describe('reminder source link characterization', () => {
     ).toBeGreaterThan(50)
     expect(links.some(link => href(link).endsWith('/warscrolls.html'))).toBe(false)
     expect(links.some(link => link.startsWith('official\t'))).toBe(true)
-    // corpus 2026-12-07 (#1757): the universal manifestation cards link the official Endless Spells Update.
-    expect(links.filter(link => link.includes('\tEndless Spells Update\t')).length).toBeGreaterThan(50)
+    // corpus 2026-12-07 (#1757): the universal manifestation cards link the official Endless Spells
+    // Update, which Games Workshop renamed in December (corpus 2026-12-17).
+    expect(
+      links.filter(link => link.includes('\tUniversal Manifestations and Artefacts of Power\t')).length
+    ).toBeGreaterThan(50)
     // Reminders whose merged abilities cite several destinations still list each one once.
     const multi = capture.flatMap(army => army.reminders).filter(reminder => reminder.links.length > 1)
     expect(multi.length).toBeGreaterThan(5)

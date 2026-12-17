@@ -372,13 +372,14 @@ describe('official-profile sweep', () => {
       ]
         // corpus 2026-11-19 (#1757): the 13 Khazalite Holds battletome picks now match the Wahapedia page.
         .map(name => ({ code: 'unmatched-roster-option', name, context: 'legends', page: 75 }))
-        // corpus 2026-12-12: Battle Profiles - Seraphon page 2 options the printed battletome omits.
+        // corpus 2026-12-12: options the printed Seraphon battletome omits
+        // (Battle Profiles - Seraphon page 2; from corpus 2026-12-17, December core page 19).
         .concat(
           ['Beastmaster', 'Reptilian Cunning'].map(name => ({
             code: 'unmatched-roster-option',
             name,
             context: 'standard',
-            page: 2,
+            page: 19,
           }))
         )
         .sort(byName)

@@ -470,7 +470,8 @@ describe('Regiments of Renown in the corpus (issue #1858)', () => {
     // corpus 2026-11-19 (#1757): the 18 November core Battle Profiles prints all four Khazalite Holds
     // regiments, superseding every Battle Profiles - Khazalite Holds page 3 row: 76 core rows + 4 superseded.
     // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon page 3 adds the two new Seraphon regiments.
-    expect(rows).toHaveLength(82)
+    // corpus 2026-12-17 (#1757): the December core document prints both, superseding the supplement's rows.
+    expect(rows).toHaveLength(84)
     expect(rows.map(record => record.fact.name)).not.toContain('Stumblefoot Gargant')
     const applied = rows.filter(record => record.disposition === 'applied-to-runtime')
     expect(applied).toHaveLength(78)
@@ -486,7 +487,14 @@ describe('Regiments of Renown in the corpus (issue #1858)', () => {
         .filter(record => record.disposition === 'superseded')
         .map(record => record.fact.name)
         .sort()
-    ).toEqual(['Fjori’s Flamebearers', 'Fjori’s Vengeance', 'Gotrek Gurnisson', 'Thengin’s Grudgesettlers'])
+    ).toEqual([
+      'Fjori’s Flamebearers',
+      'Fjori’s Vengeance',
+      'Gotrek Gurnisson',
+      'The Beacon of Zhanuax',
+      'The Horns of Quetzl',
+      'Thengin’s Grudgesettlers',
+    ])
     expect(
       rows
         .filter(record => record.disposition === 'structured-reference')
@@ -518,7 +526,7 @@ describe('Krong the Club from the re-pinned Wahapedia collections (issues #1999,
   const WAHAPEDIA_RECORD =
     'source-record:wahapedia:html:https://wahapedia.ru/aos4/factions/blades-of-khorne/warscrolls.html#datasheet:Krong-The-Club/warscroll'
   const BATTLE_PROFILES_PAGE =
-    'source-record:games-workshop:9665dfb25e893ea49706ecf5670e037f8c5836445b6fe8a97ec4c4bc6945a469%3Apage%3A59'
+    'source-record:games-workshop:9813c46e3760ffdcaa88c931da1c8aa71ff8c36c245ed9b1e7b96e1795311c5a%3Apage%3A59'
   const REGIMENTS_PACK_PAGE =
     'source-record:games-workshop:a5030c646f10ed0e49a7667657bf8c08feb94badc4bbfbedfa49fd25905784d4%3Apage%3A5'
   const OFFICIAL_INCLUSION = [

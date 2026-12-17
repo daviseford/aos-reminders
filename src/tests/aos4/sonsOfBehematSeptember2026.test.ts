@@ -19,16 +19,17 @@ import { AOS4_FULL_CATALOG } from '../support/aos4FullCatalog'
  * Bonereapers collection since.
  */
 
-const SEPTEMBER_POINTS: Array<{ name: string; points: number }> = [
-  { name: 'Beast-smasher Mega-Gargant', points: 380 },
-  { name: 'Gatebreaker Mega-Gargant', points: 400 },
-  { name: 'King Brodd', points: 430 },
+// The December 2026 Battle Profiles re-price all but Kragnos (corpus 2026-12-17, #1757).
+const CURRENT_POINTS: Array<{ name: string; points: number }> = [
+  { name: 'Beast-smasher Mega-Gargant', points: 340 },
+  { name: 'Gatebreaker Mega-Gargant', points: 360 },
+  { name: 'King Brodd', points: 390 },
   { name: 'Kragnos, the End of Empires', points: 580 },
-  { name: 'Kraken-eater Mega-Gargant', points: 370 },
-  { name: 'Warstomper Mega-Gargant', points: 390 },
-  { name: 'Mancrusher Gargant', points: 140 },
-  { name: 'Scourge of Aqshy Gatebreaker Mega-Gargant', points: 400 },
-  { name: 'Scourge of Aqshy Mancrusher Gargant', points: 150 },
+  { name: 'Kraken-eater Mega-Gargant', points: 340 },
+  { name: 'Warstomper Mega-Gargant', points: 350 },
+  { name: 'Mancrusher Gargant', points: 120 },
+  { name: 'Scourge of Aqshy Gatebreaker Mega-Gargant', points: 360 },
+  { name: 'Scourge of Aqshy Mancrusher Gargant', points: 130 },
 ]
 
 const factionByName = (name: string): Faction =>
@@ -51,7 +52,7 @@ const profileFor = (warscroll: Warscroll): BattleProfile | undefined =>
 describe('the September 2026 Sons of Behemat battle-profile supplement (#1757)', () => {
   const sob = factionByName('Sons of Behemat')
 
-  it.each(SEPTEMBER_POINTS)('applies the September 2026 points for $name', ({ name, points }) => {
+  it.each(CURRENT_POINTS)('applies the current official points for $name', ({ name, points }) => {
     const warscroll = warscrollFor(sob, name)
     expect(warscroll).toBeDefined()
     expect(profileFor(warscroll!)).toMatchObject({ points })

@@ -167,6 +167,15 @@ ${effect}`,
     ).toEqual(['Hedkrakka’s Madmob', 'Hedkrakka Madmob', 'ORRUK'])
   })
 
+  it('also focuses on a timing bar the page prints apart from its ability (#1757)', () => {
+    const raw = 'Once Per Battle (Army), Any Shooting Phase'
+    const page = `RUNE OF FARSIGHT: Empowered by this rune … ${'unrelated '.repeat(300)}${raw}`
+    const override = { field: 'timingOverrides', value: { timings: [{ raw }] } }
+
+    expect(pageExcerpt(page, officialOverrideExcerptNeedles('RUNE OF FARSIGHT', []))).not.toContain(raw)
+    expect(pageExcerpt(page, officialOverrideExcerptNeedles('RUNE OF FARSIGHT', [override]))).toContain(raw)
+  })
+
   it('also focuses on the text of a table row the override reads as one line (#2095)', () => {
     const effect =
       'This unit can use a Retreat ability and still use Shoot and/or Charge abilities later in the turn.'

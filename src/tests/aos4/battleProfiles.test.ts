@@ -412,6 +412,31 @@ describe('Games Workshop Battle Profiles extraction', () => {
     )
   })
 
+  it('keeps the last row of a table when the next table header prints close below it (December 2026 page 24)', async () => {
+    const page = [
+      item('UNIT SIZE', 155, 760),
+      item('HEROES', 40, 760),
+      item('REGIMENT OPTIONS', 260, 760),
+      item('Warsong Revenant', 46, 537.55),
+      item('1', 174, 538.06),
+      item('210 (+20)', 215, 538.06),
+      item('Any Sylvaneth', 260, 538.06),
+      item('105 × 70mm', 515, 538.06),
+      item('HEROES', 36, 520.95),
+      item('UNIT SIZE', 155, 520.95),
+      item('REGIMENT OPTIONS', 260, 520.95),
+    ]
+    const result = await extractGamesWorkshopBattleProfiles(
+      new Uint8Array([1]),
+      'f'.repeat(64),
+      fakeLoader(70, { 24: page })
+    )
+
+    expect(result.facts).toContainEqual(
+      expect.objectContaining({ name: 'Warsong Revenant', points: 210, regimentOptions: ['Any Sylvaneth'] })
+    )
+  })
+
   it('assigns a vertically centred wrapped cell to one profile row', async () => {
     const result = await extractGamesWorkshopBattleProfiles(
       new Uint8Array([1]),

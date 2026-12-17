@@ -5,10 +5,13 @@ import {
   createGamesWorkshopSourceArtifact,
   extractGamesWorkshopFacts,
   extractGamesWorkshopPdfText,
+  glyphNameText,
   horizontalRulesFromOperatorList,
+  restoreNamedGlyphs,
   struckTextItems,
   type ArtifactManifestEntry,
   type GamesWorkshopDownload,
+  type PdfGlyph,
   type PdfDocumentLoader,
   type PdfTextItem,
 } from '../../aos4/data'
@@ -252,6 +255,51 @@ describe('Games Workshop official PDF extraction', () => {
     expect(result.diagnostics).toContainEqual(
       expect.objectContaining({ code: 'fact-not-found', severity: 'warning' })
     )
+  })
+})
+
+describe('official PDF named-glyph recovery (December 2026, #1757)', () => {
+  /** Painted glyphs of one run: plain characters, or `[what pdf.js reads, what the name spells]`. */
+  const run = (index: number, fontName: string, ...glyphs: Array<string | [string, string]>): PdfGlyph[] =>
+    glyphs.flatMap(glyph =>
+      typeof glyph === 'string'
+        ? Array.from(glyph).map(raw => ({ raw, fontName, run: index }))
+        : [{ raw: glyph[0], named: glyph[1], fontName, run: index }]
+    )
+  const restore = (strs: string[], glyphs: PdfGlyph[], fontName = 'body') =>
+    restoreNamedGlyphs(
+      strs.map(str => ({ str, fontName })),
+      glyphs
+    )
+
+  it('reads the text a glyph name spells and rejects other names', () => {
+    expect(['e.sc', 'six.taboldstyle', 'R_A', 'u002D.j', 'bullet'].map(glyphNameText)).toEqual([
+      'e',
+      '6',
+      'RA',
+      '-',
+      undefined,
+    ])
+  })
+
+  it('restores letters pdf.js reports as control codes or drops as whitespace', () => {
+    const glyphs = run(1, 'body', 'W', ['\u0001', 'a'], ['\t', 'r'], ['\u0002', 'd'], ' (', ['\r', '6'], '+)')
+    expect(restore(['W\u0001 \u0002 (+)'], glyphs)).toEqual([{ str: 'Ward (6+)', joined: false }])
+  })
+
+  it('keeps a word whole when pdf.js splits it at a lost letter', () => {
+    const glyphs = run(1, 'body', 'H', ['\t', 'e'], ['\u0001', 'r'], ['\n', 'o'])
+    expect(restore(['H', '\u0001'], glyphs)).toEqual([
+      { str: 'H', joined: false },
+      { str: 'ero', joined: true },
+    ])
+  })
+
+  it('skips whole runs painted off the page, and throws rather than guess', () => {
+    const glyphs = [...run(1, 'title', 'RULES'), ...run(2, 'body', 'H', ['\u0001', 'e'])]
+    expect(restore(['H\u0001'], glyphs)).toEqual([{ str: 'He', joined: false }])
+    expect(() => restore(['Hero'], glyphs)).toThrow('PDF glyphs do not match')
+    expect(() => restore(['RULES'], glyphs, 'body')).toThrow('PDF glyphs do not match')
   })
 })
 

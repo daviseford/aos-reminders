@@ -21,6 +21,7 @@ import {
   extractBsDataWarscrolls,
   extractGamesWorkshopBattleProfileSupplement,
   extractGamesWorkshopBattleProfiles,
+  createPdfJsDocumentLoader,
   extractGamesWorkshopPdfText,
   GAMES_WORKSHOP_ARTICLE_ADAPTER_VERSION,
   readGamesWorkshopArticle,
@@ -1344,6 +1345,7 @@ const validateOfficialEvidence = async (
         maxPages: 400,
         maxTextBytes: 32 * 1024 * 1024,
         timeoutMs: 120_000,
+        loader: createPdfJsDocumentLoader({ resolveNamedGlyphs: document.resolveNamedGlyphs }),
       }
     )
     if (!extraction.document || extraction.diagnostics.some(diagnostic => diagnostic.severity === 'error')) {

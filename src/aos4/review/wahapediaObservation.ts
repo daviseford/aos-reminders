@@ -16,12 +16,16 @@ export const WAHAPEDIA_DATA_EXPORT_URL = 'https://wahapedia.ru/aos4/the-rules/da
  * Re-reviewed 2026-11-03 (#1757) at new bytes that group the definitions by publication and add a
  * 2026-27 section. All 211 distinct FAQ/Errata sentences repeat official PDFs or accepted pages
  * (one is the known "No, not unless" rewording), and every 2026-27 rules difference is an October
- * 2026 Rules Updates change the runtime already ships or does not carry as a record. The earlier
- * reviewed bytes (d3afb7b4…07bb) are no longer live and alarm again if they return.
+ * 2026 Rules Updates change the runtime already ships or does not carry as a record.
+ *
+ * Re-reviewed 2026-12-17 (#1757) in full, definitions included, because the earlier bytes were not
+ * kept to diff against. Every rule it states agrees with an accepted rules page, the December 2026
+ * Rules Updates or shipped text; its one line with no accepted source (a drawn line is "1mm wide")
+ * is a measuring convention the app does not carry. Earlier bytes alarm again if they return.
  */
 export const WAHAPEDIA_GLOSSARY_URL = 'https://wahapedia.ru/aos4/the-rules/glossary/' as const
 export const WAHAPEDIA_GLOSSARY_FINGERPRINT =
-  '028919775c318ab80c409d48dc27f1957662700a133ffd364fc87fca39cea3e9' as const
+  'd19f000a70d3625bf0d95c9fb329fbbbc8c04f271568d025bf0df590c3b49113' as const
 
 export type WahapediaObservedSourceKind =
   | 'data-export-index'

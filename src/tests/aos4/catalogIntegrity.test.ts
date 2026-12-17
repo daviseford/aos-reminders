@@ -99,9 +99,9 @@ const certifiedRuntime = JSON.parse(
   sourceRecords: Array<{ id: string }>
 }
 
-const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-11b.json')
+const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-17.json')
 const identityRegistry = readJson<IdentityRegistry>('identities', 'corpus.json')
-const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-12-summary.json')
+const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-17-summary.json')
 const officialBattleProfiles = readJson<OfficialBattleProfileReport>(
   'catalog',
   'official-battle-profiles.json'
@@ -238,15 +238,15 @@ describe('AoS 4 catalog generation integrity', () => {
         // prose Interpret the Great Plan and its official article card add 2 records (1 ability), and the two
         // kept Seraphon export rows (Reptilian Cunning, Beastmaster) 2 more.
         warscrolls: 1378,
-        battleProfiles: 1059,
+        battleProfiles: 1060,
         abilities: 5562,
         weapons: 2368,
-        sourceArtifacts: 250,
-        sourceRecords: 21522,
+        sourceArtifacts: 249,
+        sourceRecords: 21501,
         ignoredSourceRecords: 21658,
       },
       integrity: {
-        consumedSourceRecords: 21515,
+        consumedSourceRecords: 21494,
         issues: [],
         supersededSourceRecords: {
           count: 21651,
@@ -375,13 +375,13 @@ describe('AoS 4 catalog generation integrity', () => {
     // corpus 2026-12-08 (#2123): + one Warhammer Community article.
     // corpus 2026-12-11 (#1757): + the Scorched Earth battle tactics card.
     // corpus 2026-12-11b (#1757): - the three opengameproject/aos-data catalogues.
-    expect(acceptedManifest.artifacts).toHaveLength(250)
+    expect(acceptedManifest.artifacts).toHaveLength(249)
     expect(
       acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'wahapedia-export/1')
     ).toHaveLength(13)
     expect(
       acceptedManifest.artifacts.filter(artifact => artifact.adapterVersion === 'games-workshop-pdf/1')
-    ).toHaveLength(162)
+    ).toHaveLength(161)
     // Corpus 2026-10-20b (#2087) pins six Khazalite Holds catalogues from the unmerged BSData
     // `khazalite-holds` branch at 5e52e2a5, provisional until `main` or Wahapedia carries them.
     // Corpus 2026-10-26 re-pins the two catalogues that changed upstream (the library and the faction
@@ -461,12 +461,12 @@ describe('AoS 4 catalog generation integrity', () => {
       // emits enhancement tables printed on unit pages.
       // corpus 2026-11-25 (#1757): Battle Profiles - Seraphon supersedes the 55 core Seraphon rows and
       // adds 57 effective ones (units, 19 roster options, the two new regiments).
-      records: 1707,
-      effective: 1594,
-      superseded: 113,
-      units: 1044,
+      records: 1711,
+      effective: 1596,
+      superseded: 115,
+      units: 1046,
       rosterOptions: 581,
-      regimentsOfRenown: 82,
+      regimentsOfRenown: 84,
       // The September 2026 Sons of Behemat supplement superseded the July 2026 main-document
       // rows it re-published (ten unit rows and, by name, four regiment-of-renown rows) and
       // applied its points corrections. As of 2026-09-22 (issue #1999) the four brand-new
@@ -497,18 +497,18 @@ describe('AoS 4 catalog generation integrity', () => {
       // and both Hunters of Huanchi variants, have no supplement row and keep Wahapedia values); Battle
       // Profiles - Seraphon applies 33 units and two regiments, and three new units are profile-only.
       // corpus 2026-12-08b (#2126): those three units now have rules.
-      appliedToRuntime: 1047,
-      profileOnly: 4,
+      appliedToRuntime: 1048,
+      profileOnly: 5,
       structuredReference: 543,
     })
-    expect(officialBattleProfiles.records).toHaveLength(1707)
+    expect(officialBattleProfiles.records).toHaveLength(1711)
     officialBattleProfiles.records.forEach(record => {
       expect(record.fact.factChecksum).toMatch(/^[0-9a-f]{64}$/)
       expect(record.fact.sourceRecordId).toMatch(/^source-record:games-workshop:/)
     })
     expect(
       officialBattleProfiles.records.filter(record => record.disposition === 'profile-only')
-    ).toHaveLength(4)
+    ).toHaveLength(5)
   })
 
   it('does not allow superseded bulk rule rows into the live catalog', () => {
@@ -771,7 +771,7 @@ describe('AoS 4 catalog generation integrity', () => {
       expect(profiles).toEqual([
         expect.objectContaining({
           unitSize: 10,
-          points: 150,
+          points: 140,
           rulesContextIds: [seasonal.id, pastSeason.id, standard.id].sort(),
         }),
       ])

@@ -131,12 +131,12 @@ describe('the official-first intake gate (#1820)', () => {
   it('accepts the current baseline: the accepted reconciliation passes with the recorded ledger', () => {
     const reconciliation = JSON.parse(
       readFileSync(
-        path.join(process.cwd(), 'data', 'aos4', 'reports', 'corpus-2026-12-12-reconciliation.json'),
+        path.join(process.cwd(), 'data', 'aos4', 'reports', 'corpus-2026-12-17-reconciliation.json'),
         'utf8'
       )
     ) as WahapediaHtmlReconciliation
     const review = JSON.parse(
-      readFileSync(path.join(process.cwd(), 'data', 'aos4', 'reviews', 'corpus-2026-12-12.json'), 'utf8')
+      readFileSync(path.join(process.cwd(), 'data', 'aos4', 'reviews', 'corpus-2026-12-17.json'), 'utf8')
     ) as CorpusReview
     const ledger = parseProfileOnlyDeviationLedger(
       JSON.parse(readFileSync(path.join(process.cwd(), DEFAULT_PROFILE_ONLY_DEVIATIONS_PATH), 'utf8'))
@@ -149,12 +149,16 @@ describe('the official-first intake gate (#1820)', () => {
     // corpus 2026-11-25 (#1757): three new Battletome: Seraphon units (Battle Profiles - Seraphon) whose
     // warscrolls no accepted source prints join them.
     // corpus 2026-12-08b (#2126): the pinned community catalogue prints all three.
-    expect(reconciliation.unmatchedOfficialUnitFacts).toHaveLength(4)
-    expect(ledger.deviations).toHaveLength(4)
+    // corpus 2026-12-17 (#1757): the December Battle Profiles add a second Legends Grombrindal, whose
+    // warscroll no accepted source prints.
+    expect(reconciliation.unmatchedOfficialUnitFacts).toHaveLength(5)
+    expect(ledger.deviations).toHaveLength(5)
     expect(new Set(ledger.deviations.map(deviation => deviation.faction))).toEqual(
       new Set(['Warhammer Legends'])
     )
-    ledger.deviations.forEach(deviation => expect(deviation.reason).toMatch(/BSData.*DMCA/))
+    ledger.deviations.forEach(deviation =>
+      expect(deviation.reason).toMatch(/BSData.*DMCA|second Legends unit named Grombrindal/)
+    )
     expect(
       profileOnlyGateIssues(reconciliation.unmatchedOfficialUnitFacts, ledger, review.officialDocuments)
     ).toEqual([])

@@ -23,17 +23,18 @@ import { AOS4_FULL_CATALOG } from '../support/aos4FullCatalog'
  */
 
 // Corpus 2026-10-20 and again 2026-10-27 re-pin both pages (#1757); they still print the erratum.
-// corpus 2026-11-24 (#1757): both pages re-pinned again from the 2026-11-22 export.
-const RE_PINNED_ROOT = 'artifact:sha256:d67f47ca7d2490b1bb7d77a01ca0712efa3ab5583ff09318747fe0c792b80c4f'
+// corpus 2026-11-24 (#1757): both pages re-pinned again from the 2026-11-22 export, and once more by corpus
+// 2026-12-17.
+const RE_PINNED_ROOT = 'artifact:sha256:cb5c57aabc790bce89893eff4fe73dbef6fda9def579828b62f8a130005c4933'
 const RE_PINNED_COLLECTION =
-  'artifact:sha256:b4cc420ddfc72a6e835cd324fbf542ac9f70085aa883c048a49c0f076a019994'
+  'artifact:sha256:6e9e507df16e9cd4fde43f449620969176453bd9c5e5e65be5a54a3df7b77b0d'
 const SURCHARGE = /reinforced and has more than half of its starting models/
-const NOVEMBER_RULES_UPDATES_PAGE_65 =
-  'source-record:games-workshop:d78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda%3Apage%3A65'
+const RULES_UPDATES_LANCE_OF_OSSIA_PAGE =
+  'source-record:games-workshop:00ad4a5db5bbe05c52231776743adfc9c1f2db75f8786c2e871df3833c8e35c2%3Apage%3A67'
 /**
  * corpus 2026-11-24 (#1757): the re-pinned root page prints the page 65 Lance of Ossia erratum, so
  * the four overrides retired; each ability cites only the page, and the Rules Updates page stays
- * pinned as reviewed official evidence.
+ * pinned as reviewed official evidence (November page 65, December 2026 page 67).
  */
 const PRINTED_BY_PAGE = new Set([
   'ability:1cc1cbd2-23e1-5741-ac02-0e13461db4c5', // Vengeful Outriders
@@ -147,13 +148,13 @@ describe('Ossiarch Bonereapers September 2026 Rules Updates page 64 (#2037)', ()
       expect(lance.text.declare).toBe(declare)
       expect(lance.text.effect).toBe(effect)
       expect(lance.text.effect).not.toMatch(SURCHARGE)
-      const citesPage65 = lance.sourceRefs.some(
-        reference => String(reference.sourceRecordId) === NOVEMBER_RULES_UPDATES_PAGE_65
+      const citesErratumPage = lance.sourceRefs.some(
+        reference => String(reference.sourceRecordId) === RULES_UPDATES_LANCE_OF_OSSIA_PAGE
       )
       expect(
-        citesPage65 ||
+        citesErratumPage ||
           (PRINTED_BY_PAGE.has(id) &&
-            pinnedRulesUpdatesPages.has(NOVEMBER_RULES_UPDATES_PAGE_65) &&
+            pinnedRulesUpdatesPages.has(RULES_UPDATES_LANCE_OF_OSSIA_PAGE) &&
             artifactIds(lance).includes(RE_PINNED_ROOT))
       ).toBe(true)
     }

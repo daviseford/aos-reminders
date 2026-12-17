@@ -90,7 +90,7 @@ describe('Sons of Behemat battletome on the re-pinned Wahapedia pages (issue #19
     const units: Array<{ name: string; points: number; unitSize: number; keywords: string[] }> = [
       {
         name: 'Ma Maegran, Chooser of the Mighty',
-        points: 370,
+        points: 340,
         unitSize: 1,
         keywords: ['HERO', 'UNIQUE', 'MONSTER', 'WIZARD (1)', 'DESTRUCTION', 'SONS OF BEHEMAT', 'LITTLE'],
       },
@@ -102,13 +102,13 @@ describe('Sons of Behemat battletome on the re-pinned Wahapedia pages (issue #19
       },
       {
         name: 'Boss-stompers',
-        points: 370,
+        points: 350,
         unitSize: 3,
         keywords: ['MONSTER', 'CHAMPION', 'DESTRUCTION', 'SONS OF BEHEMAT', 'LITTLE'],
       },
       {
         name: 'Rock-hurlers',
-        points: 380,
+        points: 360,
         unitSize: 3,
         keywords: ['MONSTER', 'CHAMPION', 'DESTRUCTION', 'SONS OF BEHEMAT', 'LITTLE'],
       },

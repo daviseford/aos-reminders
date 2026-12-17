@@ -110,6 +110,12 @@ export interface CorpusOfficialDocument {
   artifact: ArtifactManifestEntry
   title: string
   documentKind?: 'reference' | 'battle-profiles' | 'battle-profile-supplement'
+  /**
+   * The PDF sets keywords in small-caps glyphs pdf.js cannot map to characters, so its page text is
+   * read with those glyphs recovered by name (December 2026). Per document, because the reviewed page
+   * checksums of earlier PDFs record the unrecovered text.
+   */
+  resolveNamedGlyphs?: boolean
   rulesContextIds: RulesContextId[]
   faction?: string
   version?: string

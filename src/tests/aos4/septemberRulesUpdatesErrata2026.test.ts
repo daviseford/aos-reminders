@@ -11,7 +11,7 @@ import { AOS4_FULL_CATALOG } from '../support/aos4FullCatalog'
  * corrected rule, the reprint), so each also cites the September document.
  */
 
-const RULES_UPDATES = 'd78cb5c2bf1bdbd72a04804f3f7872bdf3a307a910ee1b0e51bea93ba9673fda'
+const RULES_UPDATES = '00ad4a5db5bbe05c52231776743adfc9c1f2db75f8786c2e871df3833c8e35c2'
 
 const entityById = new Map<string, ContentEntity>(
   AOS4_FULL_CATALOG.entities.map(entity => [entity.id, entity])
@@ -72,9 +72,9 @@ describe('Summon Shyish Reaper uses the September 2026 erratum for every army (#
     expect(summon.cost).toEqual({ kind: 'spell', value: 6 })
   })
 
-  it('cites page 59 on both Army of Renown copies', () => {
-    expect(citesPage(ability('ability:29b435ca-1b95-5dbc-a229-0b426059d82e'), 59)).toBe(true)
-    expect(citesPage(ability('ability:60de0166-0d8c-5ffe-9892-144cc2f91093'), 59)).toBe(true)
+  it('cites page 61 on both Army of Renown copies', () => {
+    expect(citesPage(ability('ability:29b435ca-1b95-5dbc-a229-0b426059d82e'), 61)).toBe(true)
+    expect(citesPage(ability('ability:60de0166-0d8c-5ffe-9892-144cc2f91093'), 61)).toBe(true)
   })
 })
 
@@ -98,9 +98,10 @@ describe('Summon Unholy Reliquary uses the September 2026 erratum for every army
     expect(summon.cost).toEqual({ kind: 'spell', value: 6 })
   })
 
-  it('cites page 72 on the Knights of the Crimson Keep copy', () => {
-    // corpus 2026-11-19 (#1757): the November Rules Updates inserts Ossiarch errata page 65, so later pages shift +1.
-    expect(citesPage(ability('ability:e57cb4e8-1fe1-56ff-b093-9a76c568517e'), 72)).toBe(true)
+  it('cites page 75 on the Knights of the Crimson Keep copy', () => {
+    // corpus 2026-11-19 (#1757): the November Rules Updates inserts Ossiarch errata page 65, so later pages shift +1;
+    // corpus 2026-12-17: the December edition moves it to page 75.
+    expect(citesPage(ability('ability:e57cb4e8-1fe1-56ff-b093-9a76c568517e'), 75)).toBe(true)
   })
 })
 
@@ -128,8 +129,8 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
       'effect',
       'Set the Attacks characteristic of the target’s Warpvolt Scourgers to 10 for the rest of the turn.',
       /On a 2\+/,
-      // corpus 2026-11-19 (#1757): November Rules Updates page (was 66).
-      67,
+      // corpus 2026-11-19 (#1757): November Rules Updates page 67; December page 70 (corpus 2026-12-17).
+      70,
     ],
     [
       'Abyssal Dweller loses its Move penalty',
@@ -161,7 +162,7 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
       'effect',
       'If this unit’s shooting attacks inflicted damage on the target this turn, apply 1 of the following effects. Otherwise, roll a dice. On a 3+, apply 1 of the following effects:\nPhantasmal Solvent: If the target has a Move characteristic of ‘-’, inflict 6 mortal damage on the target.\nAcidic Fug: Inflict D3 mortal damage on the target.\nCorrosive Mist: Inflict 1 mortal damage on each enemy unit within the target’s combat range.\nChoking Vapours: If the target is a WIZARD, subtract 1 from its power level until the start of your next turn.\nFear-laced Hallucinogen: If the target is a PRIEST, remove D3 ritual points from it.\nUnholy Prescription: Ward rolls cannot be made for the target for the rest of the turn.',
       /Fling Concoctions|roll two dice/,
-      59,
+      61,
     ],
     [
       'Song of the Lost heals any target',
@@ -169,8 +170,8 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
       'effect',
       'Until the start of your next turn, subtract 1 from wound rolls for attacks that target that friendly unit. In addition, if the chanting roll was 8+, pick 1 of the following effects:\nYou can Heal (3) the target.\nIf the target is not a MONSTER, ignore modifiers to save rolls for the target (positive and negative) until the start of your next turn.',
       /If the target is a MONSTER, Heal/,
-      // corpus 2026-11-19 (#1757): November Rules Updates page (was 75).
-      76,
+      // corpus 2026-11-19 (#1757): November Rules Updates page 76; December page 80 (corpus 2026-12-17).
+      80,
     ],
     [
       'Essence of the Gnaw targets a friendly unit',
@@ -194,7 +195,7 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
       'declare',
       'This ability must be used to deploy this Regiment of Renown instead of the ‘Deploy Unit’ ability or the ‘Deploy Regiment’ ability.',
       /Renown\.$/,
-      51,
+      52,
     ],
     [
       'Shifting Manifestations removes the old manifestation from play (Oracles of Fate)',
@@ -202,7 +203,7 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
       'effect',
       'If there is already a friendly MANIFESTATION from the list above on the battlefield, it is immediately banished and removed from play. Then, set up the MANIFESTATION you picked within 1" of the caster and visible to them.',
       /banished\. Then/,
-      41,
+      42,
     ],
     [
       'For the Kingdom! names the Flesh-eater Courts keyword',
@@ -210,7 +211,7 @@ describe('September 2026 Rules Updates ability text (#2060)', () => {
       'effect',
       'While you believe this DELUSION, add 1 to charge rolls for friendly KNIGHTS units and friendly FLESH-EATER COURTS MONSTERS while they are wholly within 12" of any friendly FLESH-EATER COURTS HEROES.\nAdd 2 to charge rolls for friendly KNIGHTS units and friendly FLESH-EATER COURTS MONSTERS instead while they are wholly within 12" of any friendly Abhorrant Ghoul Kings on Royal Zombie Dragons.',
       /FLEASH/,
-      43,
+      44,
     ],
     [
       'Shining Company (Spearhead) subtracts from hit rolls for attacks',

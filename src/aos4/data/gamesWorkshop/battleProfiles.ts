@@ -578,6 +578,7 @@ const extractUnitFacts = (
   const struck = pageItems.filter(item => item.struck)
   const items = live(pageItems)
   const rows = unitRows(items)
+  const headerBaselines = items.filter(item => /^UNIT SIZE$/.test(item.str.trim())).map(item => item.y)
 
   return rows.flatMap((row, rowIndex) => {
     const points = pointsForUnitRow(items, row)
@@ -593,8 +594,14 @@ const extractUnitFacts = (
     )
     if (!name || name.length < 3) return []
     const section = sectionForRow(items, row)
+    // The next table's header can print within reach of a table's last row (December 2026 page 24);
+    // stripping up to it would strip the row's own value, so only a header above the row is kept.
     const thirdColumn = withoutColumnHeader(
-      textValue(nearestRowItems(items, rows, rowIndex, 250, 401)),
+      textValue(
+        nearestRowItems(items, rows, rowIndex, 250, 401).filter(
+          item => item.y > row.y || !headerBaselines.some(y => y < row.y && Math.abs(item.y - y) < 1.5)
+        )
+      ),
       /^.*?(?:R\s*EGIMENT OPTIONS|R\s*E\s*L\s*E\s*V\s*A\s*N\s*T K\s*E\s*Y\s*WOR\s*DS)\s*/i
     )
     const extractedNotes = withoutColumnHeader(

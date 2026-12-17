@@ -12,13 +12,41 @@ full automated gate.
 
 ## Current campaign
 
-The current revision is `aos4-corpus-2026-12-12` (issue #2126): the Seraphon heroic traits from the printed
+The current revision is `aos4-corpus-2026-12-17` (issue #1757): the 16 December 2026 Battle Profiles, Rules
+Updates and five faction packs, with the 66 Wahapedia pages that print the same update, on top of
+`aos4-corpus-2026-12-12`. The manifest `accepted-2026-12-17.json` holds 249 artifacts.
+`aos4-maintenance.md` has every disposition. Its automated review is complete:
+
+| Measure | Result |
+| --- | ---: |
+| Accepted artifacts independently inventoried | 249/249 |
+| Explicit non-material discovery entries | 11 |
+| Final official/secondary reconciliation discrepancies | 359/359 |
+| Live audit source records | 21,501/21,501 |
+| Ignored-record dispositions (superseded + explicit) | 21,658/21,658 |
+| Live review pairs | 45,235/45,235 |
+| Independent outcomes | 90,470 pass; 0 finding; 0 cannot-verify |
+
+The source inventory binds fresh observations taken for this intake on 2026-12-17, from 16:50Z to
+16:57Z: `discover-official` (169 sources), Wahapedia (90 sources, 0 inaccessible) and the named article
+(1 source). Every accepted artifact matched by URL, and all 87 pinned Wahapedia files matched the live
+bytes. The certification is `aos4-corpus-2026-12-17-machine-r1` (campaign 2026-12-17T17:30:48Z). Reuse
+of `aos4-corpus-2026-12-12-machine-r1` was offered and none applied, so every pair was reviewed fresh.
+
+An earlier campaign on the same day reported five findings on Twin Tides and Rune of Farsight. Both
+official pages print the timing in a bar apart from the rule, so the review excerpt stopped before it.
+The packet builder now looks for the printed timing too, and Twin Tides stores it as printed. The
+campaign above is the rerun.
+
+### `aos4-corpus-2026-12-12` (superseded)
+
+This revision was `aos4-corpus-2026-12-12` (issue #2126): the Seraphon heroic traits from the printed
 Battletome: Seraphon, on top of `aos4-corpus-2026-12-11b`. The owner supplied a private scan of the printed
 book and ruled that it controls every collision for this intake. Page 66 lists Chosen Hunter, Arcane
 Receptivity and Being of the Stars, so Chosen Hunter ships and Reptilian Cunning and Beastmaster retire.
 Battle Profiles - Seraphon page 2 still names the other two, and that disagreement is recorded. No source
-artifact changed, so the manifest stays `accepted-2026-12-11b.json` (250 artifacts).
-`aos4-maintenance.md` has every disposition. Its automated review is complete:
+artifact changed, so the manifest stayed `accepted-2026-12-11b.json` (250 artifacts).
+`aos4-maintenance.md` has every disposition. Its automated review was complete:
 
 | Measure | Result |
 | --- | ---: |
