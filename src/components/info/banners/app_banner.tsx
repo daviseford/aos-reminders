@@ -3,15 +3,17 @@ import { NotificationBanner } from 'components/info/banners/notification_banner'
 import { useCheckoutOutcome } from 'utils/checkoutOutcome'
 
 /**
- * The rules-update note for the latest Rules Radar reconciliation (corpus 2026-12-12). Each
- * reconciliation that reaches production gets its own banner name so the note shows once to
- * everyone, including people who dismissed the previous one; keep the copy to a few sentences.
+ * The rules-update note for the December balance update, carried by the accepted
+ * `aos4-corpus-2026-12-17` snapshot. Each reconciliation that reaches production gets its own
+ * banner name so the note shows once to everyone, including people who dismissed the previous
+ * one; keep the copy to a few sentences.
  */
 const RulesUpdateBanner = () => (
-  <NotificationBanner enableLog name="2026-12-rules-update-4" variant="info">
+  <NotificationBanner enableLog name="2026-12-balance-update-1" variant="info">
     <span>
-      Seraphon update: heroic traits now follow the printed battletome. Chosen Hunter is now available, and
-      Reptilian Cunning and Beastmaster have been removed. If anything looks wrong, please let us know.
+      December balance update: points and rules changes are in for nearly every army, including Idoneth
+      Deepkin, Maggotkin of Nurgle, Sons of Behemat and Soulblight Gravelords. If anything looks wrong, please
+      let us know.
     </span>
   </NotificationBanner>
 )
