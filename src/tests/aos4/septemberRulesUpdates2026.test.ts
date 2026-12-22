@@ -102,10 +102,13 @@ describe('the September 2026 Games Workshop update (#1757)', () => {
       'ability:64e4d2a6-d00c-5060-a657-15aa9a9b3715',
       'ability:7b2718a8-31b4-5026-8373-51db06934a53',
     ]) {
-      // Lingering Burns: the re-pinned page prints this erratum itself (corpus 2026-10-20, #1757).
-      expect(
-        citesSeptemberRulesUpdates(ability(id)) || id === 'ability:64e4d2a6-d00c-5060-a657-15aa9a9b3715'
-      ).toBe(true)
+      // The re-pinned pages print two of these errata themselves: Lingering Burns (corpus 2026-10-20)
+      // and Rolling Ash-clouds (corpus 2026-12-22, #1757).
+      const printedByPage = [
+        'ability:64e4d2a6-d00c-5060-a657-15aa9a9b3715',
+        'ability:b7dd89c9-5f3f-5358-b0ec-dc922bd0963f',
+      ].includes(id)
+      expect(citesSeptemberRulesUpdates(ability(id))).toBe(!printedByPage)
     }
   })
 

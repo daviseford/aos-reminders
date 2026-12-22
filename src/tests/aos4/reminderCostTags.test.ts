@@ -173,29 +173,19 @@ describe('accepted casting and chanting value coverage (#2032)', () => {
   const hasKeyword = (keywords: readonly string[] | undefined, keyword: string) =>
     (keywords ?? []).some(candidate => candidate.toUpperCase() === keyword)
 
-  // Reviewed dispositions for the PRAYER abilities that ship without a chanting value. The two
-  // remaining SACRED RITES records are the core chanting rule itself, which Wahapedia prints with
-  // no badge. The September 2026 Rules Updates page 22 adds a chanting value of 2 only to the
-  // historical General's Handbook 2025-26 copy, which a reviewed cost override has carried since
-  // corpus 2026-10-01 (#2060). The Cities of Sigmar Runelord's FORGEFIRE used to carry its value in a spell-class
-  // badge on a PRAYER ability, so the adapter failed closed; the 2026-10-19 page prints a prayer
-  // badge, and it ships the chanting value 5 the official Cities of Sigmar supplement prints (#1757).
-  const PRAYERS_WITHOUT_CHANTING_VALUE = new Set([
-    'ability:a89234c6-b4b0-5a92-af47-e046f6e57bb8',
-    'ability:aa42ff31-bafb-55e6-a80c-279f531558cf',
-  ])
-
+  // The core-rules and quick-start SACRED RITES shipped without a chanting value until corpus 2026-12-22,
+  // when Wahapedia printed 2 on those pages too, as the Rules Updates do for the 2025-26 copy (#1757).
   it('gives every accepted SPELL ability a casting value', () => {
     const spells = abilities.filter(ability => hasKeyword(ability.keywords, 'SPELL'))
     expect(spells.length).toBeGreaterThan(390)
     expect(spells.filter(spell => spell.cost?.kind !== 'spell').map(spell => spell.name)).toEqual([])
   })
 
-  it('gives every accepted PRAYER ability a chanting value except the reviewed dispositions', () => {
+  it('gives every accepted PRAYER ability a chanting value', () => {
     const prayers = abilities.filter(ability => hasKeyword(ability.keywords, 'PRAYER'))
     expect(prayers.length).toBeGreaterThan(150)
     const unvalued = prayers.filter(prayer => prayer.cost?.kind !== 'prayer').map(prayer => prayer.id)
-    expect(new Set(unvalued)).toEqual(PRAYERS_WITHOUT_CHANTING_VALUE)
+    expect(unvalued).toEqual([])
   })
 
   // RETRIBUTION OR SALVATION (Blades of the Hollow King) prints a casting value badge but no
@@ -226,16 +216,14 @@ describe('accepted casting and chanting value coverage (#2032)', () => {
   // effect prints no "On a N+" threshold of its own needs a target number from somewhere. Only the
   // reviewed dispositions above may ship without one. This is what catches a spell whose keyword
   // strip is missing.
-  it('gives every roll-making ability without its own threshold a value, except the reviewed dispositions', () => {
+  it('gives every roll-making ability without its own threshold a value', () => {
     const needsValue = abilities.filter(
       ability =>
         /make an? (casting|chanting) roll/i.test(ability.text.declare ?? '') &&
         !/^On an? \d+\+/i.test(ability.text.effect.trim())
     )
     expect(needsValue.length).toBeGreaterThan(550)
-    expect(new Set(needsValue.filter(ability => !ability.cost).map(ability => ability.id))).toEqual(
-      PRAYERS_WITHOUT_CHANTING_VALUE
-    )
+    expect(needsValue.filter(ability => !ability.cost).map(ability => ability.id)).toEqual([])
   })
 
   it('never classifies a cost against a printed keyword strip', () => {

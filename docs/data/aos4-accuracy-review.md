@@ -12,10 +12,31 @@ full automated gate.
 
 ## Current campaign
 
-The current revision is `aos4-corpus-2026-12-17` (issue #1757): the 16 December 2026 Battle Profiles, Rules
+The current revision is `aos4-corpus-2026-12-22` (issue #1757): the 20 December 2026 Wahapedia export, on
+top of `aos4-corpus-2026-12-17`. The manifest `accepted-2026-12-22.json` holds 249 artifacts; no official
+document changed. `aos4-maintenance.md` has every disposition. Its automated review is complete:
+
+| Measure | Result |
+| --- | ---: |
+| Accepted artifacts independently inventoried | 249/249 |
+| Explicit non-material discovery entries | 11 |
+| Final official/secondary reconciliation discrepancies | 348/348 |
+| Live audit source records | 21,513/21,513 |
+| Ignored-record dispositions (superseded + explicit) | 21,853/21,853 |
+| Live review pairs | 45,431/45,431 |
+| Independent outcomes | 90,862 pass; 0 finding; 0 cannot-verify |
+
+The source inventory binds fresh observations taken for this intake on 2026-12-22, from 14:37:51Z to
+14:37:57Z: `discover-official` (169 sources), Wahapedia (90 sources, 0 inaccessible) and the named article
+(1 source). The certification is `aos4-corpus-2026-12-22-machine-r1` (campaign 2026-12-22T15:05:04Z). Reuse of
+`aos4-corpus-2026-12-17-machine-r1` was offered and none applied, so every pair was reviewed fresh.
+
+### `aos4-corpus-2026-12-17` (superseded)
+
+This revision was `aos4-corpus-2026-12-17` (issue #1757): the 16 December 2026 Battle Profiles, Rules
 Updates and five faction packs, with the 66 Wahapedia pages that print the same update, on top of
-`aos4-corpus-2026-12-12`. The manifest `accepted-2026-12-17.json` holds 249 artifacts.
-`aos4-maintenance.md` has every disposition. Its automated review is complete:
+`aos4-corpus-2026-12-12`. The manifest `accepted-2026-12-17.json` held 249 artifacts.
+`aos4-maintenance.md` has every disposition. Its automated review was complete:
 
 | Measure | Result |
 | --- | ---: |

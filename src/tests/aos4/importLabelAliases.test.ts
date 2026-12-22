@@ -113,7 +113,7 @@ describe('import label aliases', () => {
     for (const alias of IMPORT_LABEL_ALIASES.filter(entry => !entry.rulesContextStatus)) {
       expect(aliasedImportLabel(alias.from, { status: 'past-season' })).toEqual(alias.to)
     }
-    for (const from of ['Ruthless Overseer', 'Hobgrotz Vandalz', 'The Beast of Castle Sterneiste']) {
+    for (const from of ['Hobgrotz Vandalz', 'The Beast of Castle Sterneiste']) {
       const to = aliasedImportLabel(from, { status: 'past-season' })
       expect(to && pastSeasonNames.has(normalizeImportLabel(to))).toBe(true)
     }

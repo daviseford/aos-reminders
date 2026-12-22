@@ -24,10 +24,10 @@ import { AOS4_FULL_CATALOG } from '../support/aos4FullCatalog'
 
 // Corpus 2026-10-20 and again 2026-10-27 re-pin both pages (#1757); they still print the erratum.
 // corpus 2026-11-24 (#1757): both pages re-pinned again from the 2026-11-22 export, and once more by corpus
-// 2026-12-17.
-const RE_PINNED_ROOT = 'artifact:sha256:cb5c57aabc790bce89893eff4fe73dbef6fda9def579828b62f8a130005c4933'
+// 2026-12-17 and 2026-12-22.
+const RE_PINNED_ROOT = 'artifact:sha256:b0d4781963552522a3a830595b9ac54efb97f361c1869c92b334282bb0f1f12d'
 const RE_PINNED_COLLECTION =
-  'artifact:sha256:6e9e507df16e9cd4fde43f449620969176453bd9c5e5e65be5a54a3df7b77b0d'
+  'artifact:sha256:412a3e036b1567b579ec869a6232e072e10673a2a536d4f37b1920e6d036e5a4'
 const SURCHARGE = /reinforced and has more than half of its starting models/
 const RULES_UPDATES_LANCE_OF_OSSIA_PAGE =
   'source-record:games-workshop:00ad4a5db5bbe05c52231776743adfc9c1f2db75f8786c2e871df3833c8e35c2%3Apage%3A67'

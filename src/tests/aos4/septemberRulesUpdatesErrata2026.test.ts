@@ -39,6 +39,9 @@ const PRINTED_BY_PAGE = new Set([
   'ability:074be6cf-f9f2-5962-8301-e2fba1a0c045', // Bellowing Waaagh!-cries
   // corpus 2026-11-24 (#1757): the 2026-11-22 Wahapedia pages print this erratum too.
   'ability:1d26773e-0240-5095-a1e5-a9e7908ab869', // Despoilers (Bestigors)
+  // corpus 2026-12-22 (#1757): the 2026-12-20 Wahapedia pages print these too.
+  'ability:b7dd89c9-5f3f-5358-b0ec-dc922bd0963f', // Rolling Ash-clouds
+  'ability:9a0b84e4-0d25-5556-bf96-4f974240d6c9', // Shining Company (Spearhead)
 ])
 const pinnedRulesUpdatesPages = new Set(
   (

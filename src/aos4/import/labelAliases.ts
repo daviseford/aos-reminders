@@ -73,14 +73,6 @@ export const IMPORT_LABEL_ALIASES: ImportLabelAlias[] = [
       'updated) still say "Ogor Gluttons". Same unit, same canonical warscroll identity (issue #1880).',
   },
   {
-    from: 'Ruthless Overseer',
-    to: 'Ruthless Oversser',
-    reason:
-      'Catalog defect (#2029): the generated Taar’s Grand Forgehost heroic trait carries a ' +
-      'dropped-letter misspelling ("OVERSSER"). The official app spells it correctly, so the ' +
-      'correct spelling matches nothing. Remove once the upstream source is corrected.',
-  },
-  {
     from: 'Hobgrotz Vandalz',
     to: 'Hobgrot Vandalz',
     reason:
