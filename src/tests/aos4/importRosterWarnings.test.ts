@@ -160,7 +160,7 @@ describe('reported roster import warnings', () => {
     )
 
     expect(preview.diagnostics).toEqual([])
-    expect(resolvedAt(preview, 13)).toEqual(['ability: RUTHLESS OVERSSER'])
+    expect(resolvedAt(preview, 13)).toEqual(['ability: RUTHLESS OVERSEER'])
   })
 })
 

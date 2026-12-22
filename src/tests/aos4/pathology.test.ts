@@ -6,7 +6,7 @@ import {
   inspectStructuredPathologies,
   pathologyReviewCohorts,
 } from '../../aos4/review/pathology'
-import type { Aos4Catalog, BattleProfile, Weapon } from '../../aos4/domain'
+import type { Aos4Catalog, BattleProfile, Warscroll, Weapon } from '../../aos4/domain'
 
 const catalogWith = (battleProfile: Partial<BattleProfile>, weapon: Partial<Weapon>): Aos4Catalog => {
   const existingProfile = AOS4_CATALOG.entities.find(
@@ -44,6 +44,20 @@ describe('AoS 4 structured-data pathology validation', () => {
         'fixture'
       ).map(issue => issue.code)
     ).toEqual(['control-character', 'replacement-character', 'unresolved-placeholder'])
+  })
+
+  it('accepts a dash as a printed Health and still rejects other text (#1757)', () => {
+    const warscroll = AOS4_CATALOG.entities.find(
+      (entity): entity is Warscroll => entity.kind === 'warscroll' && Boolean(entity.characteristics)
+    )!
+    const healthIssues = (health: string) =>
+      inspectCatalogPathologies({
+        ...AOS4_CATALOG,
+        entities: [{ ...warscroll, characteristics: { ...warscroll.characteristics!, health } }],
+        relationships: [],
+      }).filter(issue => issue.path.endsWith('characteristics.health'))
+    expect(healthIssues('-')).toEqual([])
+    expect(healthIssues('--')).toHaveLength(1)
   })
 
   it('rejects malformed measurements but preserves legitimate multi-base entries', () => {

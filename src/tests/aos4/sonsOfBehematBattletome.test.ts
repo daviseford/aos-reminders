@@ -245,7 +245,7 @@ describe('Sons of Behemat battletome on the re-pinned Wahapedia pages (issue #19
     })
     expect(selection.diagnostics).toEqual([])
     const reminderNames = projectReminders(AOS4_FULL_CATALOG, selection).map(reminder => reminder.name)
-    ;['TAKE A RUN AT IT', 'ARGY BARGY', 'WRATHFUL RAMPAGE', 'HARING BACK', 'THE BIG ONE'].forEach(name =>
+    ;['TAKE A RUN AT IT', 'ARGY BARGY', 'WRATHFUL RAMPAGING', 'HARING BACK', 'THE BIG ONE'].forEach(name =>
       expect(reminderNames).toContain(name)
     )
     ;['GARGANT CHARGE', 'JUMP UP AND DOWN'].forEach(name => expect(reminderNames).not.toContain(name))
@@ -270,9 +270,9 @@ describe('Sons of Behemat battletome on the re-pinned Wahapedia pages (issue #19
       ].sort()
     )
     // Pages 23-24 print "Keywords Rampage, Destructive Impulse"; the page strip omits RAMPAGE, so a
-    // reviewed ability keyword override restores it.
+    // reviewed ability keyword override restored it until the page printed both (corpus 2026-12-22, #1757).
     const wrath = traits.find(trait => trait.name === 'WRATH OF BRODD')!
-    expect(wrath.keywords).toEqual(['DESTRUCTIVE IMPULSE', 'RAMPAGE'])
+    expect(wrath.keywords).toEqual(['RAMPAGE', 'DESTRUCTIVE IMPULSE'])
     expect(JSON.stringify(traits.map(trait => trait.text))).not.toMatch(/MEGA-GARGANT|RAMPAGE ability/)
   })
 

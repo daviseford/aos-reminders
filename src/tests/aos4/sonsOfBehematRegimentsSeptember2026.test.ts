@@ -1,5 +1,5 @@
 import { readFileSync } from 'node:fs'
-import path from 'node:path'
+import { ACCEPTED_REVIEW_PATH } from '../../aos4/data/acceptedRevision'
 import type { Ability, CanonicalId, ContentGroup, Faction } from '../../aos4/domain'
 import { AOS4_CATALOG } from '../../aos4/generated'
 import { projectReminders, reminderOccurrenceId } from '../../aos4/reminders'
@@ -20,7 +20,6 @@ import { AOS4_FULL_CATALOG } from '../support/aos4FullCatalog'
  * hides follow them; rules the rewrite removed retire, and nothing is re-keyed onto them.
  */
 
-const REVIEW_PATH = path.join(process.cwd(), 'data', 'aos4', 'reviews', 'corpus-2026-10-20.json')
 const PACK =
   'source-record:games-workshop:a5030c646f10ed0e49a7667657bf8c08feb94badc4bbfbedfa49fd25905784d4%3Apage%3A'
 
@@ -133,7 +132,7 @@ const RETIRED = [
 
 describe('September 2026 Sons of Behemat Regiments of Renown (issue #1999)', () => {
   it('ships each regiment from its kept collection copy with the official citation', () => {
-    const review = JSON.parse(readFileSync(REVIEW_PATH, 'utf8')) as {
+    const review = JSON.parse(readFileSync(ACCEPTED_REVIEW_PATH, 'utf8')) as {
       regimentsOfRenown: Array<{
         sourceRecordId: string
         officialSourceRecordIds: string[]
@@ -231,7 +230,7 @@ describe('September 2026 Sons of Behemat Regiments of Renown (issue #1999)', () 
     expect(wrekka.name).toBe('FORTRESS WREKKA')
     expect(wrekka.timings[0]).toMatchObject({
       kind: 'reaction',
-      raw: 'Once Per Battle (Army), Reaction: You delcared the ‘Rip It Up and Chuck It’ ability for the unit in this Regiment of Renown',
+      raw: 'Once Per Battle (Army), Reaction: You declared the ‘Rip It Up and Chuck It’ ability for the unit in this Regiment of Renown',
       usage: { limit: 1, period: 'battle', scope: 'army' },
     })
     expect(wrekka.text.effect).toBe(

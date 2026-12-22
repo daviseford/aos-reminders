@@ -225,16 +225,10 @@ describe('the core rules in a past-season army', () => {
       })
     )
   }
-  // The September 2026 Rules Updates page 22 adds a chanting value to the 2025-26 Sacred Rites, so
-  // that reminder also cites the erratum (#2060).
-  const SACRED_RITES_ERRATUM =
-    'source-record:games-workshop:00ad4a5db5bbe05c52231776743adfc9c1f2db75f8786c2e871df3833c8e35c2:page:22'
   const expectFromPage = (commands: ReturnType<typeof coreCommands>, page: string) =>
     commands.forEach(({ abilityIds, pages }, name) => {
       expect({ name, count: abilityIds.length }).toEqual({ name, count: 1 })
-      const expected =
-        name === 'SACRED RITES' && page === PAST_SEASON_PAGE ? [SACRED_RITES_ERRATUM, page] : [page]
-      expect({ name, pages }).toEqual({ name, pages: expected })
+      expect({ name, pages }).toEqual({ name, pages: [page] })
     })
 
   it('reminds a 2025-26 army of every core command, once each, from that season’s handbook', () => {

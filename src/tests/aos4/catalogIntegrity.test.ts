@@ -99,9 +99,9 @@ const certifiedRuntime = JSON.parse(
   sourceRecords: Array<{ id: string }>
 }
 
-const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-17.json')
+const acceptedManifest = readJson<ArtifactManifest>('manifests', 'accepted-2026-12-22.json')
 const identityRegistry = readJson<IdentityRegistry>('identities', 'corpus.json')
-const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-17-summary.json')
+const report = readJson<CorpusSummaryReport>('reports', 'corpus-2026-12-22-summary.json')
 const officialBattleProfiles = readJson<OfficialBattleProfileReport>(
   'catalog',
   'official-battle-profiles.json'
@@ -129,7 +129,8 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
     // keeps Interpret the Great Plan from the page's prose; Reptilian Cunning and Beastmaster stay (12,373).
     // corpus 2026-12-12: owner-directed print precedence (printed Battletome: Seraphon page 66) adds Chosen
     // Hunter and retires Reptilian Cunning and Beastmaster (12,372).
-    expect(AOS4_CATALOG.entities).toHaveLength(12_372)
+    // corpus 2026-12-22 (#1757): four faction terrain warscrolls gain a 0-point battle profile (12,376).
+    expect(AOS4_CATALOG.entities).toHaveLength(12_376)
     expect(AOS4_SOURCE_RECORD_INDEXES.size).toBe(AOS4_CATALOG.entities.length)
     // Every kind, not only the 5,121 abilities a reminder cites: an ability-keyed table could not
     // back the provenance guarantee for the other 6,429.
@@ -172,7 +173,8 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
   // corpus 2026-11-24 (#1757): 12,297 -> 12,298 entities. corpus 2026-12-07 (#1757): 12,349. corpus 2026-12-08 (#2123): 12,353.
   // corpus 2026-12-08b (#2126): 12,390. corpus 2026-12-11 (#1757): 12,394.
   // corpus 2026-12-11b (#1757): 12,373. Corpus 2026-12-12: 12,372.
-  it('reports no missing provenance for any of the 12,372 entities', () => {
+  // corpus 2026-12-22 (#1757): 12,376.
+  it('reports no missing provenance for any of the 12,376 entities', () => {
     const provenance = validateCatalog(AOS4_FULL_CATALOG).filter(
       issue => issue.code === 'missing-entity-provenance'
     )
@@ -184,7 +186,7 @@ describe('AoS 4 catalog provenance after the core/sources split', () => {
         ...AOS4_FULL_CATALOG,
         entities: AOS4_FULL_CATALOG.entities.map(entity => ({ ...entity, sourceRefs: [] })),
       }).filter(issue => issue.code === 'missing-entity-provenance')
-    ).toHaveLength(12_372)
+    ).toHaveLength(12_376)
   })
 })
 
@@ -238,19 +240,19 @@ describe('AoS 4 catalog generation integrity', () => {
         // prose Interpret the Great Plan and its official article card add 2 records (1 ability), and the two
         // kept Seraphon export rows (Reptilian Cunning, Beastmaster) 2 more.
         warscrolls: 1378,
-        battleProfiles: 1060,
+        battleProfiles: 1064,
         abilities: 5562,
         weapons: 2368,
         sourceArtifacts: 249,
-        sourceRecords: 21501,
-        ignoredSourceRecords: 21658,
+        sourceRecords: 21513,
+        ignoredSourceRecords: 21853,
       },
       integrity: {
-        consumedSourceRecords: 21494,
+        consumedSourceRecords: 21506,
         issues: [],
         supersededSourceRecords: {
-          count: 21651,
-          checksum: '3a2ebb3da9739a7f840c198c841291960840a4eba56083a96432de53ebeb883a',
+          count: 21846,
+          checksum: 'f78751d69c257fa9fbecdf51dcc2c18b99487f320b38a04d747b1e767efd0f5b',
         },
       },
     })
@@ -544,14 +546,15 @@ describe('AoS 4 catalog generation integrity', () => {
     // corpus 2026-11-24 (#1757): the 68 re-pinned Wahapedia pages bring 37 more reviewed diagnostics.
     // corpus 2026-12-11b (#1757): the 2026-12-09 export brings 22 fewer (3 more duplicates, 25 fewer
     // empty associations), every one still under a reviewed policy.
+    // corpus 2026-12-22 (#1757): the 2026-12-20 export brings 32 more, every one under a reviewed policy.
     expect(report.sourceDiagnostics).toEqual({
-      reviewed: 1866,
+      reviewed: 1898,
       byCode: {
-        'duplicate-identical-record': 548,
-        'empty-association-record': 675,
+        'duplicate-identical-record': 555,
+        'empty-association-record': 694,
         'missing-faction': 1,
         'missing-warscroll': 26,
-        'polluted-marker': 616,
+        'polluted-marker': 622,
       },
     })
     expect(

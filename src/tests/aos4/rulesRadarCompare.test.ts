@@ -428,7 +428,7 @@ describe('AoS 4 Rules Radar comparison', () => {
         },
       }).events.map(event => [event.changeKind, event.locator, event.observedFingerprint])
 
-    expect(glossaryEvents('d19f000a70d3625bf0d95c9fb329fbbbc8c04f271568d025bf0df590c3b49113')).toEqual([])
+    expect(glossaryEvents('1c535cc752c9fe00426e7497d383aec05bb7cc3cf6b57ccc365c3352134dd2ff')).toEqual([])
     // The bytes reviewed for #2087 are no longer live, so they alarm again if they come back.
     const superseded = 'd3afb7b475f07e9b4845bc34037c67fa1157fb34d3e9be7879806fc6387207bb'
     expect(glossaryEvents(superseded)).toEqual([

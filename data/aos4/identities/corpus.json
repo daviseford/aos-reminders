@@ -136,17 +136,6 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_abilities.csv:SN:000000722:000002404:4",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:0078df14-c3f5-53c5-a93f-3fc40aa84392",
-      "kind": "ability",
-      "name": "SPEED OF HUANCHI"
-    },
-    {
-      "aliases": [
-        {
           "externalId": "Warscrolls_abilities.csv:000001109:1",
           "publisher": "wahapedia"
         }
@@ -3212,17 +3201,6 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000001559:2",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:0e1e0d36-f1df-51b2-a4cc-e6eae6e6a4cc",
-      "kind": "ability",
-      "name": "CHAMELEON AMBUSH"
-    },
-    {
-      "aliases": [
-        {
           "externalId": "Faction_abilities.csv:CoS:000000900:000003401:2",
           "publisher": "wahapedia"
         }
@@ -3499,12 +3477,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000001560:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:terrawings:ability:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terrawings/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:0f3334ab-5ffb-5d1b-b5d4-07bb678211eb",
@@ -3514,12 +3492,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000708:1",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:lord-kroak:ability:3",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Lord-Kroak/ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:0f3752e4-2f8d-5054-85e8-f822a7cf5f0c",
@@ -4690,6 +4668,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/bonesplitterz/warscrolls.html#datasheet:Bundo-Whalebiter/ability:1",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/cities-of-sigmar/warscrolls.html#datasheet:Bundo-Whalebiter/ability:1",
           "publisher": "wahapedia"
         },
         {
@@ -9448,6 +9430,10 @@
     {
       "aliases": [
         {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/beasts-of-chaos/warscrolls.html#datasheet:Volt-Klaw-s-Enginecoven/ability:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/blades-of-khorne/warscrolls.html#datasheet:Volt-Klaw-s-Enginecoven/ability:2",
           "publisher": "wahapedia"
         }
@@ -10331,12 +10317,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000732:1",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:terradon-riders:ability:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terradon-Riders/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:2cf884c8-700d-580c-bb4d-f58ae1c32824",
@@ -11234,6 +11220,10 @@
       "aliases": [
         {
           "externalId": "Warscrolls_abilities.csv:000001821:2",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/skaven/warscrolls.html#datasheet:Plague-Censer-Bearer/ability:2",
           "publisher": "wahapedia"
         }
       ],
@@ -14190,28 +14180,6 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000712:1",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:3e9ad1e6-2791-5eb5-9ca5-a51e5fc5f397",
-      "kind": "ability",
-      "name": "WRATH OF THE SERAPHON"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Faction_abilities.csv:SN:000000722:000002404:2",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:3e9fd1b5-c3de-58c2-8402-7dd689e85238",
-      "kind": "ability",
-      "name": "MYSTICAL UNFORGING"
-    },
-    {
-      "aliases": [
-        {
           "externalId": "Faction_abilities.csv:IJ:000000793:000002577:2",
           "publisher": "wahapedia"
         }
@@ -15048,17 +15016,6 @@
       "canonicalId": "ability:41d3dff8-1a32-54ba-98a9-7bb39f638886",
       "kind": "ability",
       "name": "LITHE AND SWIFT"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Faction_abilities.csv:SN:000000721:000002402:4",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:41e407cd-cdae-5456-b9d6-244382be9840",
-      "kind": "ability",
-      "name": "BEASTMASTER"
     },
     {
       "aliases": [
@@ -21555,6 +21512,10 @@
           "publisher": "wahapedia"
         },
         {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/flesh-eater-courts/warscrolls.html#datasheet:Big-Drogg-Fort-Kicka/ability:1",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/ironjawz/warscrolls.html#datasheet:Big-Drogg-Fort-Kicka/ability:1",
           "publisher": "wahapedia"
         }
@@ -22562,12 +22523,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000722:4",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000722:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:6273df42-a2fd-5122-8dc0-4a88b5de4210",
@@ -23286,17 +23247,6 @@
       "canonicalId": "ability:66487d5f-4ffe-582a-994c-c7b96c682cd2",
       "kind": "ability",
       "name": "HEROIC RETRIBUTION"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Warscrolls_abilities.csv:000000712:2",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:666aea37-b303-519a-b628-71ca24dcf5c8",
-      "kind": "ability",
-      "name": "PREDATORY EXEMPLAR"
     },
     {
       "aliases": [
@@ -30192,7 +30142,7 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_abilities.csv:SN:000000721:000002402:2",
+          "externalId": "Faction_abilities.csv:SN:000000721:000002402:4",
           "publisher": "wahapedia"
         }
       ],
@@ -30317,12 +30267,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000722:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:4",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Skink-Oracle-on-Troglodon/ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:85827f90-a91b-5388-8dc9-dc6a1eb26e0c",
@@ -30752,6 +30702,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/bonesplitterz/warscrolls.html#datasheet:Odo-Godswallow/ability:1",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/gloomspite-gitz/warscrolls.html#datasheet:Odo-Godswallow/ability:1",
           "publisher": "wahapedia"
         },
         {
@@ -31576,17 +31530,6 @@
       "canonicalId": "ability:8af7733a-c15b-5b38-b099-28d036632697",
       "kind": "ability",
       "name": "URN OF DESPONDENCY"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Warscrolls_abilities.csv:000001559:3",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:8b04e604-cc46-5e1b-8c6b-64482035fd0f",
-      "kind": "ability",
-      "name": "STARSTONE BOLAS"
     },
     {
       "aliases": [
@@ -33429,17 +33372,6 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_abilities.csv:SN:000000720:000002401:4",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:936902c1-08e8-5b3d-a041-8d0ad41a1f53",
-      "kind": "ability",
-      "name": "BLOODRAGE PENDANT"
-    },
-    {
-      "aliases": [
-        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/bonesplitterz/warscrolls.html#datasheet:Goroan-Scions/ability:1",
           "publisher": "wahapedia"
         }
@@ -33860,12 +33792,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000704:3",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:ability:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Engine-of-the-Gods/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:951e87ae-087d-5599-a362-d9dc7d0e828c",
@@ -35206,17 +35138,6 @@
       "canonicalId": "ability:9abc8566-0530-555d-aed0-d1701fdf5bc4",
       "kind": "ability",
       "name": "WHIRLPOOL’S FURY"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Warscrolls_abilities.csv:000001559:1",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:9ac61132-c82f-5365-9dda-39e09a487b45",
-      "kind": "ability",
-      "name": "HIDDEN HUNTERS"
     },
     {
       "aliases": [
@@ -38152,12 +38073,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000707:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:stegadon:ability:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000707:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:a5c16a7a-8f65-597e-9e0e-f8e73e1f67c4",
@@ -40234,6 +40155,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/beasts-of-chaos/warscrolls.html#datasheet:Volt-Klaw-s-Enginecoven/ability:1",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/blades-of-khorne/warscrolls.html#datasheet:Volt-Klaw-s-Enginecoven/ability:1",
           "publisher": "wahapedia"
@@ -42594,6 +42519,10 @@
       "aliases": [
         {
           "externalId": "Warscrolls_abilities.csv:000001821:1",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/skaven/warscrolls.html#datasheet:Plague-Censer-Bearer/ability:1",
           "publisher": "wahapedia"
         }
       ],
@@ -45272,17 +45201,6 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_abilities.csv:SN:000000723:000002405:2",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:c3513662-cfe0-5e9b-9331-10d6de33f5dd",
-      "kind": "ability",
-      "name": "SCALY MONSTROSITIES"
-    },
-    {
-      "aliases": [
-        {
           "externalId": "html:https://wahapedia.ru/aos4/the-rules/city-of-ash/#rules-ability:Reinforcements:ability:1",
           "publisher": "wahapedia"
         }
@@ -46334,12 +46252,16 @@
     {
       "aliases": [
         {
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:ability:2",
+          "publisher": "other"
+        },
+        {
           "externalId": "Warscrolls_abilities.csv:000000709:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Ripperdactyl-Chief/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:c831260b-375a-5ccf-8567-37caf2fc6d1c",
@@ -46850,17 +46772,6 @@
       "canonicalId": "ability:ca6c03ec-b2f6-5da3-af52-9c6a46936fe8",
       "kind": "ability",
       "name": "JADE WINDS"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Faction_abilities.csv:SN:000000721:000002402:3",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:ca707a07-7e76-5ebb-8761-fc1a641e7113",
-      "kind": "ability",
-      "name": "REPTILIAN CUNNING"
     },
     {
       "aliases": [
@@ -48469,17 +48380,6 @@
       "canonicalId": "ability:d0dceee2-dd51-5691-a50d-e0d2e004a529",
       "kind": "ability",
       "name": "EXPERIMENTAL MUNITIONS"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Faction_abilities.csv:SN:000000720:000002401:3",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:d0ff0ed5-bf1d-5c1a-b8ec-95cf5da92a09",
-      "kind": "ability",
-      "name": "INCANDESCENT RECTRICES"
     },
     {
       "aliases": [
@@ -50686,12 +50586,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000002492:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:sunblood-pack:ability:3",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Sunblood-Pack/ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:dadbcb60-8f54-5700-b3fa-f4765715ec29",
@@ -51164,17 +51064,6 @@
       "canonicalId": "ability:dcf65cd6-ee55-5e67-bf86-3dfb339b9551",
       "kind": "ability",
       "name": "LONG IN THE PLANNING"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Faction_abilities.csv:SN:000000723:000002406:2",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "ability:dcfb63d5-82c3-5e4b-a885-08db60ac2072",
-      "kind": "ability",
-      "name": "NIMBLE AND QUICK"
     },
     {
       "aliases": [
@@ -55597,12 +55486,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_abilities.csv:000000710:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:saurus-astrolith-bearer:ability:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Astrolith-Bearer/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:f1be9595-bc23-534a-bd2c-a8e2b352581f",
@@ -58824,6 +58713,10 @@
       "aliases": [
         {
           "externalId": "Warscrolls.csv:000001821:battle-profile",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/skaven/warscrolls.html#datasheet:Plague-Censer-Bearer/warscroll:battle-profile",
           "publisher": "wahapedia"
         }
       ],
@@ -63887,17 +63780,6 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls.csv:000000712:battle-profile",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "battle-profile:6fa8676e-1e3a-5da5-98f6-8e1a14349e6f",
-      "kind": "battle-profile",
-      "name": "Saurus Oldblood battle profile"
-    },
-    {
-      "aliases": [
-        {
           "externalId": "Warscrolls.csv:000000689:battle-profile",
           "publisher": "wahapedia"
         }
@@ -67832,17 +67714,6 @@
       "canonicalId": "battle-profile:cc821cb2-cd89-5aff-ada2-a3e12a801fcb",
       "kind": "battle-profile",
       "name": "Shalaxi Helbane battle profile"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Warscrolls.csv:000001559:battle-profile",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "battle-profile:cc8c8984-9c04-54f3-ba49-7204423e85e1",
-      "kind": "battle-profile",
-      "name": "Hunters of Huanchi with Starstone Bolas battle profile"
     },
     {
       "aliases": [
@@ -74504,12 +74375,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Thunderquake-Warhost",
+          "externalId": "opengameproject/aos-data:option:thunderquake-warhost",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000002405:000000723",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:thunderquake-warhost",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Thunderquake-Warhost",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:3fbd19bd-e04c-551f-a7f2-ca135fa89f96",
@@ -75949,6 +75824,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/bonesplitterz/warscrolls.html#datasheet:Big-Drogg-Fort-Kicka/warscroll",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/flesh-eater-courts/warscrolls.html#datasheet:Big-Drogg-Fort-Kicka/warscroll",
           "publisher": "wahapedia"
         },
         {
@@ -79668,12 +79547,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Shadowstrike-Warhost",
+          "externalId": "opengameproject/aos-data:option:shadowstrike-warhost",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000002406:000000723",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:shadowstrike-warhost",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Shadowstrike-Warhost",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:8e7b7de7-ef5a-5d5c-8c65-b5440af9a8f4",
@@ -80604,6 +80487,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/bonesplitterz/warscrolls.html#datasheet:Bundo-Whalebiter/warscroll",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/cities-of-sigmar/warscrolls.html#datasheet:Bundo-Whalebiter/warscroll",
           "publisher": "wahapedia"
         },
         {
@@ -81924,6 +81811,10 @@
     {
       "aliases": [
         {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/beasts-of-chaos/warscrolls.html#datasheet:Volt-Klaw-s-Enginecoven/warscroll",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/blades-of-khorne/warscrolls.html#datasheet:Volt-Klaw-s-Enginecoven/warscroll",
           "publisher": "wahapedia"
         }
@@ -82017,6 +81908,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/beasts-of-chaos/warscrolls.html#datasheet:One-eyed-Grunnock/warscroll",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/blades-of-khorne/warscrolls.html#datasheet:One-eyed-Grunnock/warscroll",
           "publisher": "wahapedia"
         },
         {
@@ -83265,6 +83160,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/bonesplitterz/warscrolls.html#datasheet:Odo-Godswallow/warscroll",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/gloomspite-gitz/warscrolls.html#datasheet:Odo-Godswallow/warscroll",
           "publisher": "wahapedia"
         },
         {
@@ -94082,6 +93981,10 @@
         {
           "externalId": "Warscrolls.csv:000001821",
           "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/skaven/warscrolls.html#datasheet:Plague-Censer-Bearer/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:3050c67c-8128-5854-9376-d59e675a6d4a",
@@ -95754,17 +95657,6 @@
       "canonicalId": "warscroll:4c381cf9-6d62-5593-9fe5-c5b7a4416652",
       "kind": "warscroll",
       "name": "Lotann, Warden of the Soul Ledgers"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Warscrolls.csv:000000712",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "warscroll:4c4eb41c-0995-5f0c-847d-17ea9a9a75fc",
-      "kind": "warscroll",
-      "name": "Saurus Oldblood"
     },
     {
       "aliases": [
@@ -101005,17 +100897,6 @@
       "canonicalId": "warscroll:aa34f095-6148-5e59-800b-e4072ff7ddb4",
       "kind": "warscroll",
       "name": "Kavalos Deathriders"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Warscrolls.csv:000001559",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "warscroll:aa5731c1-a2b5-5a63-a822-5994e6b4b4de",
-      "kind": "warscroll",
-      "name": "Hunters of Huanchi with Starstone Bolas"
     },
     {
       "aliases": [
@@ -109752,12 +109633,16 @@
     {
       "aliases": [
         {
+          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:weapon:1",
+          "publisher": "other"
+        },
+        {
           "externalId": "Warscrolls_weapons.csv:000000720:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:weapon:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Oldblood-on-Carnosaur/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:2504847e-856d-5850-b5ea-015910bbfcdf",
@@ -111423,12 +111308,16 @@
     {
       "aliases": [
         {
+          "externalId": "opengameproject/aos-data:unit:spawn-of-chotec:weapon:2",
+          "publisher": "other"
+        },
+        {
           "externalId": "Warscrolls_weapons.csv:000001629:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:spawn-of-chotec:weapon:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Spawn-of-Chotec/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:36af6768-2a01-5cc6-baa5-c072dbea6182",
@@ -114454,12 +114343,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_weapons.csv:000000727:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:weapon:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Ripperdactyl-Riders/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:547c27c1-1b7d-5e1a-a66f-e6d6d7238d0e",
@@ -118679,12 +118568,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_weapons.csv:000000709:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:weapon:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Ripperdactyl-Chief/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:7c034878-132f-52b9-8ee6-cf6d68acad62",
@@ -119556,12 +119445,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_weapons.csv:000000719:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:terradon-chief:weapon:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terradon-Chief/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:85cf0cdc-970c-5716-8041-aed25ee737f4",
@@ -121237,17 +121126,6 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_weapons.csv:000000712:1",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "weapon:97959b48-ce0b-55ff-bbb8-48ce0378ec39",
-      "kind": "weapon",
-      "name": "Relic Celestite Weapon"
-    },
-    {
-      "aliases": [
-        {
           "externalId": "Warscrolls_weapons.csv:000003362:1",
           "publisher": "wahapedia"
         }
@@ -122402,12 +122280,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_weapons.csv:000001633:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:kroxigor-warspawned:weapon:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000001633:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:a1a5a491-2d72-5e80-b86e-a3b37aaf3214",
@@ -123209,6 +123087,10 @@
       "aliases": [
         {
           "externalId": "Warscrolls_weapons.csv:000001821:1",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/skaven/warscrolls.html#datasheet:Plague-Censer-Bearer/weapon:1",
           "publisher": "wahapedia"
         }
       ],
@@ -124479,12 +124361,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_weapons.csv:000001633:1",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:kroxigor-warspawned:weapon:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000001633:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:b3291a46-df1c-5f02-bc8b-40b5d6e783d1",
@@ -125926,12 +125808,12 @@
     {
       "aliases": [
         {
-          "externalId": "Warscrolls_weapons.csv:000000721:2",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-carnosaur:weapon:1",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran-on-Carnosaur/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:c0c57d41-da74-5877-a708-28363d9c06a1",
@@ -126892,17 +126774,6 @@
       "canonicalId": "weapon:c9f62046-a8ce-54cd-a1e1-26115641e7d8",
       "kind": "weapon",
       "name": "Great Cannon: Cannonball"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Warscrolls_weapons.csv:000001559:2",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "weapon:ca1c1c24-57f4-5083-b18d-7414fb48a419",
-      "kind": "weapon",
-      "name": "Starstone Bolas"
     },
     {
       "aliases": [
@@ -135360,6 +135231,10 @@
           "publisher": "wahapedia"
         },
         {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/flesh-eater-courts/warscrolls.html#datasheet:Big-Drogg-Fort-Kicka/ability:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/ironjawz/warscrolls.html#datasheet:Big-Drogg-Fort-Kicka/ability:2",
           "publisher": "wahapedia"
         }
@@ -135372,6 +135247,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/bonesplitterz/warscrolls.html#datasheet:Odo-Godswallow/ability:2",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/gloomspite-gitz/warscrolls.html#datasheet:Odo-Godswallow/ability:2",
           "publisher": "wahapedia"
         },
         {
@@ -135390,6 +135269,10 @@
           "publisher": "wahapedia"
         },
         {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/blades-of-khorne/warscrolls.html#datasheet:One-eyed-Grunnock/ability:1",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/ironjawz/warscrolls.html#datasheet:One-eyed-Grunnock/ability:1",
           "publisher": "wahapedia"
         }
@@ -135402,6 +135285,10 @@
       "aliases": [
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/beasts-of-chaos/warscrolls.html#datasheet:One-eyed-Grunnock/ability:2",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/blades-of-khorne/warscrolls.html#datasheet:One-eyed-Grunnock/ability:2",
           "publisher": "wahapedia"
         },
         {
@@ -147973,12 +147860,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:3",
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:blot-toad",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005066:4",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:blot-toad",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:303b167a-c673-5518-9f71-a34484c2d86b",
@@ -147988,12 +147879,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:4",
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:circling-flocks",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005066:5",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:circling-flocks",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:4",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:2ffaa388-699b-572a-ba2a-6145654caaf4",
@@ -148003,12 +147898,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:dispersed-formations",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005066:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:dispersed-formations",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:a6d2fc3e-53f6-5192-9144-27a544bdb366",
@@ -148018,12 +147917,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:harmless-hopping",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005066:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits:harmless-hopping",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-4:ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:5ed0a7ed-17af-5eae-ae28-1990e2944790",
@@ -148033,12 +147936,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:4",
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:fury-of-the-flock",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005068:5",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:fury-of-the-flock",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:4",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:e0049625-0575-50f8-886c-7f3677b4a541",
@@ -148048,12 +147955,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:shield-of-tepok",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005068:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:shield-of-tepok",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:5f3c49ad-3f67-549b-940e-7d8b38c6b917",
@@ -148063,12 +147974,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:swift-prognostication",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005068:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:swift-prognostication",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:26709cfa-708d-51ab-88c6-209e03939cea",
@@ -148078,12 +147993,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:3",
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:wrath-of-xapati",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005068:4",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements:wrath-of-xapati",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Enhancements-2:ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:130d2ca7-8071-5c53-bb51-63af3e1d5efa",
@@ -148093,12 +148012,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Regiment-Abilities-2:ability:2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities:toad-bait",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005067:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities:toad-bait",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Regiment-Abilities-2:ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:3dda4318-ef92-5569-94b4-7f69cecfe423",
@@ -148108,12 +148031,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Regiment-Abilities-2:ability:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities:toad-stink",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001164:000005067:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities:toad-stink",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Regiment-Abilities-2:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:47e2a0ab-99e0-5257-873c-dbcfeeff3791",
@@ -148123,12 +148050,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/ability:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/ability:toad-rage",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003972:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/ability:toad-rage",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:2df1c694-1ae5-59ce-9444-27ff5464efc6",
@@ -148138,12 +148069,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skink-Starseer/ability:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer/ability:marked-for-doom",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003970:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer/ability:marked-for-doom",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skink-Starseer/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:99fbd527-a81c-5153-8469-047803177126",
@@ -148153,12 +148088,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/ability:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/ability:peppered-with-hallucinogens",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003969:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/ability:peppered-with-hallucinogens",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:b9866439-891b-5fab-b616-4d5bf816500f",
@@ -148168,12 +148107,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/ability:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/ability:swooping-assault",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003971:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/ability:swooping-assault",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:8a9a596d-78ea-594a-8b11-070874a5e633",
@@ -148183,16 +148126,20 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/warscroll:battle-profile",
-          "publisher": "wahapedia"
+          "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok:battle-profile",
+          "publisher": "games-workshop"
         },
         {
           "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:battle-profile",
           "publisher": "other"
         },
         {
-          "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok:battle-profile",
-          "publisher": "games-workshop"
+          "externalId": "Warscrolls.csv:000003975:battle-profile",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/warscroll:battle-profile",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "battle-profile:68b19da2-ff9f-5b50-b38c-d47484bfb22c",
@@ -148202,16 +148149,20 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/warscroll:battle-profile",
-          "publisher": "wahapedia"
+          "externalId": "profile-only:seraphon:hunters-of-huanchi:battle-profile",
+          "publisher": "games-workshop"
         },
         {
           "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:battle-profile",
           "publisher": "other"
         },
         {
-          "externalId": "profile-only:seraphon:hunters-of-huanchi:battle-profile",
-          "publisher": "games-workshop"
+          "externalId": "Warscrolls.csv:000001559:battle-profile",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/warscroll:battle-profile",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "battle-profile:f02ee801-7eaa-5672-8485-1f1bfd3de1d8",
@@ -148221,16 +148172,20 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/warscroll:battle-profile",
-          "publisher": "wahapedia"
+          "externalId": "profile-only:seraphon:saurus-scar-veteran:battle-profile",
+          "publisher": "games-workshop"
         },
         {
           "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:battle-profile",
           "publisher": "other"
         },
         {
-          "externalId": "profile-only:seraphon:saurus-scar-veteran:battle-profile",
-          "publisher": "games-workshop"
+          "externalId": "Warscrolls.csv:000000712:battle-profile",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/warscroll:battle-profile",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "battle-profile:2e557d67-ea06-5a12-b4b2-4fcf066db032",
@@ -148285,12 +148240,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Battle-Traits-4",
+          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005066:000001164",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/battle-traits",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Battle-Traits-4",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:7ab73b4f-a697-505a-92a1-110768af711b",
@@ -148300,12 +148259,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Enhancements-2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005068:000001164",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/enhancements",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Enhancements-2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:5b45b20f-617d-5377-b00a-b0ba74213dab",
@@ -148315,12 +148278,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Regiment-Abilities-2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005067:000001164",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/regiment-abilities",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Regiment-Abilities-2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:99dfe1bb-3436-5004-9dd9-099e956ff9c9",
@@ -148330,12 +148297,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Claws-of-Tepok",
+          "externalId": "spearhead:seraphon:claws-of-tepok/type",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_ability_types.csv:SN:000001164",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/type",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Claws-of-Tepok",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:218f1816-a3ef-5fa2-b4da-912e555a2bf0",
@@ -148378,16 +148349,20 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/warscroll",
-          "publisher": "wahapedia"
+          "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok",
+          "publisher": "games-workshop"
         },
         {
           "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok",
           "publisher": "other"
         },
         {
-          "externalId": "profile-only:seraphon:blessed-tetaxi-prophet-of-tepok",
-          "publisher": "games-workshop"
+          "externalId": "Warscrolls.csv:000003975",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:2c2e9914-4cb7-5543-a37b-3d4092a48f0b",
@@ -148397,16 +148372,20 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/warscroll",
-          "publisher": "wahapedia"
+          "externalId": "profile-only:seraphon:hunters-of-huanchi",
+          "publisher": "games-workshop"
         },
         {
           "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi",
           "publisher": "other"
         },
         {
-          "externalId": "profile-only:seraphon:hunters-of-huanchi",
-          "publisher": "games-workshop"
+          "externalId": "Warscrolls.csv:000001559",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:c25199ad-54c5-5778-8a87-431746d1d725",
@@ -148416,16 +148395,20 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/warscroll",
-          "publisher": "wahapedia"
+          "externalId": "profile-only:seraphon:saurus-scar-veteran",
+          "publisher": "games-workshop"
         },
         {
           "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran",
           "publisher": "other"
         },
         {
-          "externalId": "profile-only:seraphon:saurus-scar-veteran",
-          "publisher": "games-workshop"
+          "externalId": "Warscrolls.csv:000000712",
+          "publisher": "wahapedia"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:7a1090db-3bf8-5ede-98bc-c8457f875a5d",
@@ -148435,12 +148418,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/warscroll",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls.csv:000003972",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:14c9702e-9bd3-5bb4-92b5-74abf146f297",
@@ -148450,12 +148437,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skink-Starseer/warscroll",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls.csv:000003970",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skink-Starseer/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:80cf7175-0800-5640-98f6-763986a4e31a",
@@ -148465,12 +148456,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/warscroll",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls.csv:000003969",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:bed189e9-4a43-55b1-aa99-31986d4d9b2f",
@@ -148480,12 +148475,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/warscroll",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls.csv:000003971",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/warscroll",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "warscroll:1c0156e8-02a6-52af-90ab-081358127f8b",
@@ -148495,12 +148494,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/weapon:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/weapon:1",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003972:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/weapon:1",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:8d16993f-1b96-5e7c-8428-c1669b156fd7",
@@ -148510,12 +148513,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/weapon:2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/weapon:2",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003972:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:ripperdactyl-riders/weapon:2",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Ripperdactyl-Riders/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:96768021-822c-5a71-8d4e-4f408aea6333",
@@ -148525,12 +148532,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skink-Starseer/weapon:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer/weapon:1",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003970:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skink-starseer/weapon:1",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skink-Starseer/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:9c170e04-bed9-5f63-9a69-9a8d6ae90a67",
@@ -148540,12 +148551,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/weapon:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/weapon:1",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003969:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/weapon:1",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:f56076b6-9e34-586a-812d-36b46dd28f57",
@@ -148555,12 +148570,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/weapon:2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/weapon:2",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003969:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:skinks/weapon:2",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Skinks/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:87ed72cb-70eb-527e-a423-1aa781929341",
@@ -148570,12 +148589,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/weapon:1",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/weapon:1",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003971:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/weapon:1",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:3bf6ade1-b9e8-5e2a-a643-5938eeef377c",
@@ -148585,12 +148608,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/weapon:2",
+          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/weapon:2",
+          "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003971:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "spearhead:seraphon:claws-of-tepok/warscroll:terradon-riders/weapon:2",
-          "publisher": "games-workshop"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#datasheet:Claws-of-Tepok:Terradon-Riders/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:7ca25dd7-d385-5e03-bc3d-8acc06f449f9",
@@ -148790,6 +148817,10 @@
           "publisher": "games-workshop"
         },
         {
+          "externalId": "Faction_abilities.csv:SN:000001165:000005069:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Prayers-to-The-Old-Ones:ability:1",
           "publisher": "wahapedia"
         }
@@ -148805,6 +148836,10 @@
           "publisher": "games-workshop"
         },
         {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005069:000001165",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Prayers-to-The-Old-Ones",
           "publisher": "wahapedia"
         }
@@ -148818,6 +148853,10 @@
         {
           "externalId": "games-workshop-faction-pack:type:sn:prayerlore",
           "publisher": "games-workshop"
+        },
+        {
+          "externalId": "Faction_ability_types.csv:SN:000001165",
+          "publisher": "wahapedia"
         },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Prayer-Lore",
@@ -148842,12 +148881,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Celestial-Disciplines:ability:2",
+          "externalId": "opengameproject/aos-data:option:arcane-receptivity",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000721:000002402:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:arcane-receptivity",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Celestial-Disciplines:ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:7a2b2240-8943-5995-a40d-adb2c1740f32",
@@ -148962,12 +149005,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Brightfang-Warhost:ability:1",
+          "externalId": "opengameproject/aos-data:option:brightfang-warhost:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000723:000005070:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:brightfang-warhost:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Brightfang-Warhost:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:e1268e31-2cb7-5ab0-b388-8cb6a3de737d",
@@ -148977,12 +149024,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Treasures-of-The-Old-Ones:ability:2",
+          "externalId": "opengameproject/aos-data:option:crest-of-chotec",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000720:000002401:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:crest-of-chotec",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Treasures-of-The-Old-Ones:ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:9090371c-9f96-5bd1-be55-5b415738f9d5",
@@ -148992,12 +149043,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Treasures-of-The-Old-Ones:ability:3",
+          "externalId": "opengameproject/aos-data:option:golden-almanac",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000720:000002401:4",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:golden-almanac",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Treasures-of-The-Old-Ones:ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:20c32557-fdc3-5274-8e44-e4a789c2d48b",
@@ -149007,12 +149062,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Lore-of-Celestial-Manipulation:ability:1",
+          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000722:000002404:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Lore-of-Celestial-Manipulation:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:595af896-149b-5682-b778-2462e8509a13",
@@ -149022,12 +149081,12 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_abilities.csv:SN:000000722:000002404:3",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000722:000002404:4",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:42944c58-49f8-5bd5-b68d-810d3b54497c",
@@ -149037,12 +149096,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Lore-of-Celestial-Manipulation:ability:2",
+          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000722:000002404:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:lore-of-celestial-manipulation:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Lore-of-Celestial-Manipulation:ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:44a0e680-5125-5440-86b5-76e948369b34",
@@ -149052,12 +149115,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Prayers-to-The-Old-Ones:ability:2",
+          "externalId": "opengameproject/aos-data:option:prayers-to-the-old-ones:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001165:000005069:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:prayers-to-the-old-ones:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Prayers-to-The-Old-Ones:ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:69456d52-47ba-59ca-a147-436983b95822",
@@ -149067,12 +149134,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Prayers-to-The-Old-Ones:ability:3",
+          "externalId": "opengameproject/aos-data:option:prayers-to-the-old-ones:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000001165:000005069:4",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:prayers-to-the-old-ones:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Prayers-to-The-Old-Ones:ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:688f08cd-8eaa-5c3b-a462-4d6d20689fdb",
@@ -149082,12 +149153,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Shadowstrike-Warhost:ability:1",
+          "externalId": "opengameproject/aos-data:option:shadowstrike-warhost:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000723:000002406:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:shadowstrike-warhost:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Shadowstrike-Warhost:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:08d3e7ca-7308-5f7c-ae79-40d59251eda3",
@@ -149097,12 +149172,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Swiftfeather-Warhost:ability:1",
+          "externalId": "opengameproject/aos-data:option:swiftfeather-warhost:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000723:000005071:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:swiftfeather-warhost:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Swiftfeather-Warhost:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:2ef78a08-5726-589b-9dea-040ef6e4fe7c",
@@ -149112,12 +149191,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Thunderquake-Warhost:ability:1",
+          "externalId": "opengameproject/aos-data:option:thunderquake-warhost:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_abilities.csv:SN:000000723:000002405:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:thunderquake-warhost:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Thunderquake-Warhost:ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:3d21449c-0441-52e9-be77-e67ab2edcad6",
@@ -149142,12 +149225,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Aggradon-Lancers/ability:2",
+          "externalId": "opengameproject/aos-data:unit:aggradon-lancers:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000001632:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:aggradon-lancers:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Aggradon-Lancers/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:6ead4ec9-d6ef-5918-a4be-8c20204baa08",
@@ -149187,12 +149274,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:1",
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003975:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:1cd18a5b-f8d2-5d15-a14a-60905e9f5ca5",
@@ -149202,12 +149293,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:2",
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003975:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:478446f1-200f-5800-b2c4-4a2fa79450ee",
@@ -149217,12 +149312,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:3",
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003975:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:afe069d5-3688-5c73-8f14-4b060aa6d045",
@@ -149232,12 +149331,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:4",
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:4",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000003975:4",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:ability:4",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/ability:4",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:be5b8b2f-706c-5d60-bdb5-53e1e8e8ea8f",
@@ -149247,12 +149350,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Engine-of-the-Gods/ability:3",
+          "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000704:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:engine-of-the-gods:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Engine-of-the-Gods/ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:dfcc356d-c785-501d-9ea3-d3856fcfcf26",
@@ -149262,12 +149369,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/ability:2",
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000001559:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:51820e7e-ba4d-5797-9c60-cc5ca2b5cbaa",
@@ -149277,12 +149388,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/ability:1",
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000001559:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:d0f7f1de-0849-577e-9e91-150993485acc",
@@ -149292,12 +149407,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/ability:3",
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000001559:3",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/ability:3",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:b3bcb820-4fb4-568d-833a-3f920d4df2cd",
@@ -149352,12 +149471,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Kroxigor/ability:2",
+          "externalId": "opengameproject/aos-data:unit:kroxigor:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000725:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:kroxigor:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Kroxigor/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:7026da23-ccc3-54f3-b239-bd27b874981b",
@@ -149367,12 +149490,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Lord-Kroak/ability:1",
+          "externalId": "opengameproject/aos-data:unit:lord-kroak:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000708:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:lord-kroak:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Lord-Kroak/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:8df51a03-063c-5a09-a414-b9835b66f939",
@@ -149457,12 +149584,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Astrolith-Bearer/ability:2",
+          "externalId": "opengameproject/aos-data:unit:saurus-astrolith-bearer:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000710:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:saurus-astrolith-bearer:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Astrolith-Bearer/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:26f45bb2-7285-5ad0-83e0-58ce1ca6168a",
@@ -149577,12 +149708,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/ability:1",
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:ability:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000712:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:ability:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:e7e0956c-601b-5990-9c81-f7c462a1b621",
@@ -149592,12 +149727,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/ability:2",
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000712:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:5cd466e3-28aa-5c7c-82db-d52cd4846dd2",
@@ -149607,12 +149746,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Skink-Oracle-on-Troglodon/ability:4",
+          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000722:4",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:skink-oracle-on-troglodon:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Skink-Oracle-on-Troglodon/ability:4",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:ebfd4179-bec6-5836-bb04-239db3c8441a",
@@ -149772,12 +149915,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Stegadon/ability:2",
+          "externalId": "opengameproject/aos-data:unit:stegadon:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000707:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:stegadon:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Stegadon/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:052d3a1f-9f41-50b5-baaa-1813a132407a",
@@ -149787,12 +149934,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Sunblood-Pack/ability:2",
+          "externalId": "opengameproject/aos-data:unit:sunblood-pack:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000002492:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:sunblood-pack:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Sunblood-Pack/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:a5efdaf8-04a3-55d3-8b07-e2357e19e75f",
@@ -149832,12 +149983,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terradon-Riders/ability:1",
+          "externalId": "opengameproject/aos-data:unit:terradon-riders:ability:3",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000000732:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:terradon-riders:ability:3",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terradon-Riders/ability:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:092b7386-b63c-5612-8976-a7be841bf0c3",
@@ -149847,12 +150002,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terrawings/ability:2",
+          "externalId": "opengameproject/aos-data:unit:terrawings:ability:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_abilities.csv:000001560:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:terrawings:ability:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terrawings/ability:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "ability:379eab68-5776-5c6f-b8f6-8c082682c5bc",
@@ -149862,12 +150021,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Brightfang-Warhost",
+          "externalId": "opengameproject/aos-data:option:brightfang-warhost",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005070:000000723",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:brightfang-warhost",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Brightfang-Warhost",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:f559f712-1dcc-5f59-9385-32aa8639ad36",
@@ -149877,39 +150040,21 @@
     {
       "aliases": [
         {
-          "externalId": "Faction_ability_subtypes.csv:SN:000002406:000000723",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "content-group:2db87a61-a199-5232-b8ee-770f38f8f17a",
-      "kind": "content-group",
-      "name": "Shadowstrike Starhost"
-    },
-    {
-      "aliases": [
+          "externalId": "opengameproject/aos-data:option:swiftfeather-warhost",
+          "publisher": "other"
+        },
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Swiftfeather-Warhost",
+          "externalId": "Faction_ability_subtypes.csv:SN:000005071:000000723",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:option:swiftfeather-warhost",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Swiftfeather-Warhost",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "content-group:6164477c-8d84-55f0-a7ec-ba51d6278e84",
       "kind": "content-group",
       "name": "Swiftfeather Warhost"
-    },
-    {
-      "aliases": [
-        {
-          "externalId": "Faction_ability_subtypes.csv:SN:000002405:000000723",
-          "publisher": "wahapedia"
-        }
-      ],
-      "canonicalId": "content-group:84cdb331-062d-5999-b890-1723302268c0",
-      "kind": "content-group",
-      "name": "Thunderquake Starhost"
     },
     {
       "aliases": [
@@ -150037,12 +150182,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/weapon:1",
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:weapon:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003975:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:weapon:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:01942990-641e-5839-93b0-f52102d23d03",
@@ -150052,12 +150201,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/weapon:2",
+          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:weapon:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000003975:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:blessed-tetaxi-prophet-of-tepok:weapon:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Blessed-Tetaxi-Prophet-of-Tepok/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:56df6968-cff9-5be6-8fec-834f04468943",
@@ -150097,12 +150250,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/weapon:1",
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:weapon:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000001559:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:weapon:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:f5017205-6d59-5a6a-9164-f701d43a1483",
@@ -150112,12 +150269,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/weapon:2",
+          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:weapon:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000001559:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:hunters-of-huanchi:weapon:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Hunters-of-Huanchi/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:f8b545f2-6438-50c8-8c8f-495d1d3dc91a",
@@ -150127,12 +150288,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Ripperdactyl-Chief/weapon:2",
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:weapon:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000000709:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:ripperdactyl-chief:weapon:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Ripperdactyl-Chief/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:516dfad1-5744-5a05-a34e-4a7981cf956c",
@@ -150157,12 +150322,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Ripperdactyl-Riders/weapon:2",
+          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:weapon:2",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000000727:2",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:ripperdactyl-riders:weapon:2",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Ripperdactyl-Riders/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:7ec857d8-30e1-5bda-a333-084732a2e71b",
@@ -150172,12 +150341,12 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Oldblood-on-Carnosaur/weapon:1",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:saurus-oldblood-on-carnosaur:weapon:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Oldblood-on-Carnosaur/weapon:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:f605c5a2-d505-5847-89f8-a128bd259c6e",
@@ -150217,12 +150386,12 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran-on-Carnosaur/weapon:1",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran-on-carnosaur:weapon:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000000721:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:1632c472-a268-5a62-976c-c1635dcecf47",
@@ -150232,12 +150401,16 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/weapon:1",
+          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:weapon:1",
+          "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000000712:1",
           "publisher": "wahapedia"
         },
         {
-          "externalId": "opengameproject/aos-data:unit:saurus-scar-veteran:weapon:1",
-          "publisher": "other"
+          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Saurus-Scar-Veteran/weapon:1",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:04055968-27fa-5cdb-9479-1ad341b8c567",
@@ -150412,12 +150585,12 @@
     {
       "aliases": [
         {
-          "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/warscrolls.html#datasheet:Terradon-Chief/weapon:1",
-          "publisher": "wahapedia"
-        },
-        {
           "externalId": "opengameproject/aos-data:unit:terradon-chief:weapon:2",
           "publisher": "other"
+        },
+        {
+          "externalId": "Warscrolls_weapons.csv:000000719:2",
+          "publisher": "wahapedia"
         }
       ],
       "canonicalId": "weapon:4b870429-f322-56d8-83c5-b0db820374df",
@@ -150546,6 +150719,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005072:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Artefacts-of-Power-1:ability:1",
           "publisher": "wahapedia"
         }
@@ -150556,6 +150733,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005077:2",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Artefacts-of-Power-2:ability:1",
           "publisher": "wahapedia"
@@ -150568,6 +150749,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005073:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-5:ability:1",
           "publisher": "wahapedia"
         }
@@ -150578,6 +150763,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005073:3",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-5:ability:2",
           "publisher": "wahapedia"
@@ -150590,6 +150779,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005073:4",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-5:ability:3",
           "publisher": "wahapedia"
         }
@@ -150600,6 +150793,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005073:5",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-5:ability:4",
           "publisher": "wahapedia"
@@ -150612,6 +150809,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005078:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-6:ability:1",
           "publisher": "wahapedia"
         }
@@ -150622,6 +150823,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005078:3",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-6:ability:2",
           "publisher": "wahapedia"
@@ -150634,6 +150839,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005078:4",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-6:ability:3",
           "publisher": "wahapedia"
         }
@@ -150644,6 +150853,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005078:5",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Battle-Traits-6:ability:4",
           "publisher": "wahapedia"
@@ -150656,6 +150869,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000000721:000002402:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Celestial-Disciplines:ability:1",
           "publisher": "wahapedia"
         }
@@ -150666,6 +150883,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005075:2",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Envoys-of-Tepok-Prayer-Lore:ability:1",
           "publisher": "wahapedia"
@@ -150678,6 +150899,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005075:3",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Envoys-of-Tepok-Prayer-Lore:ability:2",
           "publisher": "wahapedia"
         }
@@ -150688,6 +150913,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005075:4",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Envoys-of-Tepok-Prayer-Lore:ability:3",
           "publisher": "wahapedia"
@@ -150700,6 +150929,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001166:000005074:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Heroic-Traits-1:ability:1",
           "publisher": "wahapedia"
         }
@@ -150710,6 +150943,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005076:2",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Heroic-Traits-2:ability:1",
           "publisher": "wahapedia"
@@ -150722,6 +150959,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005079:2",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Starborne-Warhost-Spell-Lore:ability:1",
           "publisher": "wahapedia"
         }
@@ -150733,6 +150974,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005079:3",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Starborne-Warhost-Spell-Lore:ability:2",
           "publisher": "wahapedia"
         }
@@ -150743,6 +150988,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_abilities.csv:SN:000001167:000005079:4",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-ability:Starborne-Warhost-Spell-Lore:ability:3",
           "publisher": "wahapedia"
@@ -150766,6 +151015,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005072:000001166",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Artefacts-of-Power-1",
           "publisher": "wahapedia"
         }
@@ -150776,6 +151029,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005077:000001167",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Artefacts-of-Power-2",
           "publisher": "wahapedia"
@@ -150788,6 +151045,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005073:000001166",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Battle-Traits-5",
           "publisher": "wahapedia"
         }
@@ -150798,6 +151059,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005078:000001167",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Battle-Traits-6",
           "publisher": "wahapedia"
@@ -150810,6 +151075,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_ability_types.csv:SN:000001166",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Envoys-of-Tepok",
           "publisher": "wahapedia"
         }
@@ -150820,6 +151089,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005075:000001166",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Envoys-of-Tepok-Prayer-Lore",
           "publisher": "wahapedia"
@@ -150832,6 +151105,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005074:000001166",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Heroic-Traits-1",
           "publisher": "wahapedia"
         }
@@ -150842,6 +151119,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005076:000001167",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Heroic-Traits-2",
           "publisher": "wahapedia"
@@ -150854,6 +151135,10 @@
     {
       "aliases": [
         {
+          "externalId": "Faction_ability_types.csv:SN:000001167",
+          "publisher": "wahapedia"
+        },
+        {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Starborne-Warhost",
           "publisher": "wahapedia"
         }
@@ -150864,6 +151149,10 @@
     },
     {
       "aliases": [
+        {
+          "externalId": "Faction_ability_subtypes.csv:SN:000005079:000001167",
+          "publisher": "wahapedia"
+        },
         {
           "externalId": "html:https://wahapedia.ru/aos4/factions/seraphon/#faction-group:Starborne-Warhost-Spell-Lore",
           "publisher": "wahapedia"
@@ -150894,6 +151183,72 @@
       "canonicalId": "publication:372e9a25-53ec-50ed-9386-576e9860c064",
       "kind": "publication",
       "name": "Wahapedia AoS 4 export 2026-12-09 03:41:15"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Warscrolls.csv:000000181:battle-profile",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "battle-profile:7e3b018e-f04e-5d56-be2a-7704c94b1420",
+      "kind": "battle-profile",
+      "name": "Skull Altar battle profile"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Warscrolls.csv:000000329:battle-profile",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "battle-profile:9a7788cf-f71a-59c8-8996-cf1f96cc27f3",
+      "kind": "battle-profile",
+      "name": "Awakened Wyldwood battle profile"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Warscrolls.csv:000000916:battle-profile",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "battle-profile:294f4a17-fd8c-5ed5-8866-67b45d75ce8b",
+      "kind": "battle-profile",
+      "name": "Gloomtide Shipwreck battle profile"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Warscrolls.csv:000000959:battle-profile",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "battle-profile:30003f2b-4d29-5d4a-a0cd-54148df50d8a",
+      "kind": "battle-profile",
+      "name": "Feculent Gnarlmaw battle profile"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Last_update.csv:2026-12-20 16:34:52",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "publication:9959d513-fa3e-5801-a3cb-a696a6ccf5d6",
+      "kind": "publication",
+      "name": "Wahapedia AoS 4 export 2026-12-20 16:34:52"
+    },
+    {
+      "aliases": [
+        {
+          "externalId": "Source.csv:000000310",
+          "publisher": "wahapedia"
+        }
+      ],
+      "canonicalId": "publication:0edb37e7-dcca-5a97-bab8-93d827f1d593",
+      "kind": "publication",
+      "name": "Spearhead: Seraphon - Claws of Tepok"
     }
   ],
   "schemaVersion": 1

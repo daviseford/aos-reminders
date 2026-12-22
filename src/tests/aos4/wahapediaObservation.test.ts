@@ -130,7 +130,7 @@ describe('Wahapedia independent source observation', () => {
         title: 'Glossary',
         url: 'https://wahapedia.ru/aos4/the-rules/glossary/',
         availability: 'accessible',
-        fingerprint: 'd19f000a70d3625bf0d95c9fb329fbbbc8c04f271568d025bf0df590c3b49113',
+        fingerprint: '1c535cc752c9fe00426e7497d383aec05bb7cc3cf6b57ccc365c3352134dd2ff',
       },
       {
         kind: 'rules-page',
@@ -152,7 +152,7 @@ describe('Wahapedia independent source observation', () => {
       ['Not a rules page', 'material'],
     ])
     expect(observation.entries[0]).toMatchObject({
-      fingerprint: 'd19f000a70d3625bf0d95c9fb329fbbbc8c04f271568d025bf0df590c3b49113',
+      fingerprint: '1c535cc752c9fe00426e7497d383aec05bb7cc3cf6b57ccc365c3352134dd2ff',
       disposition: expect.stringMatching(/adds no rule of its own/),
     })
   })
@@ -171,10 +171,11 @@ describe('Wahapedia independent source observation', () => {
 
     expect(scopeOf('0'.repeat(64))).toBe('material')
     expect(scopeOf(undefined)).toBe('material')
-    expect(scopeOf('D19F000A70D3625BF0D95C9FB329FBBBC8C04F271568D025BF0DF590C3B49113')).toBe(
+    expect(scopeOf('1C535CC752C9FE00426E7497D383AEC05BB7CC3CF6B57CCC365C3352134DD2FF')).toBe(
       'explicit-non-material'
     )
-    // The bytes reviewed for #2087 are superseded (#1757, 2026-11-03): they no longer pass.
+    // The bytes reviewed on 2026-12-17 and for #2087 are superseded (#1757): they no longer pass.
+    expect(scopeOf('d19f000a70d3625bf0d95c9fb329fbbbc8c04f271568d025bf0df590c3b49113')).toBe('material')
     expect(scopeOf('d3afb7b475f07e9b4845bc34037c67fa1157fb34d3e9be7879806fc6387207bb')).toBe('material')
   })
 

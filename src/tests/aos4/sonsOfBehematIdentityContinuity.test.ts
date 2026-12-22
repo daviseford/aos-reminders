@@ -68,7 +68,7 @@ describe('Sons of Behemat identity continuity across the 2026-09-25 swap (PR #20
       // The five army-wide battle traits rejoin the IDs they shipped under from BSData.
       takeARunAtIt: 'TAKE A RUN AT IT',
       argyBargy: 'ARGY BARGY',
-      wrathfulRampage: 'WRATHFUL RAMPAGE',
+      wrathfulRampage: 'WRATHFUL RAMPAGING',
       haringBack: 'HARING BACK',
       theBigOne: 'THE BIG ONE',
       // Two index-era battle traits are now Realm-shaking Rampages with the same name, timing, and
@@ -98,8 +98,9 @@ describe('Sons of Behemat identity continuity across the 2026-09-25 swap (PR #20
   it('keeps every Sons of Behemat page identity on the name it was minted under', () => {
     // Reviewed renames: the same rule under a new name. Anything else is a slot rebinding.
     const reviewedRenames = new Map([
-      // Recorded secondary disagreement: Wahapedia's name for the BSData-era trait.
-      ['ability:ae71f48a-1b79-5bce-9da3-406d4a24dfab', 'WRATHFUL RAMPAGE'],
+      // The Stone Lobbas and collection pages now print the official sheet's singular Club (2026-12-22, #1757).
+      ['weapon:303a8a80-52d7-5c71-a445-409e4c2eafd8', 'Massive Club and Rocks'],
+      ['weapon:35df6e1a-3bb6-5c65-9f12-1bc2ea46c847', 'Massive Club and Rocks'],
       // The September 2026 rewrite splits the flail into two named profiles; this is the first.
       ['weapon:d8119cab-47cc-5e06-8e78-59121c5d4a83', 'Fortcrusha Flail: Crushing Blow'],
     ])
@@ -175,7 +176,7 @@ describe('Sons of Behemat identity continuity across the 2026-09-25 swap (PR #20
     const bsDataEra = [
       [SHIPPED.takeARunAtIt, 'TAKE A RUN AT IT', 'turn-phase:movement|active|your|normal|1:turn:army'],
       [SHIPPED.argyBargy, 'ARGY BARGY', 'turn-phase:charge|active|your|normal|1:turn:army'],
-      [SHIPPED.wrathfulRampage, 'WRATHFUL RAMPAGE', 'turn-phase:combat|active|any|normal|1:turn:army'],
+      [SHIPPED.wrathfulRampage, 'WRATHFUL RAMPAGING', 'turn-phase:combat|active|any|normal|1:turn:army'],
       [SHIPPED.haringBack, 'HARING BACK', 'turn-phase:end-of-turn|active|your|normal|1:turn:army'],
       [SHIPPED.theBigOne, 'THE BIG ONE', 'turn-phase:end-of-turn|active|your|normal|1:turn:army'],
     ] as const
@@ -249,7 +250,7 @@ describe('Sons of Behemat identity continuity across the 2026-09-25 swap (PR #20
   })
 
   it('projects each battletome Army of Renown instead of the regular battle traits', () => {
-    const regular = ['TAKE A RUN AT IT', 'ARGY BARGY', 'WRATHFUL RAMPAGE', 'HARING BACK', 'THE BIG ONE']
+    const regular = ['TAKE A RUN AT IT', 'ARGY BARGY', 'WRATHFUL RAMPAGING', 'HARING BACK', 'THE BIG ONE']
     ;['King Brodd’s Stomp', 'Matriarch’s Mob', 'Stomper Tribe'].forEach(name => {
       const root = catalog.entities.find(
         (entity): entity is ContentGroup =>

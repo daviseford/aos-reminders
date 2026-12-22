@@ -152,16 +152,9 @@ describe('shared Unicode-hardened name key', () => {
 })
 
 describe('official naming-discrepancy ledger', () => {
-  it('carries the reviewed Shard of the Necris ruling with full traceability', () => {
+  it('carries every reviewed ruling with full traceability', () => {
+    // corpus 2026-12-22 (#1757): Wahapedia prints Shard of the Necris now, so that ruling retired.
     expect(reviewedDiscrepancies).toEqual([
-      expect.objectContaining({
-        faction: 'Ossiarch Bonereapers',
-        context: 'standard',
-        officialName: 'Shard of the Necris',
-        runtimeName: 'SHARD OF NECRIS',
-        reason: expect.stringContaining('#1851'),
-        recordedAt: expect.stringMatching(/^\d{4}-\d{2}-\d{2}$/),
-      }),
       // corpus 2026-11-19 (#1757): rows first extracted from enhancement tables beside unit tables.
       ...[
         ['Disciples of Tzeentch', 'Argent Shards', 'Argent Shard'],
@@ -338,11 +331,12 @@ describe('official-profile sweep', () => {
     // corpus 2026-12-12: owner-directed print precedence. Printed Battletome: Seraphon page 66 does not
     // list Reptilian Cunning or Beastmaster, so both leave the runtime and stay unmatched here, named by
     // the Seraphon unavailable-rules notice.
+    // corpus 2026-12-22 (#1757): Wahapedia now prints Shard of the Necris, so that discrepancy retired.
     expect(result).toMatchObject({
       rosterOptionRecords: 581,
       comparedRosterOptions: 543,
-      matchedByName: 523,
-      matchedByReviewedDiscrepancy: 6,
+      matchedByName: 524,
+      matchedByReviewedDiscrepancy: 5,
     })
     const byName = (left: { name?: string }, right: { name?: string }) =>
       (left.name ?? '').localeCompare(right.name ?? '')

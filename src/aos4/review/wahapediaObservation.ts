@@ -22,10 +22,14 @@ export const WAHAPEDIA_DATA_EXPORT_URL = 'https://wahapedia.ru/aos4/the-rules/da
  * kept to diff against. Every rule it states agrees with an accepted rules page, the December 2026
  * Rules Updates or shipped text; its one line with no accepted source (a drawn line is "1mm wide")
  * is a measuring convention the app does not carry. Earlier bytes alarm again if they return.
+ *
+ * Re-reviewed 2026-12-22 (#1757) in full at the bytes the 2026-12-20 publish serves. Of 1,627 distinct
+ * and repeated sentences, 1,206 repeat official PDFs and 176 accepted pages; the other 245 are
+ * definitions, headings and seasonal summaries that agree with the accepted rules pages.
  */
 export const WAHAPEDIA_GLOSSARY_URL = 'https://wahapedia.ru/aos4/the-rules/glossary/' as const
 export const WAHAPEDIA_GLOSSARY_FINGERPRINT =
-  'd19f000a70d3625bf0d95c9fb329fbbbc8c04f271568d025bf0df590c3b49113' as const
+  '1c535cc752c9fe00426e7497d383aec05bb7cc3cf6b57ccc365c3352134dd2ff' as const
 
 export type WahapediaObservedSourceKind =
   | 'data-export-index'

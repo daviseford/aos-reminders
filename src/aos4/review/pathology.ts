@@ -48,7 +48,7 @@ const REND = /^(?:-|\d+|See below)$/i
 const MOVE = /^(?:-|\d*D6(?:\+\d+)?"|\d+")$/i
 const SAVE = /^(?:-|[2-6]\+)$/
 const CONTROL = /^(?:-|\d+\+?)$/
-const HEALTH = /^(?:\*|\d+)$/
+const HEALTH = /^(?:-|\*|\d+)$/
 
 const issue = (
   code: PathologyCode,
