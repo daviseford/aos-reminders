@@ -21,7 +21,7 @@
     "react-ga4": "^3.0.1",
     "react-icons": "^5.7.0",
     "react-modal": "3.16.3",
-    "react-router": "8.3.0",
+    "react-router": "8.5.5",
     "react-select": "5.10.2",
     "react-switch": "7.1.0",
     "sass": "^1.102.0"
@@ -119,6 +119,7 @@
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "resolutions": {
+    "glob": "^14.0.9",
     "typescript": "5.9.3",
     "@typescript-eslint/parser": "^8.66.0",
     "autoprefixer": "10.4.27",
