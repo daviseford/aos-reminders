@@ -119,7 +119,7 @@
     "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
   },
   "resolutions": {
-    "**/glob/minimatch": "^11.0.8",
+    "glob": "^14.0.9",
     "typescript": "5.9.3",
     "@typescript-eslint/parser": "^8.66.0",
     "autoprefixer": "10.4.27",
